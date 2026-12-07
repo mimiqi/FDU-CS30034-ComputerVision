@@ -1,0 +1,154 @@
+[
+  {
+    "id": "RealSR(V3)/Canon/Test/2/Canon_008",
+    "split": "test",
+    "seed": 42,
+    "crop_x": 896,
+    "crop_y": 256,
+    "side_hr": 128,
+    "figure": "cases/benchmark/Canon_008_benchmark.png",
+    "selection": "All four test IDs predeclared in the earlier joint-training plan; no score-based replacement. Delivery crop chosen by HR gradient energy on a 128-pixel grid.",
+    "metric_note": "Whole-image float scores; displayed crops are from saved quantized PNGs. No errors or metrics recomputed from PNG.",
+    "sources": [
+      {
+        "method": "bicubic",
+        "source_png": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_20261202/evaluations/bicubic/images/RealSR(V3)/Canon/Test/2/Canon_008.png",
+        "sha256": "6655cb5ea09aad1236184d92987dcf0f91fbb7831de97d3717f7732c1eda1d6e"
+      },
+      {
+        "method": "edsr",
+        "source_png": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/evaluations/test/edsr_base_seed42/images/RealSR(V3)/Canon/Test/2/Canon_008.png",
+        "sha256": "a61fff09ac8b25481403e77a117b305bae3fc521433a3a69b44a7173d786c93a"
+      },
+      {
+        "method": "imdn",
+        "source_png": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/evaluations/test/imdn_imdn_global_seed42/images/RealSR(V3)/Canon/Test/2/Canon_008.png",
+        "sha256": "bce28546e6b9cb4e0af318dd018146ff612b19761ede3b72e4304873b96ff933"
+      },
+      {
+        "method": "swinir_light",
+        "source_png": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/xiangfeng/realsr_v3_x2_20261202/evaluations/test/swinir_light_finetuned/images/RealSR(V3)/Canon/Test/2/Canon_008.png",
+        "sha256": "fcf5876b358eda6a1ec5ba0de9b581d93e2f68fef1394b4297bdf42731c67092"
+      },
+      {
+        "method": "hat_l",
+        "source_png": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_parallel_20261203/evaluations/test/hat_l_finetuned/images/RealSR(V3)/Canon/Test/2/Canon_008.png",
+        "sha256": "3399d89311fab52bd4579d163934bf819592f5c04a85ba21b10cf47e971fea0c"
+      }
+    ]
+  },
+  {
+    "id": "RealSR(V3)/Canon/Test/2/Canon_041",
+    "split": "test",
+    "seed": 42,
+    "crop_x": 256,
+    "crop_y": 256,
+    "side_hr": 128,
+    "figure": "cases/benchmark/Canon_041_benchmark.png",
+    "selection": "All four test IDs predeclared in the earlier joint-training plan; no score-based replacement. Delivery crop chosen by HR gradient energy on a 128-pixel grid.",
+    "metric_note": "Whole-image float scores; displayed crops are from saved quantized PNGs. No errors or metrics recomputed from PNG.",
+    "sources": [
+      {
+        "method": "bicubic",
+        "source_png": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_20261202/evaluations/bicubic/images/RealSR(V3)/Canon/Test/2/Canon_041.png",
+        "sha256": "18abee6ac6f6e2e34f897145b273009138996c7659dd02b86ed208161c4a89f8"
+      },
+      {
+        "method": "edsr",
+        "source_png": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/evaluations/test/edsr_base_seed42/images/RealSR(V3)/Canon/Test/2/Canon_041.png",
+        "sha256": "be260514049eae2bcd47df7a8ce73b423069dd448ff73e074d2622a32993f191"
+      },
+      {
+        "method": "imdn",
+        "source_png": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/evaluations/test/imdn_imdn_global_seed42/images/RealSR(V3)/Canon/Test/2/Canon_041.png",
+        "sha256": "26020ff219f3a6a995595034c2c93d31bd28f352ad5a274cfe7dbe7daec88995"
+      },
+      {
+        "method": "swinir_light",
+        "source_png": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/xiangfeng/realsr_v3_x2_20261202/evaluations/test/swinir_light_finetuned/images/RealSR(V3)/Canon/Test/2/Canon_041.png",
+        "sha256": "6298682a8147a933f2fb23f3d54c4adf02982448ab0c8b03468c026e54a85de8"
+      },
+      {
+        "method": "hat_l",
+        "source_png": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_parallel_20261203/evaluations/test/hat_l_finetuned/images/RealSR(V3)/Canon/Test/2/Canon_041.png",
+        "sha256": "1eb9b0c35b61191f78854f01b480d5f904de79e1e45726e0536f576a230bcc38"
+      }
+    ]
+  },
+  {
+    "id": "RealSR(V3)/Nikon/Test/2/Nikon_002",
+    "split": "test",
+    "seed": 42,
+    "crop_x": 1280,
+    "crop_y": 1024,
+    "side_hr": 128,
+    "figure": "cases/benchmark/Nikon_002_benchmark.png",
+    "selection": "All four test IDs predeclared in the earlier joint-training plan; no score-based replacement. Delivery crop chosen by HR gradient energy on a 128-pixel grid.",
+    "metric_note": "Whole-image float scores; displayed crops are from saved quantized PNGs. No errors or metrics recomputed from PNG.",
+    "sources": [
+      {
+        "method": "bicubic",
+        "source_png": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_20261202/evaluations/bicubic/images/RealSR(V3)/Nikon/Test/2/Nikon_002.png",
+        "sha256": "bd0704cc8461474b07bc83fe5b6453b6b37081fd9a1fd2eb0d447d9f5bb829dc"
+      },
+      {
+        "method": "edsr",
+        "source_png": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/evaluations/test/edsr_base_seed42/images/RealSR(V3)/Nikon/Test/2/Nikon_002.png",
+        "sha256": "bd0224d481c5b122e1578e0412899eee5c929942fc6b93101f7c8090662454a3"
+      },
+      {
+        "method": "imdn",
+        "source_png": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/evaluations/test/imdn_imdn_global_seed42/images/RealSR(V3)/Nikon/Test/2/Nikon_002.png",
+        "sha256": "447d2f448fa4cca5936b6d4e47f97960084327e011214301c88e85f76ae8662f"
+      },
+      {
+        "method": "swinir_light",
+        "source_png": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/xiangfeng/realsr_v3_x2_20261202/evaluations/test/swinir_light_finetuned/images/RealSR(V3)/Nikon/Test/2/Nikon_002.png",
+        "sha256": "f95f6fb32ca1bccf572bb8f76db22a879e42270204501e5cd12246f796d0d3e4"
+      },
+      {
+        "method": "hat_l",
+        "source_png": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_parallel_20261203/evaluations/test/hat_l_finetuned/images/RealSR(V3)/Nikon/Test/2/Nikon_002.png",
+        "sha256": "7cd4b69851f2f094c6d9e8345220e543afe4e0a683921ee1dfcad0d71b60be4f"
+      }
+    ]
+  },
+  {
+    "id": "RealSR(V3)/Nikon/Test/2/Nikon_048",
+    "split": "test",
+    "seed": 42,
+    "crop_x": 1664,
+    "crop_y": 256,
+    "side_hr": 128,
+    "figure": "cases/benchmark/Nikon_048_benchmark.png",
+    "selection": "All four test IDs predeclared in the earlier joint-training plan; no score-based replacement. Delivery crop chosen by HR gradient energy on a 128-pixel grid.",
+    "metric_note": "Whole-image float scores; displayed crops are from saved quantized PNGs. No errors or metrics recomputed from PNG.",
+    "sources": [
+      {
+        "method": "bicubic",
+        "source_png": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_20261202/evaluations/bicubic/images/RealSR(V3)/Nikon/Test/2/Nikon_048.png",
+        "sha256": "8b35feaadf3590ab70069742c0520d689b1679c2af1008c7a89b0d949b0a5d1b"
+      },
+      {
+        "method": "edsr",
+        "source_png": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/evaluations/test/edsr_base_seed42/images/RealSR(V3)/Nikon/Test/2/Nikon_048.png",
+        "sha256": "e3a2420fc65a4a0284c3a534fd190f1d6293925378b8fdc4bfb7d144128c5bce"
+      },
+      {
+        "method": "imdn",
+        "source_png": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/evaluations/test/imdn_imdn_global_seed42/images/RealSR(V3)/Nikon/Test/2/Nikon_048.png",
+        "sha256": "4ddfef16b17c7fc7138021b72558971a37f7be96e97f87e6eeb8ed63881e7433"
+      },
+      {
+        "method": "swinir_light",
+        "source_png": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/xiangfeng/realsr_v3_x2_20261202/evaluations/test/swinir_light_finetuned/images/RealSR(V3)/Nikon/Test/2/Nikon_048.png",
+        "sha256": "b4bf5bba6cf5ff98cc5b2847c6f6df4dceca31675fe4a1f966f67b0baccb249a"
+      },
+      {
+        "method": "hat_l",
+        "source_png": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_parallel_20261203/evaluations/test/hat_l_finetuned/images/RealSR(V3)/Nikon/Test/2/Nikon_048.png",
+        "sha256": "2f2687d83c833a1ce5d8347ff814fbcddd467e5d9a48b45445c3df84c7a83d09"
+      }
+    ]
+  }
+]

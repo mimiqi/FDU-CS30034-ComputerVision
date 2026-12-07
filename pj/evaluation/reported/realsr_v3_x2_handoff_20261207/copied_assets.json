@@ -1,0 +1,78 @@
+{
+  "captured_at": "2026-12-07T14:09:59.386775+08:00",
+  "purpose": "Selected repository writing assets; original ablation evidence remains in its existing published directory.",
+  "files": [
+    {
+      "path": "tables/benchmark.csv",
+      "bytes": 1133,
+      "sha256": "ab6feda84dc83ccd6209ba690b087a49413d474bccd0f18678ecd948db163059",
+      "copied_from": "pj/docs/acceptance_20261207/benchmark_main.csv"
+    },
+    {
+      "path": "tables/benchmark_per_image.csv",
+      "bytes": 59361,
+      "sha256": "42fd9c9167abf03dcd6a8435ec68fec774fbcbf1fdec97c6663705bee32f8922",
+      "copied_from": "pj/docs/acceptance_20261207/benchmark_main_per_image_mean.csv"
+    },
+    {
+      "path": "tables/benchmark_training_repeats.csv",
+      "bytes": 597,
+      "sha256": "f57e2e7b9cff4e145dd9418d91f5a1a2fffcbf9a72b3f64d140042dacf8f22e1",
+      "copied_from": "pj/docs/acceptance_20261207/benchmark_main_repeat_details.csv"
+    },
+    {
+      "path": "tables/parameter_choices.csv",
+      "bytes": 1241,
+      "sha256": "c5a406a5eca586dab7161bd070f49706403ac6be741ba9fdb22317ba5c64440a",
+      "copied_from": "pj/delivery/experiments_20261207/tables/parameter_choices.csv"
+    },
+    {
+      "path": "metadata/benchmark_sources.json",
+      "bytes": 14606,
+      "sha256": "d18a812afccc1651092836b92d987ecd8ef6326c95b25770b099cbad7d5e46c5",
+      "copied_from": "pj/docs/acceptance_20261207/benchmark_sources.json"
+    },
+    {
+      "path": "metadata/benchmark_cases.json",
+      "bytes": 8502,
+      "sha256": "d333d1ee27b322f6c315a55f72e688ed8c68a8f83407b0860c7fe46046d90454",
+      "copied_from": "pj/delivery/experiments_20261207/metadata/benchmark_cases.json"
+    },
+    {
+      "path": "metadata/author_HAT_x2_config.yml",
+      "bytes": 2540,
+      "sha256": "b5baa0c9df5e2fbcb4815cd10a343b2eb47d06bef194c3c520fdf8747b671561",
+      "copied_from": "pj/delivery/experiments_20261207/metadata/author_HAT_x2_config.yml"
+    },
+    {
+      "path": "metadata/metric_protocol.json",
+      "bytes": 500,
+      "sha256": "be074eded2a3f2513e4f6d378eabb49ef4dad696b8ed473cbc19b6cbbb8363df",
+      "copied_from": "pj/delivery/experiments_20261207/metadata/metric_protocol.json"
+    },
+    {
+      "path": "cases/benchmark/Canon_008_benchmark.png",
+      "bytes": 1756615,
+      "sha256": "52f2680e42af0dadda404eda8b35eb96ff9784393a9a01298977579955380a56",
+      "copied_from": "pj/delivery/experiments_20261207/cases/benchmark/Canon_008_benchmark.png"
+    },
+    {
+      "path": "cases/benchmark/Canon_041_benchmark.png",
+      "bytes": 2207542,
+      "sha256": "cc2c2cf82562268a01b22245200816cbba680b657c2830c4e5a9f22d03ac1e45",
+      "copied_from": "pj/delivery/experiments_20261207/cases/benchmark/Canon_041_benchmark.png"
+    },
+    {
+      "path": "cases/benchmark/Nikon_002_benchmark.png",
+      "bytes": 1520261,
+      "sha256": "cf75e262f954ff627532834fde48ff031eacbe7f902d6f4be921a59ee5462174",
+      "copied_from": "pj/delivery/experiments_20261207/cases/benchmark/Nikon_002_benchmark.png"
+    },
+    {
+      "path": "cases/benchmark/Nikon_048_benchmark.png",
+      "bytes": 2090039,
+      "sha256": "55a351f29795702660719e99188f4f306205bb2c8dbc36e1b01f3b654d5f5ef1",
+      "copied_from": "pj/delivery/experiments_20261207/cases/benchmark/Nikon_048_benchmark.png"
+    }
+  ]
+}

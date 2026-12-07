@@ -1,0 +1,59 @@
+{
+  "model": {
+    "architecture": "atd_v2",
+    "scale": 2,
+    "network": {
+      "upscale": 2,
+      "in_chans": 3,
+      "img_size": 96,
+      "embed_dim": 216,
+      "depths": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "num_heads": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "window_size": 16,
+      "dim_ffn_td": 16,
+      "category_size": 256,
+      "num_tokens": 512,
+      "reducted_dim": 16,
+      "convffn_kernel_size": 5,
+      "img_range": 1.0,
+      "mlp_ratio": 2,
+      "upsampler": "pixelshuffle",
+      "resi_connection": "1conv",
+      "use_checkpoint": true
+    }
+  },
+  "training": {
+    "seed": 42,
+    "patch_size": 64,
+    "batch_size": 8,
+    "max_steps": 20000,
+    "learning_rate": 0.0001,
+    "min_learning_rate": 1e-06,
+    "validate_every": 1000,
+    "log_every": 100,
+    "num_workers": 2,
+    "cache_images": 365,
+    "validation_cache_images": 41,
+    "validate_initial": true
+  },
+  "evaluation": {
+    "border": 0,
+    "data_range": 1.0,
+    "ssim_win_size": 11,
+    "ssim_sigma": 1.5
+  }
+}

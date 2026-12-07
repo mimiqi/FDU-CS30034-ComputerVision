@@ -1,0 +1,6 @@
+condition,window,cab,ocab,parameters,channels,groups,layers_per_group,heads,mlp_ratio,upscale,seeds,max_steps_per_seed
+swin_w8,8,False,False,11752487,180,6,6,6,2,2,"42,7,2026",60000
+swin_w16,16,False,False,11911463,180,6,6,6,2,2,"42,7,2026",60000
+cab_w16,16,True,False,19002959,180,6,6,6,2,2,"42,7,2026",60000
+oca_w16,16,False,True,13533299,180,6,6,6,2,2,"42,7,2026",60000
+hat_w16,16,True,True,20624795,180,6,6,6,2,2,"42,7,2026",60000

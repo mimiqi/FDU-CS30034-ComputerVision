@@ -1,0 +1,11 @@
+report_section,question,supported_statement,evidence,scope
+任务与动机,为什么转向继承链？,早期EDSR与IMDN局部改动收益有限，转向可拆解的SwinIR→HAT路线。,../realsr_v3_x2_joint_20261204/analysis.json; ../realsr_v3_x2_joint_20261204/paired_deltas.csv,早期结果用于交代动机；正文围绕当前研究问题组织。
+代表方法主表,相对Bicubic表现如何？,五项主表的学习方法均超过Bicubic；HAT-L为32.6731dB、0.912642。,tables/benchmark.csv; tables/benchmark_per_image.csv; tables/benchmark_training_repeats.csv,初始化、容量与配方不同；不是架构单变量比较。
+受控设计,各条件是否来自可解释起点？,5条件×3种子，各60k；同种子从共同未训练模板派生，优化器重新建立。,../realsr_v3_x2_swin_hat_20261205/materials/experiment_conditions.json; ../realsr_v3_x2_swin_hat_20261205/materials/tables/model_conditions.csv,固定宽深，参数量不同；W8/W16是统一骨架的SwinIR式控制。
+窗口消融,扩大窗口是否改善？,W16−W8测试PSNR均值+0.03207dB，三个训练种子同向。,../realsr_v3_x2_swin_hat_20261205/materials/tables/seed_paired_effects.csv,单一数据划分及60k配方。
+CAB消融,收益能否重复？,CAB−W16测试PSNR均值+0.12616dB，配对差样本标准差0.01010dB；3/3种子同向，88/100图种子平均效应为正。,../realsr_v3_x2_swin_hat_20261205/materials/tables/seed_paired_effects.csv; ../realsr_v3_x2_swin_hat_20261205/materials/tables/image_paired_effects.csv,三次训练与100图覆盖是不同维度的证据；容量增加的作用未隔离。
+OCAB及组合,改进是否可直接叠加？,OCAB-only相对W16为−0.00685dB；完整HAT相对CAB为−0.02833dB，SSIM均值高约0.000075。,../realsr_v3_x2_swin_hat_20261205/materials/tables/seed_paired_effects.csv; ../realsr_v3_x2_swin_hat_20261205/materials/tables/main_results.csv,保留PSNR和SSIM取舍；结论限于当前设置。
+区域诊断,改善分布在哪些区域？,CAB在低活动区、连贯边缘、纹理的验证MSE分别平均下降1.960%、2.073%、1.385%。,../realsr_v3_x2_swin_hat_20261205/materials/tables/regional_paired_effects.csv; ../realsr_v3_x2_swin_hat_20261205/materials/figures/regional_and_cost.png,共享HR掩码、逐图等权的验证诊断；不证明唯一因果机制。
+质量与成本,当前优先候选是什么？,CAB-only兼顾当前重建表现与成本；LR512下CAB约4.601秒，完整HAT约5.675秒。,../realsr_v3_x2_swin_hat_20261205/materials/tables/inference_cost.csv; ../realsr_v3_x2_swin_hat_20261205/materials/tables/main_results.csv,同A40、batch1、FP32前向；验证PSNR相差仅约0.0026dB，选择同时考虑复杂度。
+训练预算,60k依据是什么？,预设共同预算沿用前期scratch实验；后期最佳点与收益检查提供事后支持。,tables/parameter_choices.csv; ../realsr_v3_x2_swin_hat_20261205/materials/tables/budget_selected.csv; ../realsr_v3_x2_swin_hat_20261205/materials/figures/budget_sensitivity.png,不是作者原始时长或已证实最优时长；20k为60k学习率计划截点。
+结果展示,如何使用整图、局部与失败例？,主表4例、消融10个既定场景；另有3个事后选取的验证失败例。,metadata/benchmark_cases.json; ../realsr_v3_x2_swin_hat_20261205/materials/tables/case_selection.csv; ../realsr_v3_x2_swin_hat_20261205/materials/validation_failure_selection.json,标题指标为整图浮点成绩；seed42展示与三种子均值分开，说明案例及裁块选择。

@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "sources": [
+    {
+      "split": "val",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_20261202/evaluations/bicubic_val",
+      "summary_sha256": "8624142383fd7c50d41435b0968137bdce8ad00d80643954433650bc30aef26e",
+      "per_image_sha256": "9da688180c3e0e56fce38739db105a803a2c4377de30e3428535cb429517140c",
+      "protocol_equal": true
+    },
+    {
+      "split": "test",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_20261202/evaluations/bicubic",
+      "summary_sha256": "8c06e030007ac693ad364de643077ca904577f1a2e5e882cbfadc60e017e929e",
+      "per_image_sha256": "6a37399ea1cbd19c9f2b4194a7cbc7bddbaf14813315862b1f61b6a816f49397",
+      "protocol_equal": true
+    }
+  ],
+  "manifest_sha256": "aa1527f538952b9f0a22ed4eacd9fa7e9e9f8dda39acc295c7f66108eb0b422e",
+  "rule": "Both cached Bicubic records match the frozen RGB protocol exactly, including unclipped interpolation followed by prediction clamp, float metrics and image-mean aggregation."
+}

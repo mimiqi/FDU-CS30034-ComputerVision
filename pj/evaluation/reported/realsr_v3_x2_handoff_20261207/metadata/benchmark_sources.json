@@ -1,0 +1,229 @@
+{
+  "status": "passed",
+  "methods": 9,
+  "main_table_methods": 5,
+  "main_table_method_ids": [
+    "bicubic",
+    "edsr",
+    "imdn",
+    "swinir_light",
+    "hat_l"
+  ],
+  "presentation_selection": "User requested a focused representative main table ending at HAT-L. Other completed results remain in benchmark_all_methods.csv and original records; CAB and intermediate lineage conditions are discussed in ablations.",
+  "per_image_mean_rows": 900,
+  "manifest_sha256": "aa1527f538952b9f0a22ed4eacd9fa7e9e9f8dda39acc295c7f66108eb0b422e",
+  "protocol": {
+    "border": 0,
+    "data_range": 1.0,
+    "ssim_win_size": 11,
+    "ssim_sigma": 1.5,
+    "color": "RGB",
+    "prediction_clipping": [
+      0.0,
+      1.0
+    ],
+    "quantize_before_metrics": false,
+    "psnr": "10*log10(1/MSE), with MSE averaged over H,W,RGB",
+    "ssim": "Gaussian, K1=0.01,K2=0.03,population covariance, mean of RGB channel SSIM",
+    "aggregation": "unweighted arithmetic mean of per-image scores",
+    "bicubic": "torch.interpolate(scale_factor=2,mode=bicubic,align_corners=False,antialias=False)"
+  },
+  "selection_policy": "Use completed standard baseline repeated runs where available (EDSR-base, IMDN-global), otherwise the prespecified seed42 adaptation run. Use all prespecified sampling seeds for MambaIRv2/ResShift. CAB is the already validation-selected study candidate; no testing-based best configuration search.",
+  "aggregation": "Unweighted mean of per-image scores within each repetition, then mean repetitions. Training and sampling repetitions are explicitly distinguished; main display shows means without mixing the SD types.",
+  "scope": "Same test images and RGB metric protocol; initialization, budgets, losses, model sizes and environments differ. This table reports completed method/recipe performance, not isolated architecture causality.",
+  "new_training_updates": 0,
+  "source_files": [
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/docs/acceptance_20261207/collect_benchmark.py",
+      "sha256": "310761888c36ee56c2bc05db9742871481c25c3c1ca3d95077abfbc8f9ba7d44"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_backbones_20261202/test_report/report.json",
+      "sha256": "c714a0c8670c7e11434bf9a04143c073140cd9ec7fae956d6437bb58e28bf078"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/xiangfeng/realsr_v3_x2_20261202/manifests/realsr_v3_x2_seed42.json",
+      "sha256": "aa1527f538952b9f0a22ed4eacd9fa7e9e9f8dda39acc295c7f66108eb0b422e"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_swin_hat_20261205/materials/tables/bicubic_per_image.csv",
+      "sha256": "533ee55d84c41f7d538cf5cb3be40633ca0934c1108127a0e65e2a4da34534e4"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_swin_hat_20261205/materials/tables/model_per_image.csv",
+      "sha256": "6f308babe426193047228ea65130a84c7c6a81e327c98a8dc8ef852ec773b057"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_swin_hat_20261205/materials/tables/individual_runs.csv",
+      "sha256": "e45ea5087f57164ffbc4899a11e9edcec2b973bc7458f6f5967fb89f49b6b4b5"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_swin_hat_20261205/materials/experiment_conditions.json",
+      "sha256": "462fffb2a2303f4d8c1d52b095508ad525655110422be0cbe95eb39ff32fa5d5"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_joint_20261204/plan.json",
+      "sha256": "4e09a3b931df0e60bbb7cc6800e7bab1792f10b1235c67d0e0311f500575b610"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_swin_hat_20261205/materials/tables/main_results.csv",
+      "sha256": "2f57903d6e13d25641143280ac68af75234bb026c4d68771f88e252d5c46f644"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_joint_20261204/seed_statistics.csv",
+      "sha256": "8b7e7fbdff2e59d0d2391cb6d54100d48c9e27446d4e43a66b89f74c7e891abb"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_parallel_20261203/families/results/seed_statistics.csv",
+      "sha256": "3c98eced4b6c0285593136e2c7b71b39f0b20ff6139f52a9b7acf6b839bde281"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_parallel_20261203/large/results_retry1/test/comparison.csv",
+      "sha256": "0094929c89893dd95b43fa55ac4834ece1cde29bcd94781827f1111ba225776e"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/runs/edsr_base_seed42/config.json",
+      "sha256": "7640c79b9dfb034809f5a2bf2ba81a604c1882818d8d5d9b709983a471c77bf1"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/evaluations/test/edsr_base_seed42/summary.json",
+      "sha256": "f19be21e4ff0f22d50d0113e8032b018b69ece63970f5717d04af38fa8977da8"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/evaluations/test/edsr_base_seed42/per_image.csv",
+      "sha256": "075c6520635bf6d1016ca272d9f8e0e632cabc18f9021b4b4e420f35655982af"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/runs/edsr_base_seed7/config.json",
+      "sha256": "171d1ae3bdf7e50cf52a5a47bd4cc63527348e0e07dd826f29f66f2fa9d9707e"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/evaluations/test/edsr_base_seed7/summary.json",
+      "sha256": "bea466055387881ae1709b43d726a669d443ac8e51940207f2cfa1d00d6559f9"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/evaluations/test/edsr_base_seed7/per_image.csv",
+      "sha256": "e5790a500c452ce01e28193052439617d38b31bd37eff37691981f112da4e158"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/runs/edsr_base_seed2026/config.json",
+      "sha256": "4879667fc799494b9bb8b87394d85e8d85a93310f9fd81f4b8cc0887e3007f46"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/evaluations/test/edsr_base_seed2026/summary.json",
+      "sha256": "906fa3e136e8556b0af4a997f7bd3bc831f48cc8d61d26549658274186e967e7"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/evaluations/test/edsr_base_seed2026/per_image.csv",
+      "sha256": "f1ba0bad849bbd0599abe5914bd7b08152afdd13dcff612d4ff26594549e292f"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/runs/imdn_imdn_global_seed42/config.json",
+      "sha256": "ca72807ab3e978ba2069520defbe99b43fb5c6ce6938f262f9b6fe760474c8e7"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/evaluations/test/imdn_imdn_global_seed42/summary.json",
+      "sha256": "0a9a8ad49fe5f817910d473ac5ccaa55a7d1115672c39218f6fa515bdd31bb6e"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/evaluations/test/imdn_imdn_global_seed42/per_image.csv",
+      "sha256": "6f4aa6e3e5b117e9d7f4c61da805e24c5f8d2d5a72daf418972ba2009ce7e71d"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/runs/imdn_imdn_global_seed7/config.json",
+      "sha256": "b2c9be311d9bf311107d010b675e6b0df224ea3b9f790c7d480e88cc8da355f5"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/evaluations/test/imdn_imdn_global_seed7/summary.json",
+      "sha256": "33da61d2cf0ea041f174df178db654bfe3f09f04c36b9de05f3dc92bda3c5156"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/evaluations/test/imdn_imdn_global_seed7/per_image.csv",
+      "sha256": "a360ab16db6ba301088de1e992c60c54529ec6573c566678503d52ed37f3d8f6"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/runs/imdn_imdn_global_seed2026/config.json",
+      "sha256": "d1067b73e1c640dbba393d17348ce665d3eeea25f25694e8184ee62c489708b9"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/evaluations/test/imdn_imdn_global_seed2026/summary.json",
+      "sha256": "de1ea776f62012561af7afd0f95720b4a6ab56a035a177eeef93cd1a2e1ebb66"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/evaluations/test/imdn_imdn_global_seed2026/per_image.csv",
+      "sha256": "26bf238ec82e2349da6d8edfaf410466ec250822a1d6ef4133f4de03a39a2db1"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/xiangfeng/realsr_v3_x2_20261202/evaluations/test/swinir_light_finetuned/summary.json",
+      "sha256": "dd17fd7302099b4bea4514345162fa0f8e4bb085757273c3a653d56deb8e3c91"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/xiangfeng/realsr_v3_x2_20261202/evaluations/test/swinir_light_finetuned/per_image.csv",
+      "sha256": "2e5cb44d2610f1a223341217bcd6d395f569ca67df9f5bfb5da8b324f5a8ed79"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_parallel_20261203/large/results_retry1/records/hat_l/test/finetuned/summary.json",
+      "sha256": "f0e4f198e4702459c2136813482df27cae329000b2d5c1ecf95fe9a10d35479c"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_parallel_20261203/large/results_retry1/records/hat_l/test/finetuned/per_image.csv",
+      "sha256": "6c726845a661a09268fc414b60af587ce0368ae0fb8eb051fe4d4640e751e758"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_parallel_20261203/large/results_retry1/records/atd_v2/test/finetuned/summary.json",
+      "sha256": "ba19bc22410bde0b0bed78f6742c8fbcb054493b9e5771cb16e1b6a586e048a1"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_parallel_20261203/large/results_retry1/records/atd_v2/test/finetuned/per_image.csv",
+      "sha256": "66a9261a834791115c71461858b7dd19fa5956db5da0649eab1bb083c791051d"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_parallel_20261203/families/results/mambairv2/raw/test_finetuned/seed0/summary.json",
+      "sha256": "99494b0888d3898f5f4a0c1cafdcfb1b7577a12d399d6faa532e41d4f5efc93c"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_parallel_20261203/families/results/mambairv2/raw/test_finetuned/seed0/per_image.csv",
+      "sha256": "a9adc81fa5062eb0c75a40fb6ed3693ac1106432375c206806563c7b743e0dd7"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_parallel_20261203/families/results/mambairv2/raw/test_finetuned/seed1/summary.json",
+      "sha256": "1eb876f4b55ec9c9b21ae18282a0e115a98751718f9084e4920368255183680e"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_parallel_20261203/families/results/mambairv2/raw/test_finetuned/seed1/per_image.csv",
+      "sha256": "0adfb5166caf17b327ed3f5ef6541de8866a83018b9db1340488afc7b0865f74"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_parallel_20261203/families/results/mambairv2/raw/test_finetuned/seed2/summary.json",
+      "sha256": "183a65745adce058b45db8dd7c87fc9dd971aa116cff06df233a3ad6f17aec9c"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_parallel_20261203/families/results/mambairv2/raw/test_finetuned/seed2/per_image.csv",
+      "sha256": "baaedcf914293cf88fbb0e57e37a4c1e0f841b45332fa25b1d8b50dc5b784979"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_parallel_20261203/families/results/resshift/raw/test_finetuned/seed0/summary.json",
+      "sha256": "5275ca550c8da06686d4c454ae177040272cb444665e07f06e9dfb75c2695940"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_parallel_20261203/families/results/resshift/raw/test_finetuned/seed0/per_image.csv",
+      "sha256": "c800f20a264b48850ec9a45f20827ab18bc76881127d0dde78062c43d5d0a24a"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_parallel_20261203/families/results/resshift/raw/test_finetuned/seed1/summary.json",
+      "sha256": "b5189a2e9f4429843a87696c9889a19f8a83075a6319c7804bb2816995d5828a"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_parallel_20261203/families/results/resshift/raw/test_finetuned/seed1/per_image.csv",
+      "sha256": "ac17b485ba372dc3f3c4c9938208b48d45dace1acf18a269d72aeef4591c8e36"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_parallel_20261203/families/results/resshift/raw/test_finetuned/seed2/summary.json",
+      "sha256": "f3d9fb9786a254545ff671232bc5d5006237719646bbb809e39a7b8bf108f796"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_parallel_20261203/families/results/resshift/raw/test_finetuned/seed2/per_image.csv",
+      "sha256": "3f963495d22cdb88fe0c28b4155e526d953eb7fc15da331afe6a7b9c8dd80ca1"
+    }
+  ]
+}

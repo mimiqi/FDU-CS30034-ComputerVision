@@ -1,0 +1,193 @@
+{
+  "status": "measured",
+  "method": "hat_l_finetuned",
+  "variant": "hat_l",
+  "split": "test",
+  "image_count": 100,
+  "psnr_rgb_db": 32.67313156576785,
+  "ssim_rgb": 0.9126420899328999,
+  "mean_forward_ms": 18090.12489272165,
+  "parameters": 40698863,
+  "manifest_sha256": "aa1527f538952b9f0a22ed4eacd9fa7e9e9f8dda39acc295c7f66108eb0b422e",
+  "protocol": {
+    "border": 0,
+    "data_range": 1.0,
+    "ssim_win_size": 11,
+    "ssim_sigma": 1.5,
+    "color": "RGB",
+    "prediction_clipping": [
+      0.0,
+      1.0
+    ],
+    "quantize_before_metrics": false,
+    "psnr": "10*log10(1/MSE), with MSE averaged over H,W,RGB",
+    "ssim": "Gaussian, K1=0.01,K2=0.03,population covariance, mean of RGB channel SSIM",
+    "aggregation": "unweighted arithmetic mean of per-image scores",
+    "bicubic": "torch.interpolate(scale_factor=2,mode=bicubic,align_corners=False,antialias=False)"
+  },
+  "environment": {
+    "python": "3.10.18",
+    "platform": "Linux-5.14.0-503.14.1.el9_5.x86_64-x86_64-with-glibc2.34",
+    "packages": {
+      "torch": "2.6.0",
+      "numpy": "2.2.6",
+      "Pillow": "11.3.0",
+      "scikit-image": "0.25.2",
+      "matplotlib": "3.10.5",
+      "timm": "1.0.19"
+    },
+    "device": "cuda",
+    "device_name": "NVIDIA A40",
+    "cuda_runtime": "12.4",
+    "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+    "precision": {
+      "dtype": "float32",
+      "autocast": false,
+      "cudnn_allow_tf32": false,
+      "matmul_allow_tf32": false,
+      "deterministic": true
+    }
+  },
+  "seed": 42,
+  "checkpoint_step": 20000,
+  "checkpoint_sha256": "4c6867a2883025e12a020d4da361b7fa4a77e3ccc7157bda37ac8c614115e64a",
+  "training_source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+  "training_policy": {
+    "patch_size": 64,
+    "batch_size": 8,
+    "max_steps": 20000,
+    "learning_rate": 0.0001,
+    "min_learning_rate": 1e-06,
+    "validate_every": 1000,
+    "log_every": 100,
+    "num_workers": 2,
+    "cache_images": 365,
+    "validation_cache_images": 41,
+    "validate_initial": true
+  },
+  "model_config": {
+    "architecture": "hat_l",
+    "scale": 2,
+    "network": {
+      "upscale": 2,
+      "in_chans": 3,
+      "img_size": 64,
+      "window_size": 16,
+      "compress_ratio": 3,
+      "squeeze_factor": 30,
+      "conv_scale": 0.01,
+      "overlap_ratio": 0.5,
+      "img_range": 1.0,
+      "depths": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "embed_dim": 180,
+      "num_heads": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "mlp_ratio": 2,
+      "upsampler": "pixelshuffle",
+      "resi_connection": "1conv"
+    },
+    "activation_checkpoint": true,
+    "attention_window_batch_size": 64
+  },
+  "initialization": {
+    "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/pretrained/HAT-L_SRx2_ImageNet-pretrain.pth",
+    "sha256": "2818c7ca8d72ec4cc5f31c93203d55252a662dd35cda34ce1a69661f97dcd38f",
+    "state_key": "params_ema",
+    "strict": true,
+    "parent_step": null
+  },
+  "inference": {
+    "mode": "full-image",
+    "self_ensemble": false,
+    "padding": "official reflect padding and crop; independent OCAB attention windows batched without spatial image tiling"
+  },
+  "timing": {
+    "warmup_per_image": 0,
+    "repeats_per_image": 1,
+    "scope": "full-image forward only; excludes transfers, clipping, metrics and saving",
+    "input_sizes": "per_image.csv; variable size, not an equal-resolution latency benchmark"
+  },
+  "parallel_run": {
+    "execution": {
+      "source_sha256": "01c8048b2aaf57ae4c48fa28724a4b4d05bd1ffe286f6ae6688f860d201e242d",
+      "world_size": 2,
+      "global_batch": 8,
+      "local_batch": 4,
+      "microbatch": 4,
+      "rng_policy": "SHA256(training_seed,NUL,optimizer_step,NUL,rank); native stochastic objectives retained. Switching world size changes the stochastic trajectory; global batch/data indices/LR/optimizer state remain fixed.",
+      "dataloader_workers_per_rank": 0,
+      "image_tiling": false,
+      "checkpoint_write_rank": 0,
+      "cuda_visible_devices": "GPU-9beaa524-9edc-c09b-3c58-43490c395fd3,GPU-a2d0036e-4e40-054b-6721-2bb996a4ec3c"
+    },
+    "migration": {
+      "status": "prepared",
+      "created_utc": "2026-12-02T21:26:38.037301+00:00",
+      "parent_run": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/xiangfeng/realsr_v3_x2_large_20261202/runs/hat_l",
+      "parent_checkpoint": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_parallel_20261203/checkpoints/hat_l_parent.pt",
+      "parent_checkpoint_sha256": "bbdc9bcc35f1ac3911deea8df945f7e490ab9fe448619ddfff8f86a568615872",
+      "parent_step": 8000,
+      "parent_validation": {
+        "step": "8000",
+        "image_count": "41",
+        "psnr_rgb_db": "32.31472891589997",
+        "ssim_rgb": "0.8979651321353731"
+      },
+      "parent_best_step": 8000,
+      "parent_core_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+      "parallel_source_sha256": "01c8048b2aaf57ae4c48fa28724a4b4d05bd1ffe286f6ae6688f860d201e242d",
+      "preserved_fields": [
+        "best_model",
+        "best_psnr",
+        "best_step",
+        "config",
+        "cuda_rng",
+        "format_version",
+        "initialization",
+        "log_count",
+        "log_seconds",
+        "log_sum",
+        "manifest_sha256",
+        "model",
+        "optimizer",
+        "parameters",
+        "scheduler",
+        "source_sha256",
+        "step",
+        "torch_rng",
+        "variant"
+      ],
+      "rng_policy": "SHA256(training_seed,NUL,optimizer_step,NUL,rank); native stochastic objectives retained. Switching world size changes the stochastic trajectory; global batch/data indices/LR/optimizer state remain fixed.",
+      "global_batch_preserved": 8,
+      "note": "Old files are preserved. Unsaved updates after parent_step must be replayed; stochastic trajectories change at the world-size boundary.",
+      "checkpoint_all_parent_values_equal": true
+    },
+    "selected_before_or_at_migration": false,
+    "inference": "One native full-image evaluator per GPU; images are not tiled or split between GPUs."
+  }
+}

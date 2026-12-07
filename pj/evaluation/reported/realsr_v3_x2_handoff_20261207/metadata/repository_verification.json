@@ -1,0 +1,43 @@
+{
+  "captured_at": "2026-12-07T14:41:50.192182+08:00",
+  "status": "passed",
+  "github_account": "chenlx2022",
+  "repository": "https://github.com/chenlx2022/FDU-CS30034-ComputerVision",
+  "branch": "handoff/realsr-x2-experiments",
+  "original_material_hashes": 77,
+  "copied_main_assets_hashes": 12,
+  "verified_runs": 23,
+  "verified_val_test_records": 46,
+  "main_methods": 5,
+  "main_per_image_rows": 500,
+  "unit_tests": {
+    "suite": "test_swin_hat_lineage.py",
+    "passed": 6
+  },
+  "cpu_interface_variants": 9,
+  "image_input_smoke": {
+    "run": "imdn_imdn_global_seed42",
+    "status": "passed",
+    "output_shape": [
+      1,
+      3,
+      34,
+      38
+    ],
+    "source_ref": "realsr-source-joint-20261204",
+    "source_sha256": "b279c187d5dfc37496be16198abbdb282dab082d3b82f21a01f7fe9d06164ec1",
+    "mode": "RGB x2 inference"
+  },
+  "repository_local_targets": 207,
+  "source_working_tree_status_unchanged": true,
+  "new_training_updates": 0,
+  "gpu_workloads_started": 0,
+  "source_git_tags": {
+    "realsr-source-20261207": "ca238dde6cc5fc0810bdbc43617edcb46446ea38",
+    "realsr-source-joint-20261204": "fd27ea7f19f1b5099b169cf516bfde44be9b0fbe",
+    "realsr-source-swinir-light-20261202": "ea5db3759ac8430ba3bb0b2ff1371afe52563adf",
+    "realsr-source-hat-execution-20261203": "dbdfada960ef61160413fdb35d7c11664713dbc8"
+  },
+  "scope": "No full dataset rehash or full GPU metric rerun; original evaluations, frozen material bytes, run logs and interface behavior were checked.",
+  "historical_execution_source_hash_verified": true
+}

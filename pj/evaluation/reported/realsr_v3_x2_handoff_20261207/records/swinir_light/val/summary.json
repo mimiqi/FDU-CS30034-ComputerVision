@@ -1,0 +1,90 @@
+{
+  "status": "measured",
+  "method": "swinir_light_finetuned",
+  "variant": "swinir_light",
+  "split": "val",
+  "image_count": 41,
+  "psnr_rgb_db": 31.879576545274148,
+  "ssim_rgb": 0.8891975042286198,
+  "mean_forward_ms": 2852.541242811329,
+  "parameters": 910152,
+  "manifest_sha256": "aa1527f538952b9f0a22ed4eacd9fa7e9e9f8dda39acc295c7f66108eb0b422e",
+  "protocol": {
+    "border": 0,
+    "data_range": 1.0,
+    "ssim_win_size": 11,
+    "ssim_sigma": 1.5,
+    "color": "RGB",
+    "prediction_clipping": [
+      0.0,
+      1.0
+    ],
+    "quantize_before_metrics": false,
+    "psnr": "10*log10(1/MSE), with MSE averaged over H,W,RGB",
+    "ssim": "Gaussian, K1=0.01,K2=0.03,population covariance, mean of RGB channel SSIM",
+    "aggregation": "unweighted arithmetic mean of per-image scores",
+    "bicubic": "torch.interpolate(scale_factor=2,mode=bicubic,align_corners=False,antialias=False)"
+  },
+  "environment": {
+    "python": "3.10.18",
+    "platform": "Linux-5.14.0-503.14.1.el9_5.x86_64-x86_64-with-glibc2.34",
+    "packages": {
+      "torch": "2.6.0",
+      "numpy": "2.2.6",
+      "Pillow": "11.3.0",
+      "scikit-image": "0.25.2",
+      "matplotlib": "3.10.5",
+      "timm": "1.0.19"
+    },
+    "device": "cuda",
+    "device_name": "NVIDIA A40",
+    "cuda_runtime": "12.4",
+    "source_sha256": "979b16519a0d83c04e7fd0114f2e9c680a34b33c7949b1a8cf9b58fac667a46e",
+    "precision": {
+      "dtype": "float32",
+      "autocast": false,
+      "cudnn_allow_tf32": false,
+      "matmul_allow_tf32": false,
+      "deterministic": true
+    }
+  },
+  "seed": 42,
+  "checkpoint_step": 20000,
+  "checkpoint_sha256": "304520c0450867f70205976f120a846e1c8bdf17c2336a9bdfa03be41895fb18",
+  "training_source_sha256": "979b16519a0d83c04e7fd0114f2e9c680a34b33c7949b1a8cf9b58fac667a46e",
+  "training_policy": {
+    "patch_size": 64,
+    "batch_size": 8,
+    "max_steps": 20000,
+    "learning_rate": 0.0001,
+    "min_learning_rate": 1e-06,
+    "validate_every": 1000,
+    "log_every": 100,
+    "num_workers": 2,
+    "cache_images": 365,
+    "validation_cache_images": 41,
+    "validate_initial": true
+  },
+  "model_config": {
+    "architecture": "swinir_light",
+    "scale": 2
+  },
+  "initialization": {
+    "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/pretrained/002_lightweightSR_DIV2K_s64w8_SwinIR-S_x2.pth",
+    "sha256": "193b229909ca89cd8b55de9c9e7fce146ae759d59dfcd78d8feb9dd1d6fa0fd7",
+    "state_key": "params",
+    "strict": true,
+    "parent_step": null
+  },
+  "inference": {
+    "mode": "full-image",
+    "self_ensemble": false,
+    "padding": "native reflect to window multiple then crop to original x2 extent"
+  },
+  "timing": {
+    "warmup_per_image": 0,
+    "repeats_per_image": 1,
+    "scope": "full-image forward only; excludes transfers, clipping, metrics and saving",
+    "input_sizes": "per_image.csv; variable size, not an equal-resolution latency benchmark"
+  }
+}

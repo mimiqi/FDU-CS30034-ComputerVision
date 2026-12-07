@@ -1,0 +1,16 @@
+{
+  "border": 0,
+  "data_range": 1.0,
+  "ssim_win_size": 11,
+  "ssim_sigma": 1.5,
+  "color": "RGB",
+  "prediction_clipping": [
+    0.0,
+    1.0
+  ],
+  "quantize_before_metrics": false,
+  "psnr": "10*log10(1/MSE), with MSE averaged over H,W,RGB",
+  "ssim": "Gaussian, K1=0.01,K2=0.03,population covariance, mean of RGB channel SSIM",
+  "aggregation": "unweighted arithmetic mean of per-image scores",
+  "bicubic": "torch.interpolate(scale_factor=2,mode=bicubic,align_corners=False,antialias=False)"
+}

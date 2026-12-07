@@ -1,0 +1,23 @@
+{
+  "python": "3.10.18",
+  "platform": "Linux-5.14.0-503.14.1.el9_5.x86_64-x86_64-with-glibc2.34",
+  "packages": {
+    "torch": "2.6.0",
+    "numpy": "2.2.6",
+    "Pillow": "11.3.0",
+    "scikit-image": "0.25.2",
+    "matplotlib": "3.10.5",
+    "timm": "1.0.19"
+  },
+  "device": "cuda",
+  "device_name": "NVIDIA A40",
+  "cuda_runtime": "12.4",
+  "source_sha256": "979b16519a0d83c04e7fd0114f2e9c680a34b33c7949b1a8cf9b58fac667a46e",
+  "precision": {
+    "dtype": "float32",
+    "autocast": false,
+    "cudnn_allow_tf32": false,
+    "matmul_allow_tf32": false,
+    "deterministic": true
+  }
+}

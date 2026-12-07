@@ -1,0 +1,119 @@
+{
+  "family": "resshift",
+  "model": {
+    "image_size": 64,
+    "in_channels": 3,
+    "model_channels": 160,
+    "out_channels": 3,
+    "attention_resolutions": [
+      64,
+      32,
+      16,
+      8
+    ],
+    "dropout": 0,
+    "channel_mult": [
+      1,
+      2,
+      2,
+      4
+    ],
+    "num_res_blocks": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "conv_resample": true,
+    "dims": 2,
+    "use_fp16": false,
+    "num_head_channels": 32,
+    "use_scale_shift_norm": true,
+    "resblock_updown": false,
+    "swin_depth": 2,
+    "swin_embed_dim": 192,
+    "window_size": 8,
+    "mlp_ratio": 4,
+    "cond_lq": true,
+    "lq_size": 128
+  },
+  "autoencoder": {
+    "embed_dim": 3,
+    "n_embed": 8192,
+    "ddconfig": {
+      "double_z": false,
+      "z_channels": 3,
+      "resolution": 256,
+      "in_channels": 3,
+      "out_ch": 3,
+      "ch": 128,
+      "ch_mult": [
+        1,
+        2,
+        4
+      ],
+      "num_res_blocks": 2,
+      "attn_resolutions": [],
+      "dropout": 0.0,
+      "padding_mode": "zeros"
+    }
+  },
+  "diffusion": {
+    "sf": 2,
+    "schedule_name": "exponential",
+    "schedule_kwargs": {
+      "power": 0.3
+    },
+    "etas_end": 0.99,
+    "steps": 4,
+    "min_noise_level": 0.2,
+    "kappa": 2.0,
+    "weighted_mse": false,
+    "predict_type": "xstart",
+    "timestep_respacing": null,
+    "scale_factor": 1.0,
+    "normalize_input": true,
+    "latent_flag": true
+  },
+  "training": {
+    "seed": 42,
+    "batch_size": 8,
+    "max_steps": 20000,
+    "learning_rate": 5e-05,
+    "min_learning_rate": 1e-06,
+    "validate_every": 2000,
+    "log_every": 100,
+    "num_workers": 2,
+    "cache_images": 365,
+    "validation_cache_images": 41,
+    "warmup_steps": 500,
+    "microbatch": 2,
+    "amp": true,
+    "ema_decay": 0.999,
+    "patch_size": 128
+  },
+  "evaluation": {
+    "border": 0,
+    "data_range": 1.0,
+    "ssim_win_size": 11,
+    "ssim_sigma": 1.5
+  },
+  "sampling": {
+    "validation_seed": 0,
+    "final_seeds": [
+      0,
+      1,
+      2
+    ],
+    "padding_multiple": 128,
+    "policy": "SHA256(base_seed, image_id), native four-step stochastic posterior sampling"
+  },
+  "loss": {
+    "type": "native_latent_mse_plus_lpips",
+    "latent_mse_weight": 1.0,
+    "lpips_weight": 1.0,
+    "lpips_network": "vgg",
+    "reference": "frozen_autoencoder_roundtrip_hr"
+  },
+  "initialization_policy": "Native x2 architecture; reuse matching official x4-v3 parameters, copy noisy-latent input channels, zero new condition-input weights, initialize the native x2 condition extractor from seed42."
+}

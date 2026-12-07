@@ -1,0 +1,21 @@
+{
+  "status": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_swin_hat_20261205/materials/status.json",
+  "main_tables": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_swin_hat_20261205/materials/tables",
+  "cpu_tools": {
+    "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/materials_20261207/source/materials_layout_v2.py",
+    "actions": [
+      "stats",
+      "diagnostics",
+      "render",
+      "package"
+    ]
+  },
+  "original_gpu_material_plan": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/materials_20261207/plan.json",
+  "environment": "/inspurfs/group/mayuexin/chenlx/miniconda3/envs/metrics/bin/python",
+  "notes": [
+    "Original GPU workers and CPU finalizer completed; do not duplicate dispatch.",
+    "Layout revision v2 only shortens the case colorbar label; old source and manifest are preserved in the material run.",
+    "Frozen training/model implementations and validation-selected weights are unchanged.",
+    "Any GPU rerun requires revalidating the allocation, GPU mapping, idle/holder-only state and provenance."
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "status": "complete",
+  "created": "2026-12-07T10:31:03.045063+08:00",
+  "scope": "Writing materials only; no final report drafted.",
+  "artifacts": [
+    {
+      "path": "baseline_audit.json",
+      "bytes": 1060,
+      "sha256": "6293054018970d015a6d29d8d95077d2a691d8648c534e61490d32f3cf4db0f7"
+    },
+    {
+      "path": "cases/test_Canon_020_ablation.png",
+      "bytes": 2315120,
+      "sha256": "be5da3a8dca1cafd2279c420afa474cd9f340cdbd7ab24784535fcfad9d4b722"
+    },
+    {
+      "path": "cases/test_Canon_020_global_error.png",
+      "bytes": 1359397,
+      "sha256": "73f595678d3dcf6367b7d5c968e0559e540bb0ffcb35e786ee5c64fb22f62691"
+    },
+    {
+      "path": "cases/test_Canon_020_main.png",
+      "bytes": 1710479,
+      "sha256": "6d3b0e7423108b05ec5b38d1cbb5271c3535956bc09b757d57c94999ffefa3ac"
+    },
+    {
+      "path": "cases/test_Canon_024_ablation.png",
+      "bytes": 1794033,
+      "sha256": "01e5d8b39f4db5c0fdd6505183bd9c76ef7da3932e917b58e0c8e9e6f290ff2d"
+    },
+    {
+      "path": "cases/test_Canon_024_global_error.png",
+      "bytes": 1250138,
+      "sha256": "94bdae643681cc21f9effb5009a6e319f1651f1689d4b4492d9741373084ecd1"
+    },
+    {
+      "path": "cases/test_Canon_024_main.png",
+      "bytes": 1325873,
+      "sha256": "4b8dd923971d7e79407cf08857313c63f3b07dbce8097d37e1149c912996c9b8"
+    },
+    {
+      "path": "cases/test_Canon_026_ablation.png",
+      "bytes": 1890401,
+      "sha256": "0e15795bef2b6192ad5b550707677fb9b2f70ff7ca4148d0fe7668aef85c54ba"
+    },
+    {
+      "path": "cases/test_Canon_026_global_error.png",
+      "bytes": 1197672,
+      "sha256": "e03a6b61767fe11ca64659db14ff1c6cb5cc038c72d8fa2061aec402f66f5c67"
+    },
+    {
+      "path": "cases/test_Canon_026_main.png",
+      "bytes": 1393625,
+      "sha256": "6fa997f4665c5b95fde88608fb429f3c7b46b0c95f3a18596bcf9893e6111815"
+    },
+    {
+      "path": "cases/test_Nikon_014_ablation.png",
+      "bytes": 2851760,
+      "sha256": "a3fe4d4adb71adc2e164846199c586ef5f7b95345bb5e9a013eaa2daf18206a7"
+    },
+    {
+      "path": "cases/test_Nikon_014_global_error.png",
+      "bytes": 1812819,
+      "sha256": "cd879023aae3b5236ff0bceadaf153734fae77bb0d9a09dfb9fb8c28a164aa6e"
+    },
+    {
+      "path": "cases/test_Nikon_014_main.png",
+      "bytes": 2113718,
+      "sha256": "d253a71fe1130978e6a0bff9b16029383c2d3d24eff50abad8a5520a9aa78fce"
+    },
+    {
+      "path": "cases/test_Nikon_042_ablation.png",
+      "bytes": 1373674,
+      "sha256": "d9eab84844f5fe78fc5cc250472076ae5babf9f77354a87d6efb1600684f4fe6"
+    },
+    {
+      "path": "cases/test_Nikon_042_global_error.png",
+      "bytes": 1172994,
+      "sha256": "86fdd15b16edd958dafedbc081a328e2a3fb6f14a585ceec1863d58f93dc49c7"
+    },
+    {
+      "path": "cases/test_Nikon_042_main.png",
+      "bytes": 1006481,
+      "sha256": "1f828015712b510b5da92d83dbc8ad418eddcab2ab815205a8467a8c5d79d2fb"
+    },
+    {
+      "path": "cases/test_Nikon_043_ablation.png",
+      "bytes": 2283985,
+      "sha256": "734eec6e24b41a67b62126a1d3966048e0d187dde4d76fd286fea1a70727c576"
+    },
+    {
+      "path": "cases/test_Nikon_043_global_error.png",
+      "bytes": 1537513,
+      "sha256": "8af8473cd04d11334efc1518681cc7c1275bb80e2cf64a2c1c7825978b358928"
+    },
+    {
+      "path": "cases/test_Nikon_043_main.png",
+      "bytes": 1676833,
+      "sha256": "bfd4c2bc03a5c211e2a4b3e94a90a4ae9bf950d23149243c583832cbeb0f80be"
+    },
+    {
+      "path": "cases/val_Canon_077_ablation.png",
+      "bytes": 1833847,
+      "sha256": "649d4c553783779ee031675282f6c0d121817e4e63821d307f816b6655c7bdad"
+    },
+    {
+      "path": "cases/val_Canon_077_global_error.png",
+      "bytes": 1379551,
+      "sha256": "656a0f23f3e3d0805bf97d46e3bbb30a8211d719a4da1caa3bdb2baccef0a985"
+    },
+    {
+      "path": "cases/val_Canon_077_main.png",
+      "bytes": 1358774,
+      "sha256": "2556fd1f44e431d15a4c753553e55d3dc988d2a7e08ecf45c8b25600d8a697b7"
+    },
+    {
+      "path": "cases/val_Canon_171_ablation.png",
+      "bytes": 1801611,
+      "sha256": "c7a6dc711c90acb093587a7e96177deccc6d0569186403b252e92e75c5fbca96"
+    },
+    {
+      "path": "cases/val_Canon_171_global_error.png",
+      "bytes": 1795433,
+      "sha256": "fd32cfa274a1623ddc6be059d2fcbbe1e37c71b4b50f400c80df0825c7bca722"
+    },
+    {
+      "path": "cases/val_Canon_171_main.png",
+      "bytes": 1349901,
+      "sha256": "07c90a41bb20e0c9a982d6f3935a1af157d5a94385234a42de785dc86a0145fc"
+    },
+    {
+      "path": "cases/val_Nikon_069_ablation.png",
+      "bytes": 1875978,
+      "sha256": "25b3d12864dbce53d128f27792a0edf36db13f85aacafb3dd2414cab1ff735e4"
+    },
+    {
+      "path": "cases/val_Nikon_069_global_error.png",
+      "bytes": 2316488,
+      "sha256": "170f37bd403fb3583824b8322c8a2c6a9bb035741ee3d53b36833510d23716a8"
+    },
+    {
+      "path": "cases/val_Nikon_069_main.png",
+      "bytes": 1392657,
+      "sha256": "ea76e76c4d36af28b518694ab5171ac19e3cbe15a309c111a1682f4f12a5cafe"
+    },
+    {
+      "path": "cases/val_Nikon_166_ablation.png",
+      "bytes": 2720693,
+      "sha256": "6b11b62b72555757814f6e3dcd0a78667531715b91d4ea9be3131aad46546c95"
+    },
+    {
+      "path": "cases/val_Nikon_166_global_error.png",
+      "bytes": 2571531,
+      "sha256": "dddbb1fe5538975e08787918618b3214433f6d91917355be8c0e9e4761914ce2"
+    },
+    {
+      "path": "cases/val_Nikon_166_main.png",
+      "bytes": 2028530,
+      "sha256": "c77791f82ba3f28a4114dd854caef43965628a86af7c18cbe66c5a4f004bbece"
+    },
+    {
+      "path": "experiment_conditions.json",
+      "bytes": 2236,
+      "sha256": "462fffb2a2303f4d8c1d52b095508ad525655110422be0cbe95eb39ff32fa5d5"
+    },
+    {
+      "path": "figures/budget_sensitivity.pdf",
+      "bytes": 19402,
+      "sha256": "148160a84a0f502e259b069c7b97cbe9a84b743093f6c216cf8242c4c6ef7678"
+    },
+    {
+      "path": "figures/budget_sensitivity.png",
+      "bytes": 177167,
+      "sha256": "bd0200efde343118e3e2d78556a5af18b1c0404540999ea20b4818b751e5eb5d"
+    },
+    {
+      "path": "figures/main_comparison.pdf",
+      "bytes": 22469,
+      "sha256": "e75cb635201e8769247e6187e1968d7620a4abd52efd605e7ebb4f871e568a8b"
+    },
+    {
+      "path": "figures/main_comparison.png",
+      "bytes": 101133,
+      "sha256": "1964ac443048e6e24838858599e30d110edd5129d7f920ac23c451fc185d21eb"
+    },
+    {
+      "path": "figures/paired_effects.pdf",
+      "bytes": 23898,
+      "sha256": "fbfd950ec653b58782151d17d3b4a605cc2f05b2f1403aabe20a994b9fbcc5eb"
+    },
+    {
+      "path": "figures/paired_effects.png",
+      "bytes": 167886,
+      "sha256": "552e0b85430945e0ae526f3fefbc8a6a5065d8fa284ae6b2647e9b580174d922"
+    },
+    {
+      "path": "figures/regional_and_cost.pdf",
+      "bytes": 22265,
+      "sha256": "be0ad149cbd49f095e950ea126199236eba15b6c1b944b9ab7177b61a62ed741"
+    },
+    {
+      "path": "figures/regional_and_cost.png",
+      "bytes": 138934,
+      "sha256": "a691e47f0ccfad1262b037e53ee873aedf33958a834172e544b35d6814b5b0b3"
+    },
+    {
+      "path": "figures/training_curves.pdf",
+      "bytes": 26633,
+      "sha256": "3fb0cfc64039d9ab958cd14e6e72c8a79c309d4847634c7526a609b78e867647"
+    },
+    {
+      "path": "figures/training_curves.png",
+      "bytes": 212114,
+      "sha256": "caede03ef7e16d5298fe8d0bfbde7f42d87a67bd277ffc4cf077de64702f62c1"
+    },
+    {
+      "path": "figures/validation_failure_cases.pdf",
+      "bytes": 840341,
+      "sha256": "d31d0db0fb3b3a657bf4a3d4754a70e304d371c2700200afe997884a7e9a61c5"
+    },
+    {
+      "path": "figures/validation_failure_cases.png",
+      "bytes": 1622023,
+      "sha256": "9a8374cad17bdd83710ba18f39695965ebeeb81f91a3f43f23cd79bf6c39b217"
+    },
+    {
+      "path": "inference_cost_raw.json",
+      "bytes": 11263,
+      "sha256": "24704fa5a00192cf2dd3d1a7b9a439b47a2755e461dc628722501f58656ed5b1"
+    },
+    {
+      "path": "material_notes.json",
+      "bytes": 2793,
+      "sha256": "59a4884f16418373444e539a340053c8440389024ab3f9e957652206560d533f"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 12893,
+      "sha256": "496cb90381827803527ce93e5ae5c0e468ad73f82b71ecef4388f58cafcb9ac4"
+    },
+    {
+      "path": "reproduction/commands.json",
+      "bytes": 1253,
+      "sha256": "270ff850fc3b36593d9341b0ba3fc171241212c47090ae596a2df5526bd5ec6b"
+    },
+    {
+      "path": "reproduction/experiment_plan.json",
+      "bytes": 33765,
+      "sha256": "2a038f5683524e20e3c4e409b1a1776ce1ce9402765ac1804cdbe910a7dde9d2"
+    },
+    {
+      "path": "reproduction/mask_manifest.json",
+      "bytes": 16139,
+      "sha256": "0e96a8a037a8f154ca616c3f1c95b04880144a726ea45b9aa1020bd97cfb6c45"
+    },
+    {
+      "path": "reproduction/material_plan.json",
+      "bytes": 2475,
+      "sha256": "1e07ba17fe48ba6d40c72d978a58be38d51c53051a56e4031e574d2c9da81830"
+    },
+    {
+      "path": "reproduction/materials_cpu.py",
+      "bytes": 34321,
+      "sha256": "4d3289a7402e1d49ee390b4c70f777dfdc7514dac618c8afe49c0ee1821b1e78"
+    },
+    {
+      "path": "reproduction/materials_gpu.py",
+      "bytes": 12352,
+      "sha256": "e20b6621f2b566f6ab8a8e1a67e257f34e44d21f2c9b7331bc071704fcbd48d9"
+    },
+    {
+      "path": "reproduction/validation_failures.py",
+      "bytes": 5680,
+      "sha256": "9fcb6bd99c81bfe2dfed8834370030b32568e6019d6b2f73ac051ff071bcdcdf"
+    },
+    {
+      "path": "requirements_asset_mapping.json",
+      "bytes": 1742,
+      "sha256": "c21bc72fe7d423eeb3ab867c76f26bbfced05dccb0ef1a1327730c4394843e4f"
+    },
+    {
+      "path": "scope.json",
+      "bytes": 301,
+      "sha256": "59f956e468b926d41f9ef3d91abe4a65baf5977f3f660c540243ce930e526fb0"
+    },
+    {
+      "path": "tables/bicubic_per_image.csv",
+      "bytes": 16877,
+      "sha256": "533ee55d84c41f7d538cf5cb3be40633ca0934c1108127a0e65e2a4da34534e4"
+    },
+    {
+      "path": "tables/budget_effects.csv",
+      "bytes": 29401,
+      "sha256": "df48c395770ae06eb837e08679aadced8655a302015ddcabb48ac8fdef6b3845"
+    },
+    {
+      "path": "tables/budget_exact.csv",
+      "bytes": 27832,
+      "sha256": "e738e890584e38f5f6daa6f1e7375bbc1faa9f830b2b23182557fea90575a842"
+    },
+    {
+      "path": "tables/budget_selected.csv",
+      "bytes": 27831,
+      "sha256": "eb7922895a6fedfe8f0e16129559e612ae9556155bae804e7b1bbc0d6dc291be"
+    },
+    {
+      "path": "tables/camera_paired_effects.csv",
+      "bytes": 3235,
+      "sha256": "c7eb511c5542a2da1781a991bafd6bb4c0bee4c75d0fef6b9f347136c4197d32"
+    },
+    {
+      "path": "tables/case_metrics.csv",
+      "bytes": 4038,
+      "sha256": "11fac04b418e1916bf19b226202b969b08dfefd3b5fba521d6563b2e035263ed"
+    },
+    {
+      "path": "tables/case_selection.csv",
+      "bytes": 2316,
+      "sha256": "ebffdfa4f805c784241984b0692b84267ae00b447b9ce2d623a7c33c59f916ff"
+    },
+    {
+      "path": "tables/image_effect_distribution.csv",
+      "bytes": 3075,
+      "sha256": "8da617c3d71fe2bcaf9a0dc6eebcd514d1b6ff158eb09388abd78d325e31d80b"
+    },
+    {
+      "path": "tables/image_paired_effects.csv",
+      "bytes": 160023,
+      "sha256": "c9ab07924d6608c644ef23d34a24c7e93165cb69da9135e26a5d56496d84d544"
+    },
+    {
+      "path": "tables/individual_runs.csv",
+      "bytes": 2616,
+      "sha256": "e45ea5087f57164ffbc4899a11e9edcec2b973bc7458f6f5967fb89f49b6b4b5"
+    },
+    {
+      "path": "tables/inference_cost.csv",
+      "bytes": 1956,
+      "sha256": "29d067da2ac21d656d638dc099fe5782700fbaf4e591e0bb6cbe46de0da2b880"
+    },
+    {
+      "path": "tables/main_results.csv",
+      "bytes": 1246,
+      "sha256": "2f57903d6e13d25641143280ac68af75234bb026c4d68771f88e252d5c46f644"
+    },
+    {
+      "path": "tables/model_conditions.csv",
+      "bytes": 441,
+      "sha256": "56c0d87cd82b2c252235a017738657a112b8fd3f50b03f9f5e5e0e2446d5f2be"
+    },
+    {
+      "path": "tables/model_per_image.csv",
+      "bytes": 233418,
+      "sha256": "6f308babe426193047228ea65130a84c7c6a81e327c98a8dc8ef852ec773b057"
+    },
+    {
+      "path": "tables/regional_paired_effects.csv",
+      "bytes": 3012,
+      "sha256": "5cb30e98ee085873e68398f05d02f2e21291a74d15ba6ca4b84505549279f837"
+    },
+    {
+      "path": "tables/regional_per_image_float.csv",
+      "bytes": 326144,
+      "sha256": "8f59e1e6a25a2d76ec4d92b82b12d30d444e798adf752b8f0a1516385aed9709"
+    },
+    {
+      "path": "tables/regional_summary_float.csv",
+      "bytes": 2039,
+      "sha256": "2cf960a8dc073a5012e943dfacf35b9b10345d3661e0aeacba625a791880e0d6"
+    },
+    {
+      "path": "tables/seed_paired_effects.csv",
+      "bytes": 3516,
+      "sha256": "c0b4d9362b9f47e6202b98fa8f9497b2e2a375f852bde8fdead90bb01b6ef3fc"
+    },
+    {
+      "path": "tables/validation_curves.csv",
+      "bytes": 43172,
+      "sha256": "10e34a2884278de0d7c90a54e41c5b069a8ec36caf8f4a72cd06524229571762"
+    },
+    {
+      "path": "tables/validation_failure_candidates.csv",
+      "bytes": 3972,
+      "sha256": "dec2dc4ff01e94226a0261a248f438637c72a4418f12b915e3aa64e9e37ddf8a"
+    },
+    {
+      "path": "validation_failure_selection.json",
+      "bytes": 2070,
+      "sha256": "2c83e9705fd745142f382c90eee1b720900ebcfa4fc481f53577320986586a42"
+    }
+  ]
+}

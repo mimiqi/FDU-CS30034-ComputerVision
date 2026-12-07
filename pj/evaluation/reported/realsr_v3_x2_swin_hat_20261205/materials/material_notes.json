@@ -1,0 +1,48 @@
+{
+  "scope": "Writing materials only; no final report drafted.",
+  "training_updates": 0,
+  "primary_metrics": "RGB float, clamp[0,1],no quantization,no crop,image-mean PSNR/SSIM; checkpoint chosen on41-image validation.",
+  "regions": "Fixed HR masks: lowest40% structure-tensor activity=low_activity; coherent nonflat edges>=0.6; remaining nonflat=texture. Mean image MSE and pooled MSE separately named.",
+  "uncertainty": "Seed SD describes three independent training runs. Per-image effects average seeds first. Descriptive image counts are not independent training replications.",
+  "limitations": [
+    "Fixed width/depth with unequal capacity; cannot isolate parameter-count contribution.",
+    "One dataset and one train/validation/test split; fixed60k recipe.",
+    "Region and fixed-case diagnostics describe error location; they do not prove a unique causal mechanism.",
+    "Test case IDs and HR crop selector were declared before training. Extra failure interpretation must identify post hoc choices.",
+    "Error color limits use pooled99th percentiles shared within each figure. Full-error maps downsample MSE by area before taking its square root. Main metrics use full-resolution float predictions."
+  ],
+  "source_links": [
+    "https://arxiv.org/html/2205.04437v3",
+    "https://github.com/XPixelGroup/HAT",
+    "https://github.com/JingyunLiang/SwinIR"
+  ],
+  "experiment": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205",
+  "material_run": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/materials_20261207",
+  "material_plan_sha256": "1e07ba17fe48ba6d40c72d978a58be38d51c53051a56e4031e574d2c9da81830",
+  "captions": [
+    {
+      "figure": "figures/main_comparison.png",
+      "point": "Validation-selected final performance; show seed SD and include Bicubic from main_results.csv."
+    },
+    {
+      "figure": "figures/paired_effects.png",
+      "point": "Seed-paired effect and distribution over every test image; image curves average three seeds first."
+    },
+    {
+      "figure": "figures/training_curves.png",
+      "point": "Validation mean/min–max across seeds and L1 blocks; identical original60k schedule."
+    },
+    {
+      "figure": "figures/budget_sensitivity.png",
+      "point": "Compare early and final budgets using one fixed validation selection rule; exact-step sensitivity is available in CSV."
+    },
+    {
+      "figure": "figures/regional_and_cost.png",
+      "point": "Float SR regional MSE on validation and same-device inference cost; no optimizer/metric/save time in latency."
+    },
+    {
+      "figure": "cases/*_main.png",
+      "point": "Fixed seed42 scenes, shared crop/scale; LR/Bicubic/W16/CAB/HAT/HR. Ablation figures add W8/OCAB."
+    }
+  ]
+}

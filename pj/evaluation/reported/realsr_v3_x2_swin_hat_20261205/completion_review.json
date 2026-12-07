@@ -1,0 +1,686 @@
+{
+  "captured": "2026-12-07T06:46:58.797431+08:00",
+  "status": "passed",
+  "source_config_manifest_identity": "passed",
+  "completed_cells": 15,
+  "total_evaluation_images": 2115,
+  "parent_hashes": [
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/parents/hat_random_seed42.pt",
+      "sha256": "42cee80901b9e46ed3a594386e838799390c36f134cd15a3156eb6fa1405b432"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/parents/hat_random_seed7.pt",
+      "sha256": "fca58b32498695d6c9a171747cb3a2692a2e97af1cd29d6993e1d7e9a55f2389"
+    },
+    {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/parents/hat_random_seed2026.pt",
+      "sha256": "6760536c0f58e20cf95366ead72b0c3e0fcceed9123ad77e0280876db5a6101c"
+    }
+  ],
+  "cells": [
+    {
+      "name": "swin_w8_seed42",
+      "train_step": 60000,
+      "selected_step": 56000,
+      "checkpoint_sha256": "003ebc0a86d3210a5da3a9a7e0935faf0b6d22e11c8d7fed5adf412717287eef",
+      "evaluations": [
+        {
+          "split": "val",
+          "images": 41,
+          "psnr": 31.922547428062234,
+          "ssim": 0.8905695832996315
+        },
+        {
+          "split": "test",
+          "images": 100,
+          "psnr": 32.15701216469918,
+          "ssim": 0.9057879522760217
+        }
+      ],
+      "gain_best50k_to_best60k": 0.014840144523585508
+    },
+    {
+      "name": "swin_w16_seed42",
+      "train_step": 60000,
+      "selected_step": 56000,
+      "checkpoint_sha256": "c246b917879bac003a4c8ce9ea080611a0888266539f223946087e1ee2e7af88",
+      "evaluations": [
+        {
+          "split": "val",
+          "images": 41,
+          "psnr": 31.967684073054798,
+          "ssim": 0.8915197618178755
+        },
+        {
+          "split": "test",
+          "images": 100,
+          "psnr": 32.18800694447834,
+          "ssim": 0.9060345358528836
+        }
+      ],
+      "gain_best50k_to_best60k": 0.005592078754109053
+    },
+    {
+      "name": "cab_w16_seed42",
+      "train_step": 60000,
+      "selected_step": 56000,
+      "checkpoint_sha256": "8d9007889c0cb4b268873d83d33f30c7fcba477dfe713cb10c6c66808920cb99",
+      "evaluations": [
+        {
+          "split": "val",
+          "images": 41,
+          "psnr": 32.03062295824997,
+          "ssim": 0.8918672289482805
+        },
+        {
+          "split": "test",
+          "images": 100,
+          "psnr": 32.30788504661741,
+          "ssim": 0.9070806565207877
+        }
+      ],
+      "gain_best50k_to_best60k": 0.015907446087176424
+    },
+    {
+      "name": "oca_w16_seed42",
+      "train_step": 60000,
+      "selected_step": 50000,
+      "checkpoint_sha256": "0d934b1c486178357068adef916aba15df325d37ea736707b2bf29eb4fcbc7a3",
+      "evaluations": [
+        {
+          "split": "val",
+          "images": 41,
+          "psnr": 31.92908469001177,
+          "ssim": 0.8901089606108995
+        },
+        {
+          "split": "test",
+          "images": 100,
+          "psnr": 32.17602424617838,
+          "ssim": 0.9057308868135844
+        }
+      ],
+      "gain_best50k_to_best60k": 0.0
+    },
+    {
+      "name": "hat_w16_seed42",
+      "train_step": 60000,
+      "selected_step": 50000,
+      "checkpoint_sha256": "498e1d46c016f76e3757f0ae3cddb889d8f50658c1e09982afa722d903001104",
+      "evaluations": [
+        {
+          "split": "val",
+          "images": 41,
+          "psnr": 32.01113061687328,
+          "ssim": 0.8906229989331924
+        },
+        {
+          "split": "test",
+          "images": 100,
+          "psnr": 32.294172285039046,
+          "ssim": 0.9068515263791725
+        }
+      ],
+      "gain_best50k_to_best60k": 0.0
+    },
+    {
+      "name": "swin_w8_seed7",
+      "train_step": 60000,
+      "selected_step": 54000,
+      "checkpoint_sha256": "101fedff17ecdb1b6956b9cae58e79ca0f824d916626ad7e8a3b1d64f3e0282c",
+      "evaluations": [
+        {
+          "split": "val",
+          "images": 41,
+          "psnr": 31.934202179424137,
+          "ssim": 0.8905193177881956
+        },
+        {
+          "split": "test",
+          "images": 100,
+          "psnr": 32.173872105428956,
+          "ssim": 0.9058713674210245
+        }
+      ],
+      "gain_best50k_to_best60k": 0.03203104042953697
+    },
+    {
+      "name": "swin_w16_seed7",
+      "train_step": 60000,
+      "selected_step": 54000,
+      "checkpoint_sha256": "4e37f9666314883074cad1f507b29e8a43e5befe881ab13f2de26c9974bf0268",
+      "evaluations": [
+        {
+          "split": "val",
+          "images": 41,
+          "psnr": 31.956868565373885,
+          "ssim": 0.8909171988062181
+        },
+        {
+          "split": "test",
+          "images": 100,
+          "psnr": 32.196214415640384,
+          "ssim": 0.9059612445392742
+        }
+      ],
+      "gain_best50k_to_best60k": 0.021392305238968845
+    },
+    {
+      "name": "cab_w16_seed7",
+      "train_step": 60000,
+      "selected_step": 54000,
+      "checkpoint_sha256": "c133395b123f35bcb2b6bd56dd5216bdf4014e3f17338be81795afcf16ef299e",
+      "evaluations": [
+        {
+          "split": "val",
+          "images": 41,
+          "psnr": 32.03374359471835,
+          "ssim": 0.8922678791952136
+        },
+        {
+          "split": "test",
+          "images": 100,
+          "psnr": 32.33402736770487,
+          "ssim": 0.9072512439532839
+        }
+      ],
+      "gain_best50k_to_best60k": 0.011333497723967412
+    },
+    {
+      "name": "oca_w16_seed7",
+      "train_step": 60000,
+      "selected_step": 56000,
+      "checkpoint_sha256": "b55b02bbe583b7dc9a5557d0a2bef9bec28ccaa904dbf9b83b5ec0d854919694",
+      "evaluations": [
+        {
+          "split": "val",
+          "images": 41,
+          "psnr": 31.926946711169986,
+          "ssim": 0.8903399126298511
+        },
+        {
+          "split": "test",
+          "images": 100,
+          "psnr": 32.18463334126719,
+          "ssim": 0.90584519560493
+        }
+      ],
+      "gain_best50k_to_best60k": 0.020137569060949545
+    },
+    {
+      "name": "hat_w16_seed7",
+      "train_step": 60000,
+      "selected_step": 54000,
+      "checkpoint_sha256": "4530360f840ef75411c3f619883e266ffa415ca15e5344a7031747fb072191c2",
+      "evaluations": [
+        {
+          "split": "val",
+          "images": 41,
+          "psnr": 32.05569868864061,
+          "ssim": 0.8926254565933042
+        },
+        {
+          "split": "test",
+          "images": 100,
+          "psnr": 32.30631028865522,
+          "ssim": 0.9076136864427592
+        }
+      ],
+      "gain_best50k_to_best60k": 0.03007532401251467
+    },
+    {
+      "name": "swin_w8_seed2026",
+      "train_step": 60000,
+      "selected_step": 56000,
+      "checkpoint_sha256": "7b01037820c4caaabeddcc41dbd061edc8db7f0e68a2fc27ded0a45262953246",
+      "evaluations": [
+        {
+          "split": "val",
+          "images": 41,
+          "psnr": 31.91329884963758,
+          "ssim": 0.8902404655560081
+        },
+        {
+          "split": "test",
+          "images": 100,
+          "psnr": 32.15622853657966,
+          "ssim": 0.905194292027311
+        }
+      ],
+      "gain_best50k_to_best60k": 0.01420447418711035
+    },
+    {
+      "name": "swin_w16_seed2026",
+      "train_step": 60000,
+      "selected_step": 56000,
+      "checkpoint_sha256": "6b97041750402008438a3de3e98dd3d7712ecdfc2a40b88e7d0e24cc2c457429",
+      "evaluations": [
+        {
+          "split": "val",
+          "images": 41,
+          "psnr": 31.956778633365136,
+          "ssim": 0.8911081870548215
+        },
+        {
+          "split": "test",
+          "images": 100,
+          "psnr": 32.19910271329885,
+          "ssim": 0.9061965190960833
+        }
+      ],
+      "gain_best50k_to_best60k": 0.02170800468196532
+    },
+    {
+      "name": "cab_w16_seed2026",
+      "train_step": 60000,
+      "selected_step": 56000,
+      "checkpoint_sha256": "7f2eda1d7c04d3846a9f790d2a58401103011a2ff7727734759d53e32353f4c0",
+      "evaluations": [
+        {
+          "split": "val",
+          "images": 41,
+          "psnr": 32.04678052111119,
+          "ssim": 0.8919032736853806
+        },
+        {
+          "split": "test",
+          "images": 100,
+          "psnr": 32.319885384724124,
+          "ssim": 0.907165035646112
+        }
+      ],
+      "gain_best50k_to_best60k": 0.02817137673086023
+    },
+    {
+      "name": "oca_w16_seed2026",
+      "train_step": 60000,
+      "selected_step": 56000,
+      "checkpoint_sha256": "a8f1d04cf7be8a57992dd884e3aaa2d01e1b664d62e0d0aef2ffc6a64c0e3d2b",
+      "evaluations": [
+        {
+          "split": "val",
+          "images": 41,
+          "psnr": 31.925680545625152,
+          "ssim": 0.8910658214128867
+        },
+        {
+          "split": "test",
+          "images": 100,
+          "psnr": 32.202112732419,
+          "ssim": 0.9061953933759167
+        }
+      ],
+      "gain_best50k_to_best60k": 0.02165679522808972
+    },
+    {
+      "name": "hat_w16_seed2026",
+      "train_step": 60000,
+      "selected_step": 56000,
+      "checkpoint_sha256": "4923d7ba3351c3a8e21b2cfc5bcd7fb545657011f5ceae2f4223df329c50c6b2",
+      "evaluations": [
+        {
+          "split": "val",
+          "images": 41,
+          "psnr": 32.036433785058215,
+          "ssim": 0.8917250041877751
+        },
+        {
+          "split": "test",
+          "images": 100,
+          "psnr": 32.27633590131504,
+          "ssim": 0.9072555515830046
+        }
+      ],
+      "gain_best50k_to_best60k": 0.022991244528611787
+    }
+  ],
+  "image_effects": [
+    {
+      "condition": "swin_w16",
+      "reference": "swin_w8",
+      "split": "val",
+      "metric": "psnr_rgb_db",
+      "mean": 0.0370942715566235,
+      "median": 0.04810599270610064,
+      "positive_images": 29,
+      "images": 41,
+      "camera_means": {
+        "canon": 0.03502774992264275,
+        "nikon": 0.03906238739850994
+      }
+    },
+    {
+      "condition": "swin_w16",
+      "reference": "swin_w8",
+      "split": "val",
+      "metric": "ssim_rgb",
+      "mean": 0.0007385936783599912,
+      "median": 0.0004360172579442508,
+      "positive_images": 31,
+      "images": 41,
+      "camera_means": {
+        "canon": 0.0009453125926408493,
+        "nikon": 0.000541718521902031
+      }
+    },
+    {
+      "condition": "swin_w16",
+      "reference": "swin_w8",
+      "split": "test",
+      "metric": "psnr_rgb_db",
+      "mean": 0.032070422236588146,
+      "median": 0.02922653375034893,
+      "positive_images": 65,
+      "images": 100,
+      "camera_means": {
+        "canon": 0.027890245368547065,
+        "nikon": 0.03625059910462923
+      }
+    },
+    {
+      "condition": "swin_w16",
+      "reference": "swin_w8",
+      "split": "test",
+      "metric": "ssim_rgb",
+      "mean": 0.00044622925462794706,
+      "median": 0.0002850026535075415,
+      "positive_images": 70,
+      "images": 100,
+      "camera_means": {
+        "canon": 0.0005192097286893301,
+        "nikon": 0.00037324878056656404
+      }
+    },
+    {
+      "condition": "cab_w16",
+      "reference": "swin_w16",
+      "split": "val",
+      "metric": "psnr_rgb_db",
+      "mean": 0.07660526742856252,
+      "median": 0.10878020625466552,
+      "positive_images": 32,
+      "images": 41,
+      "camera_means": {
+        "canon": 0.09209156999315968,
+        "nikon": 0.0618564078432319
+      }
+    },
+    {
+      "condition": "cab_w16",
+      "reference": "swin_w16",
+      "split": "val",
+      "metric": "ssim_rgb",
+      "mean": 0.0008310780499865145,
+      "median": 0.0007533583443793216,
+      "positive_images": 34,
+      "images": 41,
+      "camera_means": {
+        "canon": 0.0013166728213145906,
+        "nikon": 0.0003686068391978705
+      }
+    },
+    {
+      "condition": "cab_w16",
+      "reference": "swin_w16",
+      "split": "test",
+      "metric": "psnr_rgb_db",
+      "mean": 0.1261579085429421,
+      "median": 0.11215833212222155,
+      "positive_images": 88,
+      "images": 100,
+      "camera_means": {
+        "canon": 0.12998606337319407,
+        "nikon": 0.12232975371269011
+      }
+    },
+    {
+      "condition": "cab_w16",
+      "reference": "swin_w16",
+      "split": "test",
+      "metric": "ssim_rgb",
+      "mean": 0.0011015455439808198,
+      "median": 0.0009552101019331127,
+      "positive_images": 83,
+      "images": 100,
+      "camera_means": {
+        "canon": 0.0010277811622422894,
+        "nikon": 0.00117530992571935
+      }
+    },
+    {
+      "condition": "oca_w16",
+      "reference": "swin_w16",
+      "split": "val",
+      "metric": "psnr_rgb_db",
+      "mean": -0.03320644166230497,
+      "median": -0.015571190726117123,
+      "positive_images": 17,
+      "images": 41,
+      "camera_means": {
+        "canon": -0.02643257333599234,
+        "nikon": -0.03965774483022176
+      }
+    },
+    {
+      "condition": "oca_w16",
+      "reference": "swin_w16",
+      "split": "val",
+      "metric": "ssim_rgb",
+      "mean": -0.0006768176750926203,
+      "median": -0.0003077131575612106,
+      "positive_images": 10,
+      "images": 41,
+      "camera_means": {
+        "canon": -0.0004914552667681371,
+        "nikon": -0.0008533533020683185
+      }
+    },
+    {
+      "condition": "oca_w16",
+      "reference": "swin_w16",
+      "split": "test",
+      "metric": "psnr_rgb_db",
+      "mean": -0.006851251184333774,
+      "median": -0.009045672165078381,
+      "positive_images": 42,
+      "images": 100,
+      "camera_means": {
+        "canon": -0.01363933001033421,
+        "nikon": -6.317235833333625e-05
+      }
+    },
+    {
+      "condition": "oca_w16",
+      "reference": "swin_w16",
+      "split": "test",
+      "metric": "ssim_rgb",
+      "mean": -0.0001402745646032936,
+      "median": -0.00015545032081260013,
+      "positive_images": 39,
+      "images": 100,
+      "camera_means": {
+        "canon": -0.00016647381236476318,
+        "nikon": -0.00011407531684182404
+      }
+    },
+    {
+      "condition": "hat_w16",
+      "reference": "swin_w16",
+      "split": "val",
+      "metric": "psnr_rgb_db",
+      "mean": 0.07397727292609349,
+      "median": 0.06763596305632784,
+      "positive_images": 32,
+      "images": 41,
+      "camera_means": {
+        "canon": 0.08483783484858781,
+        "nikon": 0.06363388061895604
+      }
+    },
+    {
+      "condition": "hat_w16",
+      "reference": "swin_w16",
+      "split": "val",
+      "metric": "ssim_rgb",
+      "mean": 0.00047610401178551726,
+      "median": 0.0006195164582749602,
+      "positive_images": 30,
+      "images": 41,
+      "camera_means": {
+        "canon": 0.0008885866530202162,
+        "nikon": 8.326340108580399e-05
+      }
+    },
+    {
+      "condition": "hat_w16",
+      "reference": "swin_w16",
+      "split": "test",
+      "metric": "psnr_rgb_db",
+      "mean": 0.09783146719724746,
+      "median": 0.09293974645033268,
+      "positive_images": 80,
+      "images": 100,
+      "camera_means": {
+        "canon": 0.09905972657919448,
+        "nikon": 0.09660320781530043
+      }
+    },
+    {
+      "condition": "hat_w16",
+      "reference": "swin_w16",
+      "split": "test",
+      "metric": "ssim_rgb",
+      "mean": 0.0011761549722317881,
+      "median": 0.000682573813539052,
+      "positive_images": 80,
+      "images": 100,
+      "camera_means": {
+        "canon": 0.0011435167206757051,
+        "nikon": 0.001208793223787871
+      }
+    },
+    {
+      "condition": "hat_w16",
+      "reference": "cab_w16",
+      "split": "val",
+      "metric": "psnr_rgb_db",
+      "mean": -0.002627994502469034,
+      "median": -0.007870905883654208,
+      "positive_images": 16,
+      "images": 41,
+      "camera_means": {
+        "canon": -0.007253735144571867,
+        "nikon": 0.0017774727757241407
+      }
+    },
+    {
+      "condition": "hat_w16",
+      "reference": "cab_w16",
+      "split": "val",
+      "metric": "ssim_rgb",
+      "mean": -0.00035497403820099725,
+      "median": -9.190268711815423e-05,
+      "positive_images": 17,
+      "images": 41,
+      "camera_means": {
+        "canon": -0.00042808616829437447,
+        "nikon": -0.00028534343811206656
+      }
+    },
+    {
+      "condition": "hat_w16",
+      "reference": "cab_w16",
+      "split": "test",
+      "metric": "psnr_rgb_db",
+      "mean": -0.028326441345694633,
+      "median": -0.022742223421258125,
+      "positive_images": 37,
+      "images": 100,
+      "camera_means": {
+        "canon": -0.030926336793999594,
+        "nikon": -0.02572654589738967
+      }
+    },
+    {
+      "condition": "hat_w16",
+      "reference": "cab_w16",
+      "split": "test",
+      "metric": "ssim_rgb",
+      "mean": 7.46094282509683e-05,
+      "median": -8.885733871510926e-05,
+      "positive_images": 36,
+      "images": 100,
+      "camera_means": {
+        "canon": 0.00011573555843341555,
+        "nikon": 3.348329806852106e-05
+      }
+    },
+    {
+      "condition": "hat_w16",
+      "reference": "oca_w16",
+      "split": "val",
+      "metric": "psnr_rgb_db",
+      "mean": 0.10718371458839847,
+      "median": 0.10943454028863187,
+      "positive_images": 37,
+      "images": 41,
+      "camera_means": {
+        "canon": 0.11127040818458014,
+        "nikon": 0.10329162544917782
+      }
+    },
+    {
+      "condition": "hat_w16",
+      "reference": "oca_w16",
+      "split": "val",
+      "metric": "ssim_rgb",
+      "mean": 0.0011529216868781376,
+      "median": 0.000944492784801317,
+      "positive_images": 35,
+      "images": 41,
+      "camera_means": {
+        "canon": 0.0013800419197883532,
+        "nikon": 0.0009366167031541226
+      }
+    },
+    {
+      "condition": "hat_w16",
+      "reference": "oca_w16",
+      "split": "test",
+      "metric": "psnr_rgb_db",
+      "mean": 0.10468271838158123,
+      "median": 0.10372167711046862,
+      "positive_images": 84,
+      "images": 100,
+      "camera_means": {
+        "canon": 0.1126990565895287,
+        "nikon": 0.09666638017363377
+      }
+    },
+    {
+      "condition": "hat_w16",
+      "reference": "oca_w16",
+      "split": "test",
+      "metric": "ssim_rgb",
+      "mean": 0.0013164295368350816,
+      "median": 0.0008452909620742337,
+      "positive_images": 83,
+      "images": 100,
+      "camera_means": {
+        "canon": 0.0013099905330404681,
+        "nikon": 0.0013228685406296951
+      }
+    }
+  ],
+  "publication_recovery": {
+    "previous_published_cells": 13,
+    "actual_completed_cells": 15,
+    "cause": "Main-account-owned reports/publish.lock was0644; xiangfeng report subprocess could not open it for append.",
+    "action": "Reran unmodified frozen publisher under main account and set this project lock to0660.",
+    "training_or_weights_changed": false,
+    "old_lane_failure_records_preserved": true
+  },
+  "gpu_audit": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_swin_hat_20261205/completion_gpu_audit.json",
+  "plan_decision": "Finish diagnostics, cost measurements, figures and report. No new long training in the required completion scope; retain unequal-capacity limitation."
+}

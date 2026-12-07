@@ -1,0 +1,28 @@
+{
+  "model": {
+    "architecture": "imdn",
+    "scale": 2,
+    "n_feats": 64
+  },
+  "training": {
+    "seed": 7,
+    "patch_size": 64,
+    "batch_size": 8,
+    "max_steps": 20000,
+    "learning_rate": 0.0001,
+    "min_learning_rate": 1e-06,
+    "validate_every": 1000,
+    "log_every": 100,
+    "num_workers": 2,
+    "cache_images": 365,
+    "validation_cache_images": 41,
+    "validate_initial": true,
+    "module_diagnostics_every": 1000
+  },
+  "evaluation": {
+    "border": 0,
+    "data_range": 1.0,
+    "ssim_win_size": 11,
+    "ssim_sigma": 1.5
+  }
+}

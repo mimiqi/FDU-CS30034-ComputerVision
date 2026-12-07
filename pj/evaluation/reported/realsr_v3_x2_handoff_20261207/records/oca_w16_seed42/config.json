@@ -1,0 +1,62 @@
+{
+  "model": {
+    "network": {
+      "img_size": 64,
+      "in_chans": 3,
+      "upscale": 2,
+      "embed_dim": 180,
+      "depths": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "num_heads": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "mlp_ratio": 2,
+      "compress_ratio": 3,
+      "squeeze_factor": 30,
+      "conv_scale": 0.01,
+      "overlap_ratio": 0.5,
+      "img_range": 1.0,
+      "upsampler": "pixelshuffle",
+      "resi_connection": "1conv",
+      "drop_path_rate": 0.1
+    },
+    "activation_checkpoint": true,
+    "attention_window_batch_size": 64
+  },
+  "training": {
+    "patch_size": 64,
+    "batch_size": 8,
+    "max_steps": 60000,
+    "learning_rate": 0.0002,
+    "min_learning_rate": 1e-06,
+    "betas": [
+      0.9,
+      0.99
+    ],
+    "validate_every": 2000,
+    "log_every": 100,
+    "num_workers": 2,
+    "cache_images": 64,
+    "validation_cache_images": 41,
+    "validate_initial": true,
+    "module_diagnostics_every": 2000,
+    "seed": 42
+  },
+  "evaluation": {
+    "border": 0,
+    "data_range": 1.0,
+    "ssim_win_size": 11,
+    "ssim_sigma": 1.5
+  }
+}

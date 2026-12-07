@@ -1,0 +1,62 @@
+[
+  {
+    "requirement": "数据处理",
+    "points": 15,
+    "assets": [
+      "experiment_conditions.json",
+      "reproduction/experiment_plan.json"
+    ],
+    "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/xiangfeng/realsr_v3_x2_20261202/manifests/realsr_v3_x2_seed42.json"
+  },
+  {
+    "requirement": "网络模型实现",
+    "points": 20,
+    "assets": [
+      "tables/model_conditions.csv",
+      "experiment_conditions.json"
+    ],
+    "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/source/sr_lineage/models.py"
+  },
+  {
+    "requirement": "损失函数与训练",
+    "points": 20,
+    "assets": [
+      "figures/training_curves.png",
+      "figures/training_curves.pdf",
+      "tables/validation_curves.csv"
+    ],
+    "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/runs"
+  },
+  {
+    "requirement": "指标与基线比较",
+    "points": 15,
+    "assets": [
+      "tables/main_results.csv",
+      "tables/seed_paired_effects.csv",
+      "tables/camera_paired_effects.csv",
+      "baseline_audit.json"
+    ]
+  },
+  {
+    "requirement": "结果展示",
+    "points": 10,
+    "assets": [
+      "cases/*_main.png",
+      "cases/*_ablation.png",
+      "cases/*_global_error.png",
+      "tables/case_selection.csv",
+      "tables/case_metrics.csv"
+    ]
+  },
+  {
+    "requirement": "体现自身思考",
+    "points": 20,
+    "assets": [
+      "tables/regional_paired_effects.csv",
+      "figures/budget_sensitivity.png",
+      "figures/regional_and_cost.png",
+      "material_notes.json"
+    ],
+    "note": "提供受控比较、失败现象和成本取舍的证据；不代写最终报告或承诺评分。"
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "imdn": {
+    "repository": "https://github.com/Zheng222/IMDN",
+    "commit": "8f158e6a5ac9db6e5857d9159fd4a6c4214da574",
+    "files": {
+      "model/architecture.py": "IMDN class copied verbatim; only imports adapted",
+      "model/block.py": "verbatim"
+    },
+    "original_sha256": {
+      "model/architecture.py": "10f56909afbfd22217534bd4462eb30f729a6d9ec025179634b3e916e8359f22",
+      "model/block.py": "99a4e3bbc5fa06b85ef54e6e39dd605912abb42f553a64f069f910f7d3048d1c"
+    }
+  },
+  "swinir_light": {
+    "repository": "https://github.com/JingyunLiang/SwinIR",
+    "commit": "6545850fbf8df298df73d81f3e8cba638787c8bd",
+    "files": {
+      "models/network_swinir.py": "Original code with one adapter: skip reflect padding when both pads are zero; numerical forward unchanged and no unnecessary padding backward on CUDA."
+    },
+    "license": "SwinIR_LICENSE",
+    "original_sha256": {
+      "models/network_swinir.py": "9e143898679ebeebc5d2fc94ad1b89c38aa4a4d43da4e0fcba0f93e476994913"
+    }
+  },
+  "hat_l": {
+    "repository": "https://github.com/XPixelGroup/HAT",
+    "commit": "1638a9a822581657811867bf670717f8371fc3e5",
+    "original_sha256": {
+      "hat/archs/hat_arch.py": "81d8cecf491975246c9ebb20480898c656f59de020f38b05daa68741e426117f"
+    },
+    "license": "HAT_LICENSE",
+    "adaptation": "BasicSR registration removed; timm tuple/truncated-normal helpers; wrapper applies official model-level reflect padding and training RHAG recomputation. After a measured full-image OOM, inference OCAB attention is evaluated in batches of independent windows; full-image features, global channel pooling and learned weights are preserved. Original snapshot retained; this is an implementation memory adaptation, not a research module.",
+    "variant_note": "Official HAT-L x2 ImageNet-pretrain config"
+  },
+  "atd_v2": {
+    "repository": "https://github.com/CVL-UESTC/Adaptive-Token-Dictionary",
+    "commit": "c064084c3a33724e850ec03532fc6ddc7d7a0828",
+    "original_sha256": {
+      "basicsr/archs/atd_arch.py": "756df7a6eec63104c89c91646e1fd234df4d055a7d3e5b0bc13f857392f15b7a"
+    },
+    "license": "ATD_LICENSE",
+    "adaptation": "Remove BasicSR registration; HAT uses timm to_2tuple/trunc_normal_ helpers. Architecture body otherwise unchanged. Runtime HAT padding and optional activation recomputation are in large.py.",
+    "variant_note": "TPAMI 2026 v2; use v2/SR weights, not v1 with the same filename."
+  }
+}

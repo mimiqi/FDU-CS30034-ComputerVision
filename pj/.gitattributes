@@ -6,3 +6,9 @@ evaluation/prepare_refinement.py text eol=lf
 # Preserve the original byte stream of published evaluation records.
 evaluation/reported/**/*.csv -text
 evaluation/reported/**/*.json -text
+
+# Preserve the same source bytes across platforms for all trained packages.
+sr/**/*.py text eol=lf
+sr_lineage/*.py text eol=lf
+sr_refine/*.py text eol=lf
+sr_parallel/*.py text eol=lf

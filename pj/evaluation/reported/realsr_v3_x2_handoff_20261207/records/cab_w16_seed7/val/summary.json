@@ -1,0 +1,174 @@
+{
+  "status": "measured",
+  "method": "cab_w16_seed7",
+  "split": "val",
+  "image_count": 41,
+  "psnr_rgb_db": 32.03374359471835,
+  "ssim_rgb": 0.8922678791952136,
+  "mean_forward_ms": 9876.811056292798,
+  "source_sha256": "6c6e19c03f3e427aa756291909beb6da85fd57c6a72d0e134457c40fbcf27d9a",
+  "manifest_sha256": "aa1527f538952b9f0a22ed4eacd9fa7e9e9f8dda39acc295c7f66108eb0b422e",
+  "checkpoint_sha256": "c133395b123f35bcb2b6bd56dd5216bdf4014e3f17338be81795afcf16ef299e",
+  "checkpoint_step": 54000,
+  "parameters": 19002959,
+  "parent": {
+    "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/parents/hat_random_seed7.pt",
+    "sha256": "fca58b32498695d6c9a171747cb3a2692a2e97af1cd29d6993e1d7e9a55f2389",
+    "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/source",
+    "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+    "step": 0,
+    "type": "random_untrained_full_hat_w16",
+    "seed": 7
+  },
+  "config": {
+    "model": {
+      "network": {
+        "img_size": 64,
+        "in_chans": 3,
+        "upscale": 2,
+        "embed_dim": 180,
+        "depths": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "num_heads": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "mlp_ratio": 2,
+        "compress_ratio": 3,
+        "squeeze_factor": 30,
+        "conv_scale": 0.01,
+        "overlap_ratio": 0.5,
+        "img_range": 1.0,
+        "upsampler": "pixelshuffle",
+        "resi_connection": "1conv",
+        "drop_path_rate": 0.1
+      },
+      "activation_checkpoint": true,
+      "attention_window_batch_size": 64
+    },
+    "training": {
+      "patch_size": 64,
+      "batch_size": 8,
+      "max_steps": 60000,
+      "learning_rate": 0.0002,
+      "min_learning_rate": 1e-06,
+      "betas": [
+        0.9,
+        0.99
+      ],
+      "validate_every": 2000,
+      "log_every": 100,
+      "num_workers": 2,
+      "cache_images": 64,
+      "validation_cache_images": 41,
+      "validate_initial": true,
+      "module_diagnostics_every": 2000,
+      "seed": 7
+    },
+    "evaluation": {
+      "border": 0,
+      "data_range": 1.0,
+      "ssim_win_size": 11,
+      "ssim_sigma": 1.5
+    }
+  },
+  "protocol": {
+    "border": 0,
+    "data_range": 1.0,
+    "ssim_win_size": 11,
+    "ssim_sigma": 1.5,
+    "color": "RGB",
+    "prediction_clipping": [
+      0.0,
+      1.0
+    ],
+    "quantize_before_metrics": false,
+    "psnr": "10*log10(1/MSE), with MSE averaged over H,W,RGB",
+    "ssim": "Gaussian, K1=0.01,K2=0.03,population covariance, mean of RGB channel SSIM",
+    "aggregation": "unweighted arithmetic mean of per-image scores",
+    "bicubic": "torch.interpolate(scale_factor=2,mode=bicubic,align_corners=False,antialias=False)"
+  },
+  "environment": {
+    "python": "3.10.18",
+    "platform": "Linux-5.14.0-503.14.1.el9_5.x86_64-x86_64-with-glibc2.34",
+    "packages": {
+      "torch": "2.6.0",
+      "numpy": "2.2.6",
+      "Pillow": "11.3.0",
+      "scikit-image": "0.25.2",
+      "matplotlib": "3.10.5",
+      "timm": "1.0.19"
+    },
+    "device": "cuda",
+    "device_name": "NVIDIA A40",
+    "cuda_runtime": "12.4",
+    "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+    "precision": {
+      "dtype": "float32",
+      "autocast": false,
+      "cudnn_allow_tf32": false,
+      "matmul_allow_tf32": false,
+      "deterministic": true
+    }
+  },
+  "inference": {
+    "mode": "full-image",
+    "tiling": false,
+    "self_ensemble": false,
+    "timing": "one forward/image, no warmup; diagnostic timing only"
+  },
+  "visualization_ids": [
+    "RealSR(V3)/Canon/Train/2/Canon_003",
+    "RealSR(V3)/Canon/Train/2/Canon_004",
+    "RealSR(V3)/Canon/Train/2/Canon_014",
+    "RealSR(V3)/Canon/Train/2/Canon_031",
+    "RealSR(V3)/Canon/Train/2/Canon_045",
+    "RealSR(V3)/Canon/Train/2/Canon_046",
+    "RealSR(V3)/Canon/Train/2/Canon_065",
+    "RealSR(V3)/Canon/Train/2/Canon_067",
+    "RealSR(V3)/Canon/Train/2/Canon_077",
+    "RealSR(V3)/Canon/Train/2/Canon_102",
+    "RealSR(V3)/Canon/Train/2/Canon_112",
+    "RealSR(V3)/Canon/Train/2/Canon_122",
+    "RealSR(V3)/Canon/Train/2/Canon_129",
+    "RealSR(V3)/Canon/Train/2/Canon_131",
+    "RealSR(V3)/Canon/Train/2/Canon_137",
+    "RealSR(V3)/Canon/Train/2/Canon_159",
+    "RealSR(V3)/Canon/Train/2/Canon_168",
+    "RealSR(V3)/Canon/Train/2/Canon_171",
+    "RealSR(V3)/Canon/Train/2/Canon_188",
+    "RealSR(V3)/Canon/Train/2/Canon_194",
+    "RealSR(V3)/Nikon/Train/2/Nikon_003",
+    "RealSR(V3)/Nikon/Train/2/Nikon_010",
+    "RealSR(V3)/Nikon/Train/2/Nikon_012",
+    "RealSR(V3)/Nikon/Train/2/Nikon_015",
+    "RealSR(V3)/Nikon/Train/2/Nikon_039",
+    "RealSR(V3)/Nikon/Train/2/Nikon_044",
+    "RealSR(V3)/Nikon/Train/2/Nikon_045",
+    "RealSR(V3)/Nikon/Train/2/Nikon_048",
+    "RealSR(V3)/Nikon/Train/2/Nikon_069",
+    "RealSR(V3)/Nikon/Train/2/Nikon_071",
+    "RealSR(V3)/Nikon/Train/2/Nikon_081",
+    "RealSR(V3)/Nikon/Train/2/Nikon_084",
+    "RealSR(V3)/Nikon/Train/2/Nikon_086",
+    "RealSR(V3)/Nikon/Train/2/Nikon_102",
+    "RealSR(V3)/Nikon/Train/2/Nikon_107",
+    "RealSR(V3)/Nikon/Train/2/Nikon_130",
+    "RealSR(V3)/Nikon/Train/2/Nikon_134",
+    "RealSR(V3)/Nikon/Train/2/Nikon_159",
+    "RealSR(V3)/Nikon/Train/2/Nikon_166",
+    "RealSR(V3)/Nikon/Train/2/Nikon_180",
+    "RealSR(V3)/Nikon/Train/2/Nikon_195"
+  ],
+  "png_role": "display only; metrics computed before uint8 conversion"
+}

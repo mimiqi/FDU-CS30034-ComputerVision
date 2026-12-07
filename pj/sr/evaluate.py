@@ -35,6 +35,7 @@ def main():
     parser.add_argument("--warmup", type=int, default=1)
     parser.add_argument("--repeats", type=int, default=3)
     parser.add_argument("--save-images", action="store_true")
+    parser.add_argument("--label", help="Result identity, e.g. imdn_pretrained or imdn_finetuned")
     args = parser.parse_args()
     if args.output.exists():
         raise FileExistsError(f"Use a new evaluation directory: {args.output}")
@@ -61,7 +62,7 @@ def main():
         writer.writeheader()
         writer.writerows(rows)
     summary = {
-        "status": "measured", "method": method, "split": args.split, **scores,
+        "status": "measured", "method": args.label or method, "variant": method, "split": args.split, **scores,
         "parameters": parameters, "manifest_sha256": pairs.manifest_sha256,
         "protocol": metric_description(protocol), "environment": environment(device),
         "seed": checkpoint["config"]["training"]["seed"] if checkpoint else None,
@@ -70,6 +71,14 @@ def main():
         "training_source_sha256": checkpoint["source_sha256"] if checkpoint else None,
         "training_policy": {key: value for key, value in checkpoint["config"]["training"].items() if key != "seed"} if checkpoint else None,
         "model_config": checkpoint["config"]["model"] if checkpoint else None,
+        "initialization": checkpoint.get("initialization") if checkpoint else None,
+        "inference": {"mode": "full-image", "self_ensemble": False,
+                      "padding": ({
+                          "swinir_light": "native reflect to window multiple then crop to original x2 extent",
+                          "hat_l": "official reflect padding and crop; independent OCAB attention windows batched without spatial image tiling",
+                          "atd_v2": "native flip-concatenation to window multiple then crop to original x2 extent",
+                      }.get(checkpoint["variant"], "native convolution padding")
+                          if checkpoint else "native convolution padding")},
         "timing": {"warmup_per_image": args.warmup, "repeats_per_image": args.repeats,
                    "scope": "full-image forward only; excludes transfers, clipping, metrics and saving",
                    "input_sizes": "per_image.csv; variable size, not an equal-resolution latency benchmark"},

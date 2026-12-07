@@ -1,0 +1,69 @@
+{
+  "family": "mambairv2",
+  "model": {
+    "upscale": 2,
+    "in_chans": 3,
+    "img_size": 64,
+    "img_range": 1.0,
+    "embed_dim": 174,
+    "d_state": 16,
+    "depths": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "num_heads": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "window_size": 16,
+    "inner_rank": 64,
+    "num_tokens": 128,
+    "convffn_kernel_size": 5,
+    "mlp_ratio": 2.0,
+    "upsampler": "pixelshuffle",
+    "resi_connection": "1conv"
+  },
+  "training": {
+    "seed": 42,
+    "batch_size": 8,
+    "max_steps": 20000,
+    "learning_rate": 0.0001,
+    "min_learning_rate": 1e-06,
+    "validate_every": 1000,
+    "log_every": 100,
+    "num_workers": 2,
+    "cache_images": 365,
+    "validation_cache_images": 41,
+    "warmup_steps": 0,
+    "microbatch": 2,
+    "amp": false,
+    "ema_decay": null,
+    "patch_size": 64
+  },
+  "evaluation": {
+    "border": 0,
+    "data_range": 1.0,
+    "ssim_win_size": 11,
+    "ssim_sigma": 1.5
+  },
+  "sampling": {
+    "validation_seed": 0,
+    "final_seeds": [
+      0,
+      1,
+      2
+    ],
+    "policy": "SHA256(base_seed, image_id), native stochastic Gumbel routing retained"
+  },
+  "loss": {
+    "type": "l1"
+  }
+}

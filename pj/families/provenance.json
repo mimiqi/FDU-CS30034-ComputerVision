@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-12-02T14:41:39.008251+00:00",
+  "mambairv2": {
+    "source": "https://github.com/csguoh/MambaIR",
+    "commit": "33d7b3460c4665229334cc8de38c7f4c766ed3be",
+    "original_sha256": "89123f88ed2bcd343dcb64515453046eeec92321d4ebc727d99bbf7ad7f1051c",
+    "adaptation": "Registry removed; to_2tuple/trunc_normal_ imported from timm. Native stochastic Gumbel routing retained. Independent window attention batches bounded at64, with cyclic mask alignment; global state-space sequence is intact. Global batch8 via microbatch2."
+  },
+  "resshift": {
+    "source": "https://github.com/zsyOAOA/ResShift",
+    "commit": "bb03b7d21614cace01787e097c8a6ab6b945227d",
+    "adaptation": "Vendored models/ldm bytes unchanged; project wrapper supplies paired data and explicit scale-transfer initialization."
+  }
+}

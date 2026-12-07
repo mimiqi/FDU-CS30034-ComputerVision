@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "captured": "2026-12-07T10:31:41.952137+08:00",
+  "manifest_sha256": "6669f5e7e119ee7e2ebda80dc3ffbdcebb8e71e7bda9003413edbb74d7a9d793",
+  "hashed_files": 77,
+  "valid_local_links": 120,
+  "training_source_config_manifest_identity": "passed",
+  "regional_images_verified": 615,
+  "max_rgb_psnr_delta": 0,
+  "max_rgb_ssim_delta": 0,
+  "original_final_report_unchanged": true,
+  "all20_csv_unchanged_by_layout_revision": true,
+  "layout_revision": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/materials_20261207/inspection/layout_revision.json",
+  "visual_spot_checks": [
+    "materials/figures/regional_and_cost.png",
+    "materials/cases/val_Nikon_069_main.png"
+  ],
+  "gpu_holder_only_cards": 4,
+  "new_training_updates": 0
+}

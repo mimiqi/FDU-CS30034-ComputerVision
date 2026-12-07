@@ -24,8 +24,9 @@ def file_hash(path: str | Path) -> str:
 
 def source_hash() -> str:
     digest = hashlib.sha256()
-    for path in sorted(Path(__file__).parent.glob("*.py")):
-        digest.update(path.name.encode("utf-8"))
+    root = Path(__file__).parent
+    for path in sorted(root.rglob("*.py")):
+        digest.update(path.relative_to(root).as_posix().encode("utf-8"))
         digest.update(path.read_bytes())
     return digest.hexdigest()
 
@@ -70,6 +71,9 @@ def seed_everything(seed: int) -> None:
         torch.cuda.manual_seed_all(seed)
     torch.backends.cudnn.benchmark = False
     torch.backends.cudnn.deterministic = True
+    torch.backends.cudnn.allow_tf32 = False
+    torch.backends.cuda.matmul.allow_tf32 = False
+    torch.set_float32_matmul_precision("highest")
     # Unsupported nondeterministic operations fail instead of silently changing policy.
     torch.use_deterministic_algorithms(True)
 
@@ -87,7 +91,7 @@ def get_device(name: str) -> torch.device:
 
 def environment(device: torch.device) -> dict:
     packages = {}
-    for package in ("torch", "numpy", "Pillow", "scikit-image", "matplotlib"):
+    for package in ("torch", "numpy", "Pillow", "scikit-image", "matplotlib", "timm"):
         try:
             packages[package] = importlib.metadata.version(package)
         except importlib.metadata.PackageNotFoundError:
@@ -100,6 +104,10 @@ def environment(device: torch.device) -> dict:
         "device_name": torch.cuda.get_device_name(device) if device.type == "cuda" else platform.processor(),
         "cuda_runtime": torch.version.cuda,
         "source_sha256": source_hash(),
+        "precision": {"dtype": "float32", "autocast": False,
+                      "cudnn_allow_tf32": torch.backends.cudnn.allow_tf32,
+                      "matmul_allow_tf32": torch.backends.cuda.matmul.allow_tf32,
+                      "deterministic": torch.are_deterministic_algorithms_enabled()},
     }
 
 

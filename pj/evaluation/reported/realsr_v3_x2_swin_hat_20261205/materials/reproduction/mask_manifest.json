@@ -1,0 +1,425 @@
+{
+  "status": "complete",
+  "masks": [
+    {
+      "id": "RealSR(V3)/Canon/Train/2/Canon_003",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Canon/Train/2/Canon_003.png",
+      "sha256": "e2e9b30d8c084c078bf2bbc04742ed3a6b875e7679400d77ad5020a2a0d94fc2",
+      "counts": [
+        448000,
+        346266,
+        325734
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Canon/Train/2/Canon_004",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Canon/Train/2/Canon_004.png",
+      "sha256": "b3baa7daaee1d2f6157b5078656428af92f26565d07323d07d05b340d5f32ad4",
+      "counts": [
+        448000,
+        357339,
+        314661
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Canon/Train/2/Canon_014",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Canon/Train/2/Canon_014.png",
+      "sha256": "573cf4c17829e18bdcb3adfebed221a486da2a389d3fe10d3b0d9aeed32fc266",
+      "counts": [
+        448000,
+        309288,
+        362712
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Canon/Train/2/Canon_031",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Canon/Train/2/Canon_031.png",
+      "sha256": "444809b49af3aef5ff3f0497484d9959f2ba558d59201b8299cdb59c5c1b2d23",
+      "counts": [
+        504000,
+        449037,
+        306963
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Canon/Train/2/Canon_045",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Canon/Train/2/Canon_045.png",
+      "sha256": "b5933462f3bca4a5615776113375bf5b18616142aee7099e8f146bbcad536189",
+      "counts": [
+        504000,
+        307240,
+        448760
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Canon/Train/2/Canon_046",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Canon/Train/2/Canon_046.png",
+      "sha256": "7e45fb134d43154b672e104f9726569d8a09932cb2ec08be5ebed53bd9503c1d",
+      "counts": [
+        504000,
+        337421,
+        418579
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Canon/Train/2/Canon_065",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Canon/Train/2/Canon_065.png",
+      "sha256": "13686aba62b77936b00a4bc2fe410d8c9c9406009fecf842a601e10d97181a89",
+      "counts": [
+        504000,
+        236343,
+        519657
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Canon/Train/2/Canon_067",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Canon/Train/2/Canon_067.png",
+      "sha256": "cd63c95c52c51704a6ac16a5fbf1bcf72a7d1fef3a671cd871930b2a789bcbc3",
+      "counts": [
+        504000,
+        263221,
+        492779
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Canon/Train/2/Canon_077",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Canon/Train/2/Canon_077.png",
+      "sha256": "b1ec55b884106c5c9ec8b8534307998aaf29665405ece87558b40d720b5ab5a6",
+      "counts": [
+        728000,
+        599816,
+        492184
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Canon/Train/2/Canon_102",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Canon/Train/2/Canon_102.png",
+      "sha256": "cb8700ac0edabb0a04d58e8dc283a6c06a88f43125a9ccd994c4cdb03665f2b1",
+      "counts": [
+        480000,
+        233165,
+        486835
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Canon/Train/2/Canon_112",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Canon/Train/2/Canon_112.png",
+      "sha256": "6df0ebc22c22fe3905e1e80b74a6c911ef09a209ae667bf1d8155f24531c9520",
+      "counts": [
+        480000,
+        491513,
+        228487
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Canon/Train/2/Canon_122",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Canon/Train/2/Canon_122.png",
+      "sha256": "160996eddf5219c7b62aaccc3b37b7ee4e344b2954aa9e6918c3b99db8db5106",
+      "counts": [
+        384000,
+        319766,
+        256234
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Canon/Train/2/Canon_129",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Canon/Train/2/Canon_129.png",
+      "sha256": "01aa63caf14e39fa735563338620733ef46369833d1f9ac438e5add32928875f",
+      "counts": [
+        384000,
+        346227,
+        229773
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Canon/Train/2/Canon_131",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Canon/Train/2/Canon_131.png",
+      "sha256": "340241a79aeb954acb1983d7ac05a744ca45914c39b3630812f68953e3aa377a",
+      "counts": [
+        2392001,
+        3469180,
+        118819
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Canon/Train/2/Canon_137",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Canon/Train/2/Canon_137.png",
+      "sha256": "0f7d0e5c62265478e0c782d741e082e86a9f70af41c5c65ce98b396e654fee5a",
+      "counts": [
+        600000,
+        317433,
+        582567
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Canon/Train/2/Canon_159",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Canon/Train/2/Canon_159.png",
+      "sha256": "01eeba15ddce59e184bebf7f3a7ed105414af74dd44c4f2d7b314d51174b0734",
+      "counts": [
+        320000,
+        247459,
+        232541
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Canon/Train/2/Canon_168",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Canon/Train/2/Canon_168.png",
+      "sha256": "b18090cc7dcd1ad55fb23e79eaa5c66c3109bf72a981bc597623b8f9d6230f67",
+      "counts": [
+        400000,
+        323797,
+        276203
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Canon/Train/2/Canon_171",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Canon/Train/2/Canon_171.png",
+      "sha256": "018cb1708e3e6b59f7c39d177dd568ddf99d094f3d8c20c80d6914002b12aca6",
+      "counts": [
+        400000,
+        399288,
+        200712
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Canon/Train/2/Canon_188",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Canon/Train/2/Canon_188.png",
+      "sha256": "070de78f6a65e29a88501cef62a43762a4ed405af5ec3a38227aaeb769ca9c96",
+      "counts": [
+        400000,
+        493092,
+        106908
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Canon/Train/2/Canon_194",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Canon/Train/2/Canon_194.png",
+      "sha256": "01ff29803194167c5c3cc49720f89697146a5391173845ebedd8d8ab14b2aebc",
+      "counts": [
+        1080000,
+        1116168,
+        503832
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_003",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Nikon/Train/2/Nikon_003.png",
+      "sha256": "1c8d38acfd8da1828d4e9b61a0871175fc28d4db44fe8feb9a2793ee4e486f81",
+      "counts": [
+        598000,
+        394791,
+        502209
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_010",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Nikon/Train/2/Nikon_010.png",
+      "sha256": "570a983003b15467c9700fb81f192c9bcd14e8289b11773155393cedc60fe6cf",
+      "counts": [
+        418000,
+        329425,
+        297575
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_012",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Nikon/Train/2/Nikon_012.png",
+      "sha256": "5c4bbae0bc8f4dda18987bf2f04e592b4325686082d163ac7bc7399937a8b637",
+      "counts": [
+        1247000,
+        1190121,
+        680379
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_015",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Nikon/Train/2/Nikon_015.png",
+      "sha256": "e17f3e2397f5a445359e79cc5629d580ca8ca8ebb4e27e132fb84b81a860bcef",
+      "counts": [
+        2080001,
+        1483684,
+        1636315
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_039",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Nikon/Train/2/Nikon_039.png",
+      "sha256": "96bf72a507deb0627ccf1f3228813021d04ffa32c48c9e2a7f5bff08e4a08b49",
+      "counts": [
+        1512000,
+        772831,
+        1495169
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_044",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Nikon/Train/2/Nikon_044.png",
+      "sha256": "704db2d3eb7e0ab410ed53f0f022aeb8665618b0a15ef081d7a64571a47458bf",
+      "counts": [
+        896001,
+        930442,
+        413557
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_045",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Nikon/Train/2/Nikon_045.png",
+      "sha256": "f1999896fb89c730090279b2c95e89269566e126aa106b1274c2ad0af3aa4188",
+      "counts": [
+        1280000,
+        1897390,
+        22610
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_048",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Nikon/Train/2/Nikon_048.png",
+      "sha256": "1dfa714804f3d99d14f232aebc27d12ba2d29e6d2d9975f07605cd340307152a",
+      "counts": [
+        800000,
+        732743,
+        467257
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_069",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Nikon/Train/2/Nikon_069.png",
+      "sha256": "9d4772a014b8a1f464f5718aa2dac0a6c994623e32acd8124923f68d59b3274f",
+      "counts": [
+        720000,
+        921091,
+        158909
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_071",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Nikon/Train/2/Nikon_071.png",
+      "sha256": "c65894ae32e907403dacb4619cea0666119050fe430b57c39c01c9ebe2344c07",
+      "counts": [
+        1224002,
+        810111,
+        1025887
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_081",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Nikon/Train/2/Nikon_081.png",
+      "sha256": "69ba6b3a4b27e070c8475e0922a77ae918a01b6eb74f84b083ca92a65afed465",
+      "counts": [
+        1232000,
+        1205186,
+        642814
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_084",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Nikon/Train/2/Nikon_084.png",
+      "sha256": "0c1b3021948dbde098013a9c3636a939f058765d62c9ee9319701ce4349d6809",
+      "counts": [
+        1800000,
+        1631118,
+        1068882
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_086",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Nikon/Train/2/Nikon_086.png",
+      "sha256": "55cf8a6270c0d5e94fb4d4617dbd01be88a223ce5357d0f57892d6aa7d73f95f",
+      "counts": [
+        784000,
+        860662,
+        315338
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_102",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Nikon/Train/2/Nikon_102.png",
+      "sha256": "1a7b14f91b5e23276b7c69ab73c9842e61f402af587766bd49a837def47e8fbc",
+      "counts": [
+        576000,
+        681567,
+        182433
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_107",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Nikon/Train/2/Nikon_107.png",
+      "sha256": "67eab452385a37788f9cab749a6b8868fa8adcd01e3efa774f1a3736d988c723",
+      "counts": [
+        1296001,
+        477133,
+        1466866
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_130",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Nikon/Train/2/Nikon_130.png",
+      "sha256": "29e733f96c340a6f284410c388e835a6061b953d05512185340efc9c02da7b90",
+      "counts": [
+        600000,
+        459747,
+        440253
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_134",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Nikon/Train/2/Nikon_134.png",
+      "sha256": "a30d0207062554f259b541e64e8ab0df45933169b2b15db40ce999631e4c0e89",
+      "counts": [
+        1440000,
+        1409360,
+        750640
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_159",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Nikon/Train/2/Nikon_159.png",
+      "sha256": "9f323afea94c425c5ded2941800b91ccb0aa10d5cfcfaf1012376e8ce9ca80a9",
+      "counts": [
+        2112001,
+        1012002,
+        2155997
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_166",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Nikon/Train/2/Nikon_166.png",
+      "sha256": "e93ef47a1ca72a7df6bcdb21c59f9cde64cf3e154f99bbc65d80ff9809008f34",
+      "counts": [
+        832000,
+        45837,
+        1202163
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_180",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Nikon/Train/2/Nikon_180.png",
+      "sha256": "db0a1e484d3b7ed64150893bd738d6d4b377db23d288751148f3a25f62a17833",
+      "counts": [
+        1040000,
+        175638,
+        1384362
+      ]
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_195",
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/masks/RealSR(V3)/Nikon/Train/2/Nikon_195.png",
+      "sha256": "1f96fb4f48d70331c9c6141c79aba4533e347b79fa0e47af8befefc5ad4691fc",
+      "counts": [
+        1440000,
+        1201064,
+        958936
+      ]
+    }
+  ],
+  "rule": {
+    "source": "HR luminance BT.601 coefficients0.299/0.587/0.114",
+    "activity": "15x15 reflected box average of Sobel gradient squared",
+    "flat": "activity<=per-image40th percentile",
+    "edge": "nonflat and structure-tensor coherence>=0.6",
+    "texture": "remaining nonflat pixels",
+    "masks": "Shared across all modes and seeds; no prediction-dependent classification"
+  },
+  "image_count": 41,
+  "source_split": "val"
+}

@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "completed_cells": 15,
+  "declared_cells": 15,
+  "completed": [
+    "swin_w8_seed42",
+    "swin_w16_seed42",
+    "cab_w16_seed42",
+    "oca_w16_seed42",
+    "hat_w16_seed42",
+    "swin_w8_seed7",
+    "swin_w16_seed7",
+    "cab_w16_seed7",
+    "oca_w16_seed7",
+    "hat_w16_seed7",
+    "swin_w8_seed2026",
+    "swin_w16_seed2026",
+    "cab_w16_seed2026",
+    "oca_w16_seed2026",
+    "hat_w16_seed2026"
+  ],
+  "experiment": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205",
+  "source_sha256": "6c6e19c03f3e427aa756291909beb6da85fd57c6a72d0e134457c40fbcf27d9a",
+  "initialization": "Every condition loads the same untrained full HAT-w16 template for its seed, then removes CAB/OCAB. Window8 crops the shared relative-offset bias table. Fresh Adam in every run; no trained checkpoint continuation.",
+  "limitations": [
+    "CAB/OCAB change parameter counts and cost; fixed width/depth is not a parameter-matched causal control.",
+    "No ImageNet/DIV2K pretraining. Validation selects checkpoints; test never selects settings.",
+    "SingleGPU per independent run; parallel runs on distinct allocated idle/holder-only GPUs.",
+    "FP32,TF32off,deterministic; RHAG activation recomputation and independent-window inference batching preserve model semantics."
+  ]
+}

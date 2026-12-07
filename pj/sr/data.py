@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import random
+from collections import OrderedDict
 from pathlib import Path, PurePosixPath
 
 import numpy as np
@@ -77,7 +78,10 @@ def validate_manifest(manifest: dict) -> None:
 
 
 class PairedImages(Dataset):
-    def __init__(self, manifest_path, split, data_root=None, verify_hashes=True):
+    def __init__(self, manifest_path, split, data_root=None, verify_hashes=True, cache_images=0):
+        if not isinstance(cache_images, int) or cache_images < 0:
+            raise ValueError("cache_images must be a nonnegative integer")
+        self.cache_images, self._cache = cache_images, OrderedDict()
         manifest_path = Path(manifest_path).resolve()
         self.manifest_sha256 = file_hash(manifest_path)
         self.manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
@@ -98,6 +102,9 @@ class PairedImages(Dataset):
         return len(self.samples)
 
     def __getitem__(self, index):
+        if index in self._cache:
+            self._cache.move_to_end(index)
+            return self._cache[index]
         row = self.samples[index]
         lr = read_rgb(safe_path(self.root, row["lr"]))
         hr = read_rgb(safe_path(self.root, row["hr"]))
@@ -105,7 +112,12 @@ class PairedImages(Dataset):
             raise ValueError(f"Image dimensions changed: {row['id']}")
         if hr.shape[-2:] != (2 * lr.shape[-2], 2 * lr.shape[-1]):
             raise ValueError(f"LR/HR dimensions do not match x2: {row['id']}")
-        return lr, hr, row["id"]
+        result = lr, hr, row["id"]
+        if self.cache_images:
+            self._cache[index] = result
+            if len(self._cache) > self.cache_images:
+                self._cache.popitem(last=False)
+        return result
 
 
 class TrainingPatches(Dataset):

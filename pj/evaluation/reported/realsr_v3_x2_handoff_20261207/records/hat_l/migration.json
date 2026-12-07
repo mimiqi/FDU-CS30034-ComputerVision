@@ -1,0 +1,42 @@
+{
+  "status": "prepared",
+  "created_utc": "2026-12-02T21:26:38.037301+00:00",
+  "parent_run": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/xiangfeng/realsr_v3_x2_large_20261202/runs/hat_l",
+  "parent_checkpoint": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_parallel_20261203/checkpoints/hat_l_parent.pt",
+  "parent_checkpoint_sha256": "bbdc9bcc35f1ac3911deea8df945f7e490ab9fe448619ddfff8f86a568615872",
+  "parent_step": 8000,
+  "parent_validation": {
+    "step": "8000",
+    "image_count": "41",
+    "psnr_rgb_db": "32.31472891589997",
+    "ssim_rgb": "0.8979651321353731"
+  },
+  "parent_best_step": 8000,
+  "parent_core_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+  "parallel_source_sha256": "01c8048b2aaf57ae4c48fa28724a4b4d05bd1ffe286f6ae6688f860d201e242d",
+  "preserved_fields": [
+    "best_model",
+    "best_psnr",
+    "best_step",
+    "config",
+    "cuda_rng",
+    "format_version",
+    "initialization",
+    "log_count",
+    "log_seconds",
+    "log_sum",
+    "manifest_sha256",
+    "model",
+    "optimizer",
+    "parameters",
+    "scheduler",
+    "source_sha256",
+    "step",
+    "torch_rng",
+    "variant"
+  ],
+  "rng_policy": "SHA256(training_seed,NUL,optimizer_step,NUL,rank); native stochastic objectives retained. Switching world size changes the stochastic trajectory; global batch/data indices/LR/optimizer state remain fixed.",
+  "global_batch_preserved": 8,
+  "note": "Old files are preserved. Unsaved updates after parent_step must be replayed; stochastic trajectories change at the world-size boundary.",
+  "checkpoint_all_parent_values_equal": true
+}

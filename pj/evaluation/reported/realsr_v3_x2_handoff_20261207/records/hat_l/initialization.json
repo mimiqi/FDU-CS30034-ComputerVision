@@ -1,0 +1,7 @@
+{
+  "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/pretrained/HAT-L_SRx2_ImageNet-pretrain.pth",
+  "sha256": "2818c7ca8d72ec4cc5f31c93203d55252a662dd35cda34ce1a69661f97dcd38f",
+  "state_key": "params_ema",
+  "strict": true,
+  "parent_step": null
+}

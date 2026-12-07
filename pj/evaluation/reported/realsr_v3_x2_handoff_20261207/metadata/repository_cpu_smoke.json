@@ -1,0 +1,119 @@
+[
+  {
+    "run": "edsr_base_seed42",
+    "status": "passed",
+    "output_shape": [
+      1,
+      3,
+      32,
+      32
+    ],
+    "source_ref": "realsr-source-joint-20261204",
+    "source_sha256": "b279c187d5dfc37496be16198abbdb282dab082d3b82f21a01f7fe9d06164ec1",
+    "mode": "CPU 16x16 smoke"
+  },
+  {
+    "run": "imdn_imdn_global_seed42",
+    "status": "passed",
+    "output_shape": [
+      1,
+      3,
+      32,
+      32
+    ],
+    "source_ref": "realsr-source-joint-20261204",
+    "source_sha256": "b279c187d5dfc37496be16198abbdb282dab082d3b82f21a01f7fe9d06164ec1",
+    "mode": "CPU 16x16 smoke"
+  },
+  {
+    "run": "swinir_light",
+    "status": "passed",
+    "output_shape": [
+      1,
+      3,
+      32,
+      32
+    ],
+    "source_ref": "realsr-source-swinir-light-20261202",
+    "source_sha256": "979b16519a0d83c04e7fd0114f2e9c680a34b33c7949b1a8cf9b58fac667a46e",
+    "mode": "CPU 16x16 smoke"
+  },
+  {
+    "run": "hat_l",
+    "status": "passed",
+    "output_shape": [
+      1,
+      3,
+      32,
+      32
+    ],
+    "source_ref": "realsr-source-20261207",
+    "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+    "mode": "CPU 16x16 smoke"
+  },
+  {
+    "run": "swin_w8_seed42",
+    "status": "passed",
+    "output_shape": [
+      1,
+      3,
+      32,
+      32
+    ],
+    "source_ref": "realsr-source-20261207",
+    "source_sha256": "6c6e19c03f3e427aa756291909beb6da85fd57c6a72d0e134457c40fbcf27d9a",
+    "mode": "CPU 16x16 smoke"
+  },
+  {
+    "run": "swin_w16_seed42",
+    "status": "passed",
+    "output_shape": [
+      1,
+      3,
+      32,
+      32
+    ],
+    "source_ref": "realsr-source-20261207",
+    "source_sha256": "6c6e19c03f3e427aa756291909beb6da85fd57c6a72d0e134457c40fbcf27d9a",
+    "mode": "CPU 16x16 smoke"
+  },
+  {
+    "run": "cab_w16_seed42",
+    "status": "passed",
+    "output_shape": [
+      1,
+      3,
+      32,
+      32
+    ],
+    "source_ref": "realsr-source-20261207",
+    "source_sha256": "6c6e19c03f3e427aa756291909beb6da85fd57c6a72d0e134457c40fbcf27d9a",
+    "mode": "CPU 16x16 smoke"
+  },
+  {
+    "run": "oca_w16_seed42",
+    "status": "passed",
+    "output_shape": [
+      1,
+      3,
+      32,
+      32
+    ],
+    "source_ref": "realsr-source-20261207",
+    "source_sha256": "6c6e19c03f3e427aa756291909beb6da85fd57c6a72d0e134457c40fbcf27d9a",
+    "mode": "CPU 16x16 smoke"
+  },
+  {
+    "run": "hat_w16_seed42",
+    "status": "passed",
+    "output_shape": [
+      1,
+      3,
+      32,
+      32
+    ],
+    "source_ref": "realsr-source-20261207",
+    "source_sha256": "6c6e19c03f3e427aa756291909beb6da85fd57c6a72d0e134457c40fbcf27d9a",
+    "mode": "CPU 16x16 smoke"
+  }
+]

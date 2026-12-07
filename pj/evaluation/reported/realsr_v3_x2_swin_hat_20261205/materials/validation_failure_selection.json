@@ -1,0 +1,64 @@
+{
+  "scope": "Exploratory validation-only material; selected after evaluation.",
+  "selection": "Three lowest CAB-W16 whole-image PSNR effects, averaged over the three training seeds.",
+  "crop": "Original fixed128HR grid; maximize mean absolute HR gradient, independent of model gains.",
+  "images_are": "Display PNGs; no new float regional/error metric is calculated from them.",
+  "interpretation": [
+    "A negative effect averaged over three seeds can coexist with a positive seed42 effect.",
+    "A whole-image PSNR decrease does not imply that every crop is worse. Crop selection is independent of model errors."
+  ],
+  "source_per_image_sha256": "6f308babe426193047228ea65130a84c7c6a81e327c98a8dc8ef852ec773b057",
+  "script_sha256": "9fcb6bd99c81bfe2dfed8834370030b32568e6019d6b2f73ac051ff071bcdcdf",
+  "test_images_used": false,
+  "training_updates": 0,
+  "cases": [
+    {
+      "id": "RealSR(V3)/Canon/Train/2/Canon_045",
+      "camera": "canon",
+      "mean_psnr_delta_over_three_seeds": -0.08765228943990995,
+      "seed_psnr_deltas": {
+        "42": -0.2065941555211488,
+        "7": -0.07346408617938494,
+        "2026": 0.017101373380803864
+      },
+      "crop_xy": [
+        512,
+        384
+      ],
+      "side_hr": 128,
+      "display_seed": 42
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_159",
+      "camera": "nikon",
+      "mean_psnr_delta_over_three_seeds": -0.08125666602739301,
+      "seed_psnr_deltas": {
+        "42": -0.005797069967606205,
+        "7": -0.23834257586708674,
+        "2026": 0.000369647752513913
+      },
+      "crop_xy": [
+        256,
+        1152
+      ],
+      "side_hr": 128,
+      "display_seed": 42
+    },
+    {
+      "id": "RealSR(V3)/Nikon/Train/2/Nikon_044",
+      "camera": "nikon",
+      "mean_psnr_delta_over_three_seeds": -0.06615110383621807,
+      "seed_psnr_deltas": {
+        "42": 0.05919497058481937,
+        "7": 0.0665280664850556,
+        "2026": -0.32417634857852917
+      },
+      "crop_xy": [
+        896,
+        256
+      ],
+      "side_hr": 128,
+      "display_seed": 42
+    }
+  ]
+}

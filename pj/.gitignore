@@ -28,3 +28,12 @@ evaluation/smoke/
 # Third-party full texts are linked from the bibliography.
 /papers/*.pdf
 /papers/verification.json
+
+# Local audit bundles and report rendering history stay on the experiment host.
+/delivery/
+/docs/acceptance_20261207/revisions/
+/docs/acceptance_20261207/page_*.png
+/docs/acceptance_20261207/pdf_render_*.png
+/docs/acceptance_20261207/preview.png
+
+.DS_Store

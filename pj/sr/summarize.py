@@ -14,6 +14,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--evaluations", nargs="+", type=Path, required=True, help="Directories containing summary.json")
     parser.add_argument("--output", type=Path, required=True, help="New directory for combined results")
+    parser.add_argument("--cross-architecture", action="store_true",
+                        help="Allow different model configurations; data, metric and training policies must still match")
     args = parser.parse_args()
     if args.output.exists():
         raise FileExistsError(args.output)
@@ -29,6 +31,8 @@ def main():
     if learned:
         for result in learned:
             for key in ("training_policy", "model_config", "training_source_sha256"):
+                if key == "model_config" and args.cross_architecture:
+                    continue
                 if result[key] != learned[0][key]:
                     raise ValueError(f"Learned models differ in {key}; use separate summaries")
     groups, identities = defaultdict(list), set()
@@ -62,6 +66,7 @@ def main():
     write_json(args.output / "comparison.json", {
         "rows": rows, "manifest_sha256": first["manifest_sha256"], "split": first["split"],
         "protocol": first["protocol"], "timing_comparable": timing_comparable,
+        "cross_architecture": args.cross_architecture,
         "sources": [str(path.resolve()) for path in args.evaluations],
         "note": "A blank std means fewer than two independent seeds or a non-finite PSNR; it does not mean zero variability.",
     })

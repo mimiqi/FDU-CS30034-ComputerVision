@@ -1,0 +1,35 @@
+{
+  "python": "3.10.18",
+  "platform": "Linux-5.14.0-503.14.1.el9_5.x86_64-x86_64-with-glibc2.34",
+  "packages": {
+    "torch": "2.6.0",
+    "numpy": "2.2.6",
+    "Pillow": "11.3.0",
+    "scikit-image": "0.25.2",
+    "matplotlib": "3.10.5",
+    "timm": "1.0.19"
+  },
+  "device": "cuda:0",
+  "device_name": "NVIDIA A40",
+  "cuda_runtime": "12.4",
+  "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+  "precision": {
+    "dtype": "float32",
+    "autocast": false,
+    "cudnn_allow_tf32": false,
+    "matmul_allow_tf32": false,
+    "deterministic": true
+  },
+  "parallel_execution": {
+    "source_sha256": "01c8048b2aaf57ae4c48fa28724a4b4d05bd1ffe286f6ae6688f860d201e242d",
+    "world_size": 2,
+    "global_batch": 8,
+    "local_batch": 4,
+    "microbatch": 4,
+    "rng_policy": "SHA256(training_seed,NUL,optimizer_step,NUL,rank); native stochastic objectives retained. Switching world size changes the stochastic trajectory; global batch/data indices/LR/optimizer state remain fixed.",
+    "dataloader_workers_per_rank": 0,
+    "image_tiling": false,
+    "checkpoint_write_rank": 0,
+    "cuda_visible_devices": "GPU-9beaa524-9edc-c09b-3c58-43490c395fd3,GPU-a2d0036e-4e40-054b-6721-2bb996a4ec3c"
+  }
+}

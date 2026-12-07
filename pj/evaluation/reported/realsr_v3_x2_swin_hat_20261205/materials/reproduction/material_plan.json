@@ -1,0 +1,78 @@
+{
+  "created": "2026-12-07T07:39:01.749447+08:00",
+  "scope": "Report materials only. No final report writing. No training updates.",
+  "experiment": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205",
+  "source_sha256": "6c6e19c03f3e427aa756291909beb6da85fd57c6a72d0e134457c40fbcf27d9a",
+  "manifest_sha256": "aa1527f538952b9f0a22ed4eacd9fa7e9e9f8dda39acc295c7f66108eb0b422e",
+  "gpu_script_sha256": "e20b6621f2b566f6ab8a8e1a67e257f34e44d21f2c9b7331bc071704fcbd48d9",
+  "mask_manifest": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_gate_intervention_20261205/mask_manifest.json",
+  "mask_manifest_sha256": "0e96a8a037a8f154ca616c3f1c95b04880144a726ea45b9aa1020bd97cfb6c45",
+  "regions": [
+    "low_activity",
+    "coherent_edge",
+    "texture"
+  ],
+  "metric_tolerances": {
+    "psnr_rgb_db": 1e-06,
+    "ssim_rgb": 1e-07
+  },
+  "roles": {
+    "seed42": {
+      "account": "zhongym2024",
+      "node": "mayuexin01",
+      "job": "1098971",
+      "index": 0,
+      "gpu": "GPU-a7f4b9be-fd50-1a76-b215-78ebba07e910",
+      "gres_index": 6,
+      "device_minor": 6,
+      "tasks": [],
+      "required_seconds": 7200
+    },
+    "seed7": {
+      "account": "zhongym2024",
+      "node": "mayuexin01",
+      "job": "1098971",
+      "index": 1,
+      "gpu": "GPU-b39381c0-4aba-e637-2582-9efee793d610",
+      "gres_index": 4,
+      "device_minor": 4,
+      "tasks": [],
+      "required_seconds": 7200
+    },
+    "seed2026": {
+      "account": "zhongym2024",
+      "node": "mayuexin01",
+      "job": "1098971",
+      "index": 2,
+      "gpu": "GPU-50b4e06c-c20d-4a3f-6166-fa3380040088",
+      "gres_index": 5,
+      "device_minor": 5,
+      "tasks": [],
+      "required_seconds": 7200
+    },
+    "benchmark": {
+      "account": "zhongym2024",
+      "node": "mayuexin01",
+      "job": "1098971",
+      "index": 3,
+      "gpu": "GPU-9c9bcd9e-846e-6369-bbaf-af52edb440af",
+      "gres_index": 7,
+      "device_minor": 7,
+      "tasks": [],
+      "required_seconds": 7200
+    }
+  },
+  "benchmark": {
+    "sizes": [
+      256,
+      512
+    ],
+    "batch_size": 1,
+    "dtype": "FP32",
+    "tf32": false,
+    "warmup": 5,
+    "repeats": 20,
+    "scope": "Synchronized full forward; no optimizer, tiles, TTA, transfers, metrics or saving; same GPU; known holder retained.",
+    "peak_memory": "PyTorch maximum allocated bytes includes model/input/forward tensors; excludes holder and CUDA allocator reserved cache."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "source_sha256": "01c8048b2aaf57ae4c48fa28724a4b4d05bd1ffe286f6ae6688f860d201e242d",
+  "world_size": 2,
+  "global_batch": 8,
+  "local_batch": 4,
+  "microbatch": 4,
+  "rng_policy": "SHA256(training_seed,NUL,optimizer_step,NUL,rank); native stochastic objectives retained. Switching world size changes the stochastic trajectory; global batch/data indices/LR/optimizer state remain fixed.",
+  "dataloader_workers_per_rank": 0,
+  "image_tiling": false,
+  "checkpoint_write_rank": 0,
+  "cuda_visible_devices": "GPU-9beaa524-9edc-c09b-3c58-43490c395fd3,GPU-a2d0036e-4e40-054b-6721-2bb996a4ec3c"
+}

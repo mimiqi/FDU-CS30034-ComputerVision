@@ -1,0 +1,79 @@
+{
+  "dataset": "RealSR V3 x2",
+  "split_counts": {
+    "test": 100,
+    "train": 365,
+    "val": 41
+  },
+  "source_sha256": "6c6e19c03f3e427aa756291909beb6da85fd57c6a72d0e134457c40fbcf27d9a",
+  "manifest_sha256": "aa1527f538952b9f0a22ed4eacd9fa7e9e9f8dda39acc295c7f66108eb0b422e",
+  "initialization": "Every condition loads the same untrained full HAT-w16 template for its seed, then removes CAB/OCAB. Window8 crops the shared relative-offset bias table. Fresh Adam in every run; no trained checkpoint continuation.",
+  "loss": "L1 reconstruction",
+  "optimizer": "Adam",
+  "scheduler": "CosineAnnealingLR(T_max=60000,eta_min=1e-6)",
+  "reference_seed42_config": {
+    "model": {
+      "network": {
+        "img_size": 64,
+        "in_chans": 3,
+        "upscale": 2,
+        "embed_dim": 180,
+        "depths": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "num_heads": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "mlp_ratio": 2,
+        "compress_ratio": 3,
+        "squeeze_factor": 30,
+        "conv_scale": 0.01,
+        "overlap_ratio": 0.5,
+        "img_range": 1.0,
+        "upsampler": "pixelshuffle",
+        "resi_connection": "1conv",
+        "drop_path_rate": 0.1
+      },
+      "activation_checkpoint": true,
+      "attention_window_batch_size": 64
+    },
+    "training": {
+      "patch_size": 64,
+      "batch_size": 8,
+      "max_steps": 60000,
+      "learning_rate": 0.0002,
+      "min_learning_rate": 1e-06,
+      "betas": [
+        0.9,
+        0.99
+      ],
+      "validate_every": 2000,
+      "log_every": 100,
+      "num_workers": 2,
+      "cache_images": 64,
+      "validation_cache_images": 41,
+      "validate_initial": true,
+      "module_diagnostics_every": 2000,
+      "seed": 42
+    },
+    "evaluation": {
+      "border": 0,
+      "data_range": 1.0,
+      "ssim_win_size": 11,
+      "ssim_sigma": 1.5
+    }
+  },
+  "checkpoint_rule": "Highest validation RGB PSNR among step0 and every2000-update checkpoint; SSIM at the same selected weights.",
+  "test_rule": "Report all prespecified conditions; test not used to pick checkpoints or settings.",
+  "scope": "Materials only; no final report writing."
+}

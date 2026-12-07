@@ -1,0 +1,736 @@
+{
+  "format_version": 2,
+  "experiment_type": "scratch_joint_and_official_reset",
+  "python": "/inspurfs/group/mayuexin/chenlx/miniconda3/envs/metrics/bin/python",
+  "source_sha256": "b279c187d5dfc37496be16198abbdb282dab082d3b82f21a01f7fe9d06164ec1",
+  "source_sr_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+  "module_seed": 9153,
+  "manifest": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/xiangfeng/realsr_v3_x2_20261202/manifests/realsr_v3_x2_seed42.json",
+  "manifest_sha256": "aa1527f538952b9f0a22ed4eacd9fa7e9e9f8dda39acc295c7f66108eb0b422e",
+  "data_root": "/storage/group/4dvlab/chenlx/CGproj/data/RealSR_V3_x2",
+  "parents": {
+    "imdn": {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/initializations/imdn_official.pt",
+      "sha256": "174024840fda20fee77cfe3296704643c9c83e5e820bc63479efe3ec54e6b2de",
+      "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/source",
+      "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+      "step": 0,
+      "type": "original_official_weights",
+      "official": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/references/IMDN/checkpoints/IMDN_x2.pth",
+        "sha256": "740b39653592bd3f49955a21cd9e16f2d37f2c413368cc09327601b8fbe42ce1",
+        "state_key": "root",
+        "strict": true,
+        "parent_step": null
+      }
+    },
+    "imdn_screen": {
+      "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/xiangfeng/realsr_v3_x2_20261202/runs/imdn/checkpoints/best.pt",
+      "sha256": "68e209607d9641128c3faeb5229133f5fc2b34960023bf329297a7355a84f4d4",
+      "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/xiangfeng/realsr_v3_x2_20261202/runs/imdn/source",
+      "source_sha256": "979b16519a0d83c04e7fd0114f2e9c680a34b33c7949b1a8cf9b58fac667a46e",
+      "step": 20000,
+      "type": "completed20k_target_adapted_screen_only"
+    }
+  },
+  "tasks": [
+    {
+      "name": "edsr_base_seed42",
+      "family": "edsr",
+      "condition": "base",
+      "seed": 42,
+      "variant": "base",
+      "lane": "edsr_first_a",
+      "module_seed": 100042,
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/initializations/edsr_random_seed42.pt",
+        "sha256": "193696cb45369d29e0ddd0608c980fae4cb0b92f6dfd7a56bcebf63766bf86a8",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_backbone",
+        "initialization_seed": 42
+      },
+      "config_template_sha256": "7640c79b9dfb034809f5a2bf2ba81a604c1882818d8d5d9b709983a471c77bf1",
+      "initialization": "random_scratch",
+      "resolve_local_from_validation": false
+    },
+    {
+      "name": "edsr_mean_seed42",
+      "family": "edsr",
+      "condition": "mean",
+      "seed": 42,
+      "variant": "mean",
+      "lane": "edsr_first_a",
+      "module_seed": 100042,
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/initializations/edsr_random_seed42.pt",
+        "sha256": "193696cb45369d29e0ddd0608c980fae4cb0b92f6dfd7a56bcebf63766bf86a8",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_backbone",
+        "initialization_seed": 42
+      },
+      "config_template_sha256": "7640c79b9dfb034809f5a2bf2ba81a604c1882818d8d5d9b709983a471c77bf1",
+      "initialization": "random_scratch",
+      "resolve_local_from_validation": false
+    },
+    {
+      "name": "edsr_global_seed42",
+      "family": "edsr",
+      "condition": "global",
+      "seed": 42,
+      "variant": "global",
+      "lane": "edsr_first_b",
+      "module_seed": 100042,
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/initializations/edsr_random_seed42.pt",
+        "sha256": "193696cb45369d29e0ddd0608c980fae4cb0b92f6dfd7a56bcebf63766bf86a8",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_backbone",
+        "initialization_seed": 42
+      },
+      "config_template_sha256": "7640c79b9dfb034809f5a2bf2ba81a604c1882818d8d5d9b709983a471c77bf1",
+      "initialization": "random_scratch",
+      "resolve_local_from_validation": false
+    },
+    {
+      "name": "edsr_spatial_seed42",
+      "family": "edsr",
+      "condition": "spatial",
+      "seed": 42,
+      "variant": "spatial",
+      "lane": "edsr_first_b",
+      "module_seed": 100042,
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/initializations/edsr_random_seed42.pt",
+        "sha256": "193696cb45369d29e0ddd0608c980fae4cb0b92f6dfd7a56bcebf63766bf86a8",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_backbone",
+        "initialization_seed": 42
+      },
+      "config_template_sha256": "7640c79b9dfb034809f5a2bf2ba81a604c1882818d8d5d9b709983a471c77bf1",
+      "initialization": "random_scratch",
+      "resolve_local_from_validation": false
+    },
+    {
+      "name": "imdn_imdn_global_seed42",
+      "family": "imdn",
+      "condition": "imdn_global",
+      "seed": 42,
+      "variant": "imdn",
+      "lane": "imdn_global",
+      "module_seed": 100042,
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/initializations/imdn_official.pt",
+        "sha256": "174024840fda20fee77cfe3296704643c9c83e5e820bc63479efe3ec54e6b2de",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "original_official_weights",
+        "official": {
+          "path": "/inspurfs/group/mayuexin/chenlx/CGproj/references/IMDN/checkpoints/IMDN_x2.pth",
+          "sha256": "740b39653592bd3f49955a21cd9e16f2d37f2c413368cc09327601b8fbe42ce1",
+          "state_key": "root",
+          "strict": true,
+          "parent_step": null
+        }
+      },
+      "config_template_sha256": "ca72807ab3e978ba2069520defbe99b43fb5c6ce6938f262f9b6fe760474c8e7",
+      "initialization": "original_official",
+      "resolve_local_from_validation": false
+    },
+    {
+      "name": "imdn_imdn_local_seed42",
+      "family": "imdn",
+      "condition": "imdn_local",
+      "seed": 42,
+      "variant": "imdn",
+      "lane": "imdn_local",
+      "module_seed": 100042,
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/initializations/imdn_official.pt",
+        "sha256": "174024840fda20fee77cfe3296704643c9c83e5e820bc63479efe3ec54e6b2de",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "original_official_weights",
+        "official": {
+          "path": "/inspurfs/group/mayuexin/chenlx/CGproj/references/IMDN/checkpoints/IMDN_x2.pth",
+          "sha256": "740b39653592bd3f49955a21cd9e16f2d37f2c413368cc09327601b8fbe42ce1",
+          "state_key": "root",
+          "strict": true,
+          "parent_step": null
+        }
+      },
+      "config_template_sha256": "ca72807ab3e978ba2069520defbe99b43fb5c6ce6938f262f9b6fe760474c8e7",
+      "initialization": "original_official",
+      "resolve_local_from_validation": true
+    },
+    {
+      "name": "edsr_base_seed7",
+      "family": "edsr",
+      "condition": "base",
+      "seed": 7,
+      "variant": "base",
+      "lane": "edsr_first_a",
+      "module_seed": 100007,
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/initializations/edsr_random_seed7.pt",
+        "sha256": "77c1610698d30c6deb426bb4f95456cf9a178a92896be81ee79d8a39c117688f",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_backbone",
+        "initialization_seed": 7
+      },
+      "config_template_sha256": "171d1ae3bdf7e50cf52a5a47bd4cc63527348e0e07dd826f29f66f2fa9d9707e",
+      "initialization": "random_scratch",
+      "resolve_local_from_validation": false
+    },
+    {
+      "name": "edsr_mean_seed7",
+      "family": "edsr",
+      "condition": "mean",
+      "seed": 7,
+      "variant": "mean",
+      "lane": "edsr_first_a",
+      "module_seed": 100007,
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/initializations/edsr_random_seed7.pt",
+        "sha256": "77c1610698d30c6deb426bb4f95456cf9a178a92896be81ee79d8a39c117688f",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_backbone",
+        "initialization_seed": 7
+      },
+      "config_template_sha256": "171d1ae3bdf7e50cf52a5a47bd4cc63527348e0e07dd826f29f66f2fa9d9707e",
+      "initialization": "random_scratch",
+      "resolve_local_from_validation": false
+    },
+    {
+      "name": "edsr_global_seed7",
+      "family": "edsr",
+      "condition": "global",
+      "seed": 7,
+      "variant": "global",
+      "lane": "edsr_first_b",
+      "module_seed": 100007,
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/initializations/edsr_random_seed7.pt",
+        "sha256": "77c1610698d30c6deb426bb4f95456cf9a178a92896be81ee79d8a39c117688f",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_backbone",
+        "initialization_seed": 7
+      },
+      "config_template_sha256": "171d1ae3bdf7e50cf52a5a47bd4cc63527348e0e07dd826f29f66f2fa9d9707e",
+      "initialization": "random_scratch",
+      "resolve_local_from_validation": false
+    },
+    {
+      "name": "edsr_spatial_seed7",
+      "family": "edsr",
+      "condition": "spatial",
+      "seed": 7,
+      "variant": "spatial",
+      "lane": "edsr_first_b",
+      "module_seed": 100007,
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/initializations/edsr_random_seed7.pt",
+        "sha256": "77c1610698d30c6deb426bb4f95456cf9a178a92896be81ee79d8a39c117688f",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_backbone",
+        "initialization_seed": 7
+      },
+      "config_template_sha256": "171d1ae3bdf7e50cf52a5a47bd4cc63527348e0e07dd826f29f66f2fa9d9707e",
+      "initialization": "random_scratch",
+      "resolve_local_from_validation": false
+    },
+    {
+      "name": "imdn_imdn_global_seed7",
+      "family": "imdn",
+      "condition": "imdn_global",
+      "seed": 7,
+      "variant": "imdn",
+      "lane": "imdn_global",
+      "module_seed": 100007,
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/initializations/imdn_official.pt",
+        "sha256": "174024840fda20fee77cfe3296704643c9c83e5e820bc63479efe3ec54e6b2de",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "original_official_weights",
+        "official": {
+          "path": "/inspurfs/group/mayuexin/chenlx/CGproj/references/IMDN/checkpoints/IMDN_x2.pth",
+          "sha256": "740b39653592bd3f49955a21cd9e16f2d37f2c413368cc09327601b8fbe42ce1",
+          "state_key": "root",
+          "strict": true,
+          "parent_step": null
+        }
+      },
+      "config_template_sha256": "b2c9be311d9bf311107d010b675e6b0df224ea3b9f790c7d480e88cc8da355f5",
+      "initialization": "original_official",
+      "resolve_local_from_validation": false
+    },
+    {
+      "name": "imdn_imdn_local_seed7",
+      "family": "imdn",
+      "condition": "imdn_local",
+      "seed": 7,
+      "variant": "imdn",
+      "lane": "imdn_local",
+      "module_seed": 100007,
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/initializations/imdn_official.pt",
+        "sha256": "174024840fda20fee77cfe3296704643c9c83e5e820bc63479efe3ec54e6b2de",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "original_official_weights",
+        "official": {
+          "path": "/inspurfs/group/mayuexin/chenlx/CGproj/references/IMDN/checkpoints/IMDN_x2.pth",
+          "sha256": "740b39653592bd3f49955a21cd9e16f2d37f2c413368cc09327601b8fbe42ce1",
+          "state_key": "root",
+          "strict": true,
+          "parent_step": null
+        }
+      },
+      "config_template_sha256": "b2c9be311d9bf311107d010b675e6b0df224ea3b9f790c7d480e88cc8da355f5",
+      "initialization": "original_official",
+      "resolve_local_from_validation": true
+    },
+    {
+      "name": "edsr_base_seed2026",
+      "family": "edsr",
+      "condition": "base",
+      "seed": 2026,
+      "variant": "base",
+      "lane": "edsr_local_base2026",
+      "module_seed": 102026,
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/initializations/edsr_random_seed2026.pt",
+        "sha256": "dd4b77bc6bbe45aba3927cd925eb9c87ecd2153337829b7cd429701c915de2ff",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_backbone",
+        "initialization_seed": 2026
+      },
+      "config_template_sha256": "4879667fc799494b9bb8b87394d85e8d85a93310f9fd81f4b8cc0887e3007f46",
+      "initialization": "random_scratch",
+      "resolve_local_from_validation": false
+    },
+    {
+      "name": "edsr_mean_seed2026",
+      "family": "edsr",
+      "condition": "mean",
+      "seed": 2026,
+      "variant": "mean",
+      "lane": "edsr_local_mean2026",
+      "module_seed": 102026,
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/initializations/edsr_random_seed2026.pt",
+        "sha256": "dd4b77bc6bbe45aba3927cd925eb9c87ecd2153337829b7cd429701c915de2ff",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_backbone",
+        "initialization_seed": 2026
+      },
+      "config_template_sha256": "4879667fc799494b9bb8b87394d85e8d85a93310f9fd81f4b8cc0887e3007f46",
+      "initialization": "random_scratch",
+      "resolve_local_from_validation": false
+    },
+    {
+      "name": "edsr_global_seed2026",
+      "family": "edsr",
+      "condition": "global",
+      "seed": 2026,
+      "variant": "global",
+      "lane": "edsr_local_global2026",
+      "module_seed": 102026,
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/initializations/edsr_random_seed2026.pt",
+        "sha256": "dd4b77bc6bbe45aba3927cd925eb9c87ecd2153337829b7cd429701c915de2ff",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_backbone",
+        "initialization_seed": 2026
+      },
+      "config_template_sha256": "4879667fc799494b9bb8b87394d85e8d85a93310f9fd81f4b8cc0887e3007f46",
+      "initialization": "random_scratch",
+      "resolve_local_from_validation": false
+    },
+    {
+      "name": "edsr_spatial_seed2026",
+      "family": "edsr",
+      "condition": "spatial",
+      "seed": 2026,
+      "variant": "spatial",
+      "lane": "edsr_local_spatial2026",
+      "module_seed": 102026,
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/initializations/edsr_random_seed2026.pt",
+        "sha256": "dd4b77bc6bbe45aba3927cd925eb9c87ecd2153337829b7cd429701c915de2ff",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_backbone",
+        "initialization_seed": 2026
+      },
+      "config_template_sha256": "4879667fc799494b9bb8b87394d85e8d85a93310f9fd81f4b8cc0887e3007f46",
+      "initialization": "random_scratch",
+      "resolve_local_from_validation": false
+    },
+    {
+      "name": "imdn_imdn_global_seed2026",
+      "family": "imdn",
+      "condition": "imdn_global",
+      "seed": 2026,
+      "variant": "imdn",
+      "lane": "imdn_global",
+      "module_seed": 102026,
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/initializations/imdn_official.pt",
+        "sha256": "174024840fda20fee77cfe3296704643c9c83e5e820bc63479efe3ec54e6b2de",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "original_official_weights",
+        "official": {
+          "path": "/inspurfs/group/mayuexin/chenlx/CGproj/references/IMDN/checkpoints/IMDN_x2.pth",
+          "sha256": "740b39653592bd3f49955a21cd9e16f2d37f2c413368cc09327601b8fbe42ce1",
+          "state_key": "root",
+          "strict": true,
+          "parent_step": null
+        }
+      },
+      "config_template_sha256": "d1067b73e1c640dbba393d17348ce665d3eeea25f25694e8184ee62c489708b9",
+      "initialization": "original_official",
+      "resolve_local_from_validation": false
+    },
+    {
+      "name": "imdn_imdn_local_seed2026",
+      "family": "imdn",
+      "condition": "imdn_local",
+      "seed": 2026,
+      "variant": "imdn",
+      "lane": "imdn_local",
+      "module_seed": 102026,
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/initializations/imdn_official.pt",
+        "sha256": "174024840fda20fee77cfe3296704643c9c83e5e820bc63479efe3ec54e6b2de",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "original_official_weights",
+        "official": {
+          "path": "/inspurfs/group/mayuexin/chenlx/CGproj/references/IMDN/checkpoints/IMDN_x2.pth",
+          "sha256": "740b39653592bd3f49955a21cd9e16f2d37f2c413368cc09327601b8fbe42ce1",
+          "state_key": "root",
+          "strict": true,
+          "parent_step": null
+        }
+      },
+      "config_template_sha256": "d1067b73e1c640dbba393d17348ce665d3eeea25f25694e8184ee62c489708b9",
+      "initialization": "original_official",
+      "resolve_local_from_validation": true
+    }
+  ],
+  "controls": [
+    {
+      "name": "screen_global",
+      "family": "imdn_screen",
+      "splits": [
+        "val"
+      ]
+    },
+    {
+      "name": "screen_tail3_w15",
+      "family": "imdn_screen",
+      "blocks": [
+        4,
+        5,
+        6
+      ],
+      "window": 15,
+      "splits": [
+        "val"
+      ]
+    },
+    {
+      "name": "screen_tail3_w31",
+      "family": "imdn_screen",
+      "blocks": [
+        4,
+        5,
+        6
+      ],
+      "window": 31,
+      "splits": [
+        "val"
+      ]
+    },
+    {
+      "name": "screen_all6_w15",
+      "family": "imdn_screen",
+      "blocks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "window": 15,
+      "splits": [
+        "val"
+      ]
+    },
+    {
+      "name": "screen_all6_w31",
+      "family": "imdn_screen",
+      "blocks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "window": 31,
+      "splits": [
+        "val"
+      ]
+    }
+  ],
+  "lanes": {
+    "imdn_global": {
+      "account": "xiangfeng",
+      "node": "ai_gpu08",
+      "job": "1090719",
+      "index": 0,
+      "gpu": "GPU-a3744e02-5dbd-857b-6359-b36d56f83358",
+      "tasks": [
+        "imdn_imdn_global_seed42",
+        "imdn_imdn_global_seed7",
+        "imdn_imdn_global_seed2026"
+      ],
+      "controls": [
+        "screen_global",
+        "screen_tail3_w15",
+        "screen_all6_w15"
+      ]
+    },
+    "imdn_local": {
+      "account": "xiangfeng",
+      "node": "ai_gpu08",
+      "job": "1090719",
+      "index": 1,
+      "gpu": "GPU-dcdd95f3-5897-3e70-3472-9808048285d4",
+      "tasks": [
+        "imdn_imdn_local_seed42",
+        "imdn_imdn_local_seed7",
+        "imdn_imdn_local_seed2026"
+      ],
+      "controls": [
+        "screen_tail3_w31",
+        "screen_all6_w31"
+      ]
+    },
+    "edsr_first_a": {
+      "account": "xiangfeng",
+      "node": "ai_gpu09",
+      "job": "1090722",
+      "index": 0,
+      "gpu": "GPU-9beaa524-9edc-c09b-3c58-43490c395fd3",
+      "tasks": [
+        "edsr_base_seed42",
+        "edsr_mean_seed42",
+        "edsr_base_seed7",
+        "edsr_mean_seed7"
+      ],
+      "controls": []
+    },
+    "edsr_first_b": {
+      "account": "xiangfeng",
+      "node": "ai_gpu09",
+      "job": "1090722",
+      "index": 1,
+      "gpu": "GPU-a2d0036e-4e40-054b-6721-2bb996a4ec3c",
+      "tasks": [
+        "edsr_global_seed42",
+        "edsr_spatial_seed42",
+        "edsr_global_seed7",
+        "edsr_spatial_seed7"
+      ],
+      "controls": []
+    },
+    "edsr_after_imdn_global": {
+      "account": "xiangfeng",
+      "node": "ai_gpu08",
+      "job": "1090719",
+      "index": 0,
+      "gpu": "GPU-a3744e02-5dbd-857b-6359-b36d56f83358",
+      "tasks": [],
+      "controls": [],
+      "wait_for_lane": "imdn_global",
+      "retired": true,
+      "replaced_by": [
+        "edsr_local_base2026",
+        "edsr_local_mean2026",
+        "edsr_local_global2026",
+        "edsr_local_spatial2026"
+      ],
+      "retirement": "Existing CPU waiter remains; frozen child reads this empty task list and exits without training after its dependency completes."
+    },
+    "edsr_after_imdn_local": {
+      "account": "xiangfeng",
+      "node": "ai_gpu08",
+      "job": "1090719",
+      "index": 1,
+      "gpu": "GPU-dcdd95f3-5897-3e70-3472-9808048285d4",
+      "tasks": [],
+      "controls": [],
+      "wait_for_lane": "imdn_local",
+      "retired": true,
+      "replaced_by": [
+        "edsr_local_base2026",
+        "edsr_local_mean2026",
+        "edsr_local_global2026",
+        "edsr_local_spatial2026"
+      ],
+      "retirement": "Existing CPU waiter remains; frozen child reads this empty task list and exits without training after its dependency completes."
+    },
+    "edsr_local_base2026": {
+      "account": "zhongym2024",
+      "node": "mayuexin01",
+      "job": "1098971",
+      "index": 0,
+      "gres_index": 6,
+      "device_minor": 6,
+      "gpu": "GPU-a7f4b9be-fd50-1a76-b215-78ebba07e910",
+      "tasks": [
+        "edsr_base_seed2026"
+      ],
+      "controls": [],
+      "controller": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/controllers/allocation_joint_lane.py",
+      "controller_sha256": "40279bed971e48c48ba64de0c59601085a59f43382df273052494e14016e0a9e"
+    },
+    "edsr_local_mean2026": {
+      "account": "zhongym2024",
+      "node": "mayuexin01",
+      "job": "1098971",
+      "index": 1,
+      "gres_index": 4,
+      "device_minor": 4,
+      "gpu": "GPU-b39381c0-4aba-e637-2582-9efee793d610",
+      "tasks": [
+        "edsr_mean_seed2026"
+      ],
+      "controls": [],
+      "controller": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/controllers/allocation_joint_lane.py",
+      "controller_sha256": "40279bed971e48c48ba64de0c59601085a59f43382df273052494e14016e0a9e"
+    },
+    "edsr_local_global2026": {
+      "account": "zhongym2024",
+      "node": "mayuexin01",
+      "job": "1098971",
+      "index": 2,
+      "gres_index": 5,
+      "device_minor": 5,
+      "gpu": "GPU-50b4e06c-c20d-4a3f-6166-fa3380040088",
+      "tasks": [
+        "edsr_global_seed2026"
+      ],
+      "controls": [],
+      "controller": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/controllers/allocation_joint_lane.py",
+      "controller_sha256": "40279bed971e48c48ba64de0c59601085a59f43382df273052494e14016e0a9e"
+    },
+    "edsr_local_spatial2026": {
+      "account": "zhongym2024",
+      "node": "mayuexin01",
+      "job": "1098971",
+      "index": 3,
+      "gres_index": 7,
+      "device_minor": 7,
+      "gpu": "GPU-9c9bcd9e-846e-6369-bbaf-af52edb440af",
+      "tasks": [
+        "edsr_spatial_seed2026"
+      ],
+      "controls": [],
+      "controller": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/controllers/allocation_joint_lane.py",
+      "controller_sha256": "40279bed971e48c48ba64de0c59601085a59f43382df273052494e14016e0a9e"
+    }
+  },
+  "visualization_ids": {
+    "val": [
+      "RealSR(V3)/Canon/Train/2/Canon_031",
+      "RealSR(V3)/Canon/Train/2/Canon_003",
+      "RealSR(V3)/Nikon/Train/2/Nikon_069",
+      "RealSR(V3)/Nikon/Train/2/Nikon_048"
+    ],
+    "test": [
+      "RealSR(V3)/Canon/Test/2/Canon_041",
+      "RealSR(V3)/Canon/Test/2/Canon_008",
+      "RealSR(V3)/Nikon/Test/2/Nikon_002",
+      "RealSR(V3)/Nikon/Test/2/Nikon_048"
+    ]
+  },
+  "rules": [
+    "18 independent runs: EDSR4conditions x3seeds x60k updates; IMDN2conditions x3crop seeds x20k updates.",
+    "EDSR random parent checkpoints contain only untrained weights. Same random backbone within seed, never a previous completed training output.",
+    "Fusion branch initial tensors shared within seed; nonzero project scale0.1, zero project bias and zero gate logits. Mean/global/spatial have identical initial predictions; base shares backbone but has no added branch.",
+    "All fresh Adam, L1, batch8 LR64, LR1e-4 cosine to1e-6, validation every1000 updates, step0 eligible. Same split and full-image float RGB metrics.",
+    "All planned conditions and seeds reported, including negative results. Test never selects model settings.",
+    "IMDN screen uses only validation and a previously completed20k adapted model; tail3/all6 CCA scopes x15/31windows. No screening test evaluations.",
+    "Select best LOCAL validation PSNR regardless of whether global beats it; tie prefers smaller window then fewer converted blocks. Report global and entire local grid.",
+    "After screen, all IMDN training resets to identical ORIGINAL official x2 weights; no adapted-screen weights enter training initialization.",
+    "IMDN seeds change crop/augmentation and optimization trajectory with fixed official weights; EDSR seeds change random backbone, added modules and crop sequence.",
+    "Per1000 updates record module effects and gradients on real training batches. Effect diagnostics do not alter loss or force spatial gate variation.",
+    "Only verified lightweight holders may share chosen GPUs. Preserve holder/VLLM/other work; skip real or unknown workloads.",
+    "Worker checks model source/config/checkpoint identity and holds shared GPU UUID lease. New allocations require an explicit recorded schedule update."
+  ],
+  "updated_utc": "2026-12-04T05:39:26.006401+00:00",
+  "operational_revisions": [
+    {
+      "updated_utc": "2026-12-04T05:25:26.683655+00:00",
+      "reason": "mayuexin01 allocation1092387 CANCELLED by0 at2026-12-04 13:18:18 Asia/Shanghai before any initial checkpoint",
+      "archive": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/restarts/20261204_admin_cancel",
+      "initialization_and_training_conditions_unchanged": true,
+      "source_sha256": "b279c187d5dfc37496be16198abbdb282dab082d3b82f21a01f7fe9d06164ec1",
+      "controller": "evaluation/deferred_joint_lane.py"
+    },
+    {
+      "updated_utc": "2026-12-04T05:39:26.006401+00:00",
+      "reason": "User requested unstarted work on main-account mayuexin01 allocation1098971; old wangjm allocation cancellation does not describe this allocation.",
+      "archive": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/restarts/20261204_local_allocation",
+      "initialization_and_training_conditions_unchanged": true,
+      "source_sha256": "b279c187d5dfc37496be16198abbdb282dab082d3b82f21a01f7fe9d06164ec1",
+      "controller": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/wangjm/realsr_v3_x2_joint_20261204/controllers/allocation_joint_lane.py",
+      "controller_sha256": "40279bed971e48c48ba64de0c59601085a59f43382df273052494e14016e0a9e",
+      "new_lanes": [
+        "edsr_local_base2026",
+        "edsr_local_mean2026",
+        "edsr_local_global2026",
+        "edsr_local_spatial2026"
+      ],
+      "retired_deferred_lanes": [
+        "edsr_after_imdn_global",
+        "edsr_after_imdn_local"
+      ]
+    }
+  ]
+}

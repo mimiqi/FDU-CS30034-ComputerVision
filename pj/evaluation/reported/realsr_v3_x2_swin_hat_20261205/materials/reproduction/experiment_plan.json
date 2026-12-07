@@ -1,0 +1,902 @@
+{
+  "format_version": 1,
+  "experiment_type": "swinir_to_hat_realSR_mechanism_replication",
+  "python": "/inspurfs/group/mayuexin/chenlx/miniconda3/envs/metrics/bin/python",
+  "source_sha256": "6c6e19c03f3e427aa756291909beb6da85fd57c6a72d0e134457c40fbcf27d9a",
+  "source_sr_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+  "controller_sha256": "e990c43b0175e3824786f00b9eb708f6da1f136269b0d54fd066dcb8e868c39c",
+  "manifest": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/xiangfeng/realsr_v3_x2_20261202/manifests/realsr_v3_x2_seed42.json",
+  "manifest_sha256": "aa1527f538952b9f0a22ed4eacd9fa7e9e9f8dda39acc295c7f66108eb0b422e",
+  "data_root": "/storage/group/4dvlab/chenlx/CGproj/data/RealSR_V3_x2",
+  "module_seed": 42,
+  "tasks": [
+    {
+      "name": "swin_w8_seed42",
+      "variant": "swin_w8",
+      "condition": "swin_w8",
+      "family": "hat",
+      "seed": 42,
+      "module_seed": 42,
+      "config_sha256": "bcea605d5ff38fb7a91cccd24e5d88f71aed524cda5d3ac0d9a49dc35f10b864",
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/parents/hat_random_seed42.pt",
+        "sha256": "42cee80901b9e46ed3a594386e838799390c36f134cd15a3156eb6fa1405b432",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_full_hat_w16",
+        "seed": 42
+      },
+      "lane": "mayuexin01_0"
+    },
+    {
+      "name": "swin_w16_seed42",
+      "variant": "swin_w16",
+      "condition": "swin_w16",
+      "family": "hat",
+      "seed": 42,
+      "module_seed": 42,
+      "config_sha256": "bcea605d5ff38fb7a91cccd24e5d88f71aed524cda5d3ac0d9a49dc35f10b864",
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/parents/hat_random_seed42.pt",
+        "sha256": "42cee80901b9e46ed3a594386e838799390c36f134cd15a3156eb6fa1405b432",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_full_hat_w16",
+        "seed": 42
+      },
+      "lane": "mayuexin01_1"
+    },
+    {
+      "name": "cab_w16_seed42",
+      "variant": "cab_w16",
+      "condition": "cab_w16",
+      "family": "hat",
+      "seed": 42,
+      "module_seed": 42,
+      "config_sha256": "bcea605d5ff38fb7a91cccd24e5d88f71aed524cda5d3ac0d9a49dc35f10b864",
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/parents/hat_random_seed42.pt",
+        "sha256": "42cee80901b9e46ed3a594386e838799390c36f134cd15a3156eb6fa1405b432",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_full_hat_w16",
+        "seed": 42
+      },
+      "lane": "mayuexin01_3"
+    },
+    {
+      "name": "oca_w16_seed42",
+      "variant": "oca_w16",
+      "condition": "oca_w16",
+      "family": "hat",
+      "seed": 42,
+      "module_seed": 42,
+      "config_sha256": "bcea605d5ff38fb7a91cccd24e5d88f71aed524cda5d3ac0d9a49dc35f10b864",
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/parents/hat_random_seed42.pt",
+        "sha256": "42cee80901b9e46ed3a594386e838799390c36f134cd15a3156eb6fa1405b432",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_full_hat_w16",
+        "seed": 42
+      },
+      "lane": "ai_gpu01_2"
+    },
+    {
+      "name": "hat_w16_seed42",
+      "variant": "hat_w16",
+      "condition": "hat_w16",
+      "family": "hat",
+      "seed": 42,
+      "module_seed": 42,
+      "config_sha256": "bcea605d5ff38fb7a91cccd24e5d88f71aed524cda5d3ac0d9a49dc35f10b864",
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/parents/hat_random_seed42.pt",
+        "sha256": "42cee80901b9e46ed3a594386e838799390c36f134cd15a3156eb6fa1405b432",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_full_hat_w16",
+        "seed": 42
+      },
+      "lane": "ai_gpu01_0"
+    },
+    {
+      "name": "swin_w8_seed7",
+      "variant": "swin_w8",
+      "condition": "swin_w8",
+      "family": "hat",
+      "seed": 7,
+      "module_seed": 7,
+      "config_sha256": "0b54734dac1d68c39276487264416cdaebb51a58ce534785c47e9d2171f2a818",
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/parents/hat_random_seed7.pt",
+        "sha256": "fca58b32498695d6c9a171747cb3a2692a2e97af1cd29d6993e1d7e9a55f2389",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_full_hat_w16",
+        "seed": 7
+      },
+      "lane": "mayuexin01_0"
+    },
+    {
+      "name": "swin_w16_seed7",
+      "variant": "swin_w16",
+      "condition": "swin_w16",
+      "family": "hat",
+      "seed": 7,
+      "module_seed": 7,
+      "config_sha256": "0b54734dac1d68c39276487264416cdaebb51a58ce534785c47e9d2171f2a818",
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/parents/hat_random_seed7.pt",
+        "sha256": "fca58b32498695d6c9a171747cb3a2692a2e97af1cd29d6993e1d7e9a55f2389",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_full_hat_w16",
+        "seed": 7
+      },
+      "lane": "ai_gpu09_0"
+    },
+    {
+      "name": "cab_w16_seed7",
+      "variant": "cab_w16",
+      "condition": "cab_w16",
+      "family": "hat",
+      "seed": 7,
+      "module_seed": 7,
+      "config_sha256": "0b54734dac1d68c39276487264416cdaebb51a58ce534785c47e9d2171f2a818",
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/parents/hat_random_seed7.pt",
+        "sha256": "fca58b32498695d6c9a171747cb3a2692a2e97af1cd29d6993e1d7e9a55f2389",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_full_hat_w16",
+        "seed": 7
+      },
+      "lane": "ai_gpu01_1"
+    },
+    {
+      "name": "oca_w16_seed7",
+      "variant": "oca_w16",
+      "condition": "oca_w16",
+      "family": "hat",
+      "seed": 7,
+      "module_seed": 7,
+      "config_sha256": "0b54734dac1d68c39276487264416cdaebb51a58ce534785c47e9d2171f2a818",
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/parents/hat_random_seed7.pt",
+        "sha256": "fca58b32498695d6c9a171747cb3a2692a2e97af1cd29d6993e1d7e9a55f2389",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_full_hat_w16",
+        "seed": 7
+      },
+      "lane": "mayuexin01_1"
+    },
+    {
+      "name": "hat_w16_seed7",
+      "variant": "hat_w16",
+      "condition": "hat_w16",
+      "family": "hat",
+      "seed": 7,
+      "module_seed": 7,
+      "config_sha256": "0b54734dac1d68c39276487264416cdaebb51a58ce534785c47e9d2171f2a818",
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/parents/hat_random_seed7.pt",
+        "sha256": "fca58b32498695d6c9a171747cb3a2692a2e97af1cd29d6993e1d7e9a55f2389",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_full_hat_w16",
+        "seed": 7
+      },
+      "lane": "ai_gpu09_1"
+    },
+    {
+      "name": "swin_w8_seed2026",
+      "variant": "swin_w8",
+      "condition": "swin_w8",
+      "family": "hat",
+      "seed": 2026,
+      "module_seed": 2026,
+      "config_sha256": "0f500480408b31ae5d29bd28058b99bd39ad1d06cdaacdca20ec2a66e55b8234",
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/parents/hat_random_seed2026.pt",
+        "sha256": "6760536c0f58e20cf95366ead72b0c3e0fcceed9123ad77e0280876db5a6101c",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_full_hat_w16",
+        "seed": 2026
+      },
+      "lane": "mayuexin01_2"
+    },
+    {
+      "name": "swin_w16_seed2026",
+      "variant": "swin_w16",
+      "condition": "swin_w16",
+      "family": "hat",
+      "seed": 2026,
+      "module_seed": 2026,
+      "config_sha256": "0f500480408b31ae5d29bd28058b99bd39ad1d06cdaacdca20ec2a66e55b8234",
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/parents/hat_random_seed2026.pt",
+        "sha256": "6760536c0f58e20cf95366ead72b0c3e0fcceed9123ad77e0280876db5a6101c",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_full_hat_w16",
+        "seed": 2026
+      },
+      "lane": "ai_gpu09_2"
+    },
+    {
+      "name": "cab_w16_seed2026",
+      "variant": "cab_w16",
+      "condition": "cab_w16",
+      "family": "hat",
+      "seed": 2026,
+      "module_seed": 2026,
+      "config_sha256": "0f500480408b31ae5d29bd28058b99bd39ad1d06cdaacdca20ec2a66e55b8234",
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/parents/hat_random_seed2026.pt",
+        "sha256": "6760536c0f58e20cf95366ead72b0c3e0fcceed9123ad77e0280876db5a6101c",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_full_hat_w16",
+        "seed": 2026
+      },
+      "lane": "ai_gpu01_3"
+    },
+    {
+      "name": "oca_w16_seed2026",
+      "variant": "oca_w16",
+      "condition": "oca_w16",
+      "family": "hat",
+      "seed": 2026,
+      "module_seed": 2026,
+      "config_sha256": "0f500480408b31ae5d29bd28058b99bd39ad1d06cdaacdca20ec2a66e55b8234",
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/parents/hat_random_seed2026.pt",
+        "sha256": "6760536c0f58e20cf95366ead72b0c3e0fcceed9123ad77e0280876db5a6101c",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_full_hat_w16",
+        "seed": 2026
+      },
+      "lane": "mayuexin01_2"
+    },
+    {
+      "name": "hat_w16_seed2026",
+      "variant": "hat_w16",
+      "condition": "hat_w16",
+      "family": "hat",
+      "seed": 2026,
+      "module_seed": 2026,
+      "config_sha256": "0f500480408b31ae5d29bd28058b99bd39ad1d06cdaacdca20ec2a66e55b8234",
+      "parent": {
+        "path": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/parents/hat_random_seed2026.pt",
+        "sha256": "6760536c0f58e20cf95366ead72b0c3e0fcceed9123ad77e0280876db5a6101c",
+        "source": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/source",
+        "source_sha256": "13edbd7e48921151c6c43db772b3bc40bb77c4e3ed243986e26c5e0315c6c1e6",
+        "step": 0,
+        "type": "random_untrained_full_hat_w16",
+        "seed": 2026
+      },
+      "lane": "ai_gpu09_3"
+    }
+  ],
+  "controls": [],
+  "parents": {},
+  "parameters": {
+    "swin_w8": 11752487,
+    "swin_w16": 11911463,
+    "cab_w16": 19002959,
+    "oca_w16": 13533299,
+    "hat_w16": 20624795
+  },
+  "lanes": {
+    "mayuexin01_0": {
+      "account": "zhongym2024",
+      "node": "mayuexin01",
+      "job": "1098971",
+      "index": 0,
+      "gpu": "GPU-a7f4b9be-fd50-1a76-b215-78ebba07e910",
+      "gres_index": 6,
+      "device_minor": 6,
+      "tasks": [
+        "swin_w8_seed42",
+        "swin_w8_seed7"
+      ],
+      "required_seconds": 190246
+    },
+    "mayuexin01_1": {
+      "account": "zhongym2024",
+      "node": "mayuexin01",
+      "job": "1098971",
+      "index": 1,
+      "gpu": "GPU-b39381c0-4aba-e637-2582-9efee793d610",
+      "gres_index": 4,
+      "device_minor": 4,
+      "tasks": [
+        "swin_w16_seed42",
+        "oca_w16_seed7"
+      ],
+      "required_seconds": 240706
+    },
+    "mayuexin01_2": {
+      "account": "zhongym2024",
+      "node": "mayuexin01",
+      "job": "1098971",
+      "index": 2,
+      "gpu": "GPU-50b4e06c-c20d-4a3f-6166-fa3380040088",
+      "gres_index": 5,
+      "device_minor": 5,
+      "tasks": [
+        "swin_w8_seed2026",
+        "oca_w16_seed2026"
+      ],
+      "required_seconds": 215476
+    },
+    "mayuexin01_3": {
+      "account": "zhongym2024",
+      "node": "mayuexin01",
+      "job": "1098971",
+      "index": 3,
+      "gpu": "GPU-9c9bcd9e-846e-6369-bbaf-af52edb440af",
+      "gres_index": 7,
+      "device_minor": 7,
+      "tasks": [
+        "cab_w16_seed42"
+      ],
+      "required_seconds": 141946
+    },
+    "ai_gpu01_0": {
+      "account": "zhongym2024",
+      "node": "ai_gpu01",
+      "job": "1098972",
+      "index": 0,
+      "gpu": "GPU-a8d1a608-85ef-67e0-3376-8111bbd7a23d",
+      "gres_index": 2,
+      "device_minor": 2,
+      "tasks": [
+        "hat_w16_seed42"
+      ],
+      "required_seconds": 175131
+    },
+    "ai_gpu01_1": {
+      "account": "zhongym2024",
+      "node": "ai_gpu01",
+      "job": "1098972",
+      "index": 1,
+      "gpu": "GPU-d588c057-87ed-e951-a9a5-9ef027f2cc06",
+      "gres_index": 1,
+      "device_minor": 1,
+      "tasks": [
+        "cab_w16_seed7"
+      ],
+      "required_seconds": 141946
+    },
+    "ai_gpu01_2": {
+      "account": "zhongym2024",
+      "node": "ai_gpu01",
+      "job": "1098972",
+      "index": 2,
+      "gpu": "GPU-1352e849-5a59-3a9a-93d3-b31f80202068",
+      "gres_index": 0,
+      "device_minor": 0,
+      "tasks": [
+        "oca_w16_seed42"
+      ],
+      "required_seconds": 151754
+    },
+    "ai_gpu01_3": {
+      "account": "zhongym2024",
+      "node": "ai_gpu01",
+      "job": "1098972",
+      "index": 3,
+      "gpu": "GPU-b75ceb85-be55-0dc6-f6da-0dfae9e93322",
+      "gres_index": 4,
+      "device_minor": 4,
+      "tasks": [
+        "cab_w16_seed2026"
+      ],
+      "required_seconds": 141946
+    },
+    "ai_gpu09_0": {
+      "account": "xiangfeng",
+      "node": "ai_gpu09",
+      "job": "1090722",
+      "index": 0,
+      "gpu": "GPU-9beaa524-9edc-c09b-3c58-43490c395fd3",
+      "gres_index": 0,
+      "device_minor": 0,
+      "tasks": [
+        "swin_w16_seed7"
+      ],
+      "required_seconds": 108000
+    },
+    "ai_gpu09_1": {
+      "account": "xiangfeng",
+      "node": "ai_gpu09",
+      "job": "1090722",
+      "index": 1,
+      "gpu": "GPU-a2d0036e-4e40-054b-6721-2bb996a4ec3c",
+      "gres_index": 1,
+      "device_minor": 1,
+      "tasks": [
+        "hat_w16_seed7"
+      ],
+      "required_seconds": 175131
+    },
+    "ai_gpu09_2": {
+      "account": "xiangfeng",
+      "node": "ai_gpu09",
+      "job": "1090722",
+      "index": 2,
+      "gpu": "GPU-c810db7f-bde0-8d62-9c21-74a9979b4d4e",
+      "gres_index": 2,
+      "device_minor": 2,
+      "tasks": [
+        "swin_w16_seed2026"
+      ],
+      "required_seconds": 108000
+    },
+    "ai_gpu09_3": {
+      "account": "xiangfeng",
+      "node": "ai_gpu09",
+      "job": "1090722",
+      "index": 3,
+      "gpu": "GPU-10b00b0b-6bfe-0dfe-c472-792e66b7fb75",
+      "gres_index": 3,
+      "device_minor": 3,
+      "tasks": [
+        "hat_w16_seed2026"
+      ],
+      "required_seconds": 175131
+    }
+  },
+  "visualization_ids": {
+    "val": [
+      "RealSR(V3)/Canon/Train/2/Canon_003",
+      "RealSR(V3)/Canon/Train/2/Canon_004",
+      "RealSR(V3)/Canon/Train/2/Canon_014",
+      "RealSR(V3)/Canon/Train/2/Canon_031",
+      "RealSR(V3)/Canon/Train/2/Canon_045",
+      "RealSR(V3)/Canon/Train/2/Canon_046",
+      "RealSR(V3)/Canon/Train/2/Canon_065",
+      "RealSR(V3)/Canon/Train/2/Canon_067",
+      "RealSR(V3)/Canon/Train/2/Canon_077",
+      "RealSR(V3)/Canon/Train/2/Canon_102",
+      "RealSR(V3)/Canon/Train/2/Canon_112",
+      "RealSR(V3)/Canon/Train/2/Canon_122",
+      "RealSR(V3)/Canon/Train/2/Canon_129",
+      "RealSR(V3)/Canon/Train/2/Canon_131",
+      "RealSR(V3)/Canon/Train/2/Canon_137",
+      "RealSR(V3)/Canon/Train/2/Canon_159",
+      "RealSR(V3)/Canon/Train/2/Canon_168",
+      "RealSR(V3)/Canon/Train/2/Canon_171",
+      "RealSR(V3)/Canon/Train/2/Canon_188",
+      "RealSR(V3)/Canon/Train/2/Canon_194",
+      "RealSR(V3)/Nikon/Train/2/Nikon_003",
+      "RealSR(V3)/Nikon/Train/2/Nikon_010",
+      "RealSR(V3)/Nikon/Train/2/Nikon_012",
+      "RealSR(V3)/Nikon/Train/2/Nikon_015",
+      "RealSR(V3)/Nikon/Train/2/Nikon_039",
+      "RealSR(V3)/Nikon/Train/2/Nikon_044",
+      "RealSR(V3)/Nikon/Train/2/Nikon_045",
+      "RealSR(V3)/Nikon/Train/2/Nikon_048",
+      "RealSR(V3)/Nikon/Train/2/Nikon_069",
+      "RealSR(V3)/Nikon/Train/2/Nikon_071",
+      "RealSR(V3)/Nikon/Train/2/Nikon_081",
+      "RealSR(V3)/Nikon/Train/2/Nikon_084",
+      "RealSR(V3)/Nikon/Train/2/Nikon_086",
+      "RealSR(V3)/Nikon/Train/2/Nikon_102",
+      "RealSR(V3)/Nikon/Train/2/Nikon_107",
+      "RealSR(V3)/Nikon/Train/2/Nikon_130",
+      "RealSR(V3)/Nikon/Train/2/Nikon_134",
+      "RealSR(V3)/Nikon/Train/2/Nikon_159",
+      "RealSR(V3)/Nikon/Train/2/Nikon_166",
+      "RealSR(V3)/Nikon/Train/2/Nikon_180",
+      "RealSR(V3)/Nikon/Train/2/Nikon_195"
+    ],
+    "test": [
+      "RealSR(V3)/Canon/Test/2/Canon_001",
+      "RealSR(V3)/Canon/Test/2/Canon_002",
+      "RealSR(V3)/Canon/Test/2/Canon_003",
+      "RealSR(V3)/Canon/Test/2/Canon_004",
+      "RealSR(V3)/Canon/Test/2/Canon_005",
+      "RealSR(V3)/Canon/Test/2/Canon_006",
+      "RealSR(V3)/Canon/Test/2/Canon_007",
+      "RealSR(V3)/Canon/Test/2/Canon_008",
+      "RealSR(V3)/Canon/Test/2/Canon_009",
+      "RealSR(V3)/Canon/Test/2/Canon_010",
+      "RealSR(V3)/Canon/Test/2/Canon_011",
+      "RealSR(V3)/Canon/Test/2/Canon_012",
+      "RealSR(V3)/Canon/Test/2/Canon_013",
+      "RealSR(V3)/Canon/Test/2/Canon_014",
+      "RealSR(V3)/Canon/Test/2/Canon_015",
+      "RealSR(V3)/Canon/Test/2/Canon_016",
+      "RealSR(V3)/Canon/Test/2/Canon_017",
+      "RealSR(V3)/Canon/Test/2/Canon_018",
+      "RealSR(V3)/Canon/Test/2/Canon_019",
+      "RealSR(V3)/Canon/Test/2/Canon_020",
+      "RealSR(V3)/Canon/Test/2/Canon_021",
+      "RealSR(V3)/Canon/Test/2/Canon_022",
+      "RealSR(V3)/Canon/Test/2/Canon_023",
+      "RealSR(V3)/Canon/Test/2/Canon_024",
+      "RealSR(V3)/Canon/Test/2/Canon_025",
+      "RealSR(V3)/Canon/Test/2/Canon_026",
+      "RealSR(V3)/Canon/Test/2/Canon_027",
+      "RealSR(V3)/Canon/Test/2/Canon_028",
+      "RealSR(V3)/Canon/Test/2/Canon_029",
+      "RealSR(V3)/Canon/Test/2/Canon_030",
+      "RealSR(V3)/Canon/Test/2/Canon_031",
+      "RealSR(V3)/Canon/Test/2/Canon_032",
+      "RealSR(V3)/Canon/Test/2/Canon_033",
+      "RealSR(V3)/Canon/Test/2/Canon_034",
+      "RealSR(V3)/Canon/Test/2/Canon_035",
+      "RealSR(V3)/Canon/Test/2/Canon_036",
+      "RealSR(V3)/Canon/Test/2/Canon_037",
+      "RealSR(V3)/Canon/Test/2/Canon_038",
+      "RealSR(V3)/Canon/Test/2/Canon_039",
+      "RealSR(V3)/Canon/Test/2/Canon_040",
+      "RealSR(V3)/Canon/Test/2/Canon_041",
+      "RealSR(V3)/Canon/Test/2/Canon_042",
+      "RealSR(V3)/Canon/Test/2/Canon_043",
+      "RealSR(V3)/Canon/Test/2/Canon_044",
+      "RealSR(V3)/Canon/Test/2/Canon_045",
+      "RealSR(V3)/Canon/Test/2/Canon_046",
+      "RealSR(V3)/Canon/Test/2/Canon_047",
+      "RealSR(V3)/Canon/Test/2/Canon_048",
+      "RealSR(V3)/Canon/Test/2/Canon_049",
+      "RealSR(V3)/Canon/Test/2/Canon_050",
+      "RealSR(V3)/Nikon/Test/2/Nikon_001",
+      "RealSR(V3)/Nikon/Test/2/Nikon_002",
+      "RealSR(V3)/Nikon/Test/2/Nikon_003",
+      "RealSR(V3)/Nikon/Test/2/Nikon_004",
+      "RealSR(V3)/Nikon/Test/2/Nikon_005",
+      "RealSR(V3)/Nikon/Test/2/Nikon_006",
+      "RealSR(V3)/Nikon/Test/2/Nikon_007",
+      "RealSR(V3)/Nikon/Test/2/Nikon_008",
+      "RealSR(V3)/Nikon/Test/2/Nikon_009",
+      "RealSR(V3)/Nikon/Test/2/Nikon_010",
+      "RealSR(V3)/Nikon/Test/2/Nikon_011",
+      "RealSR(V3)/Nikon/Test/2/Nikon_012",
+      "RealSR(V3)/Nikon/Test/2/Nikon_013",
+      "RealSR(V3)/Nikon/Test/2/Nikon_014",
+      "RealSR(V3)/Nikon/Test/2/Nikon_015",
+      "RealSR(V3)/Nikon/Test/2/Nikon_016",
+      "RealSR(V3)/Nikon/Test/2/Nikon_017",
+      "RealSR(V3)/Nikon/Test/2/Nikon_018",
+      "RealSR(V3)/Nikon/Test/2/Nikon_019",
+      "RealSR(V3)/Nikon/Test/2/Nikon_020",
+      "RealSR(V3)/Nikon/Test/2/Nikon_021",
+      "RealSR(V3)/Nikon/Test/2/Nikon_022",
+      "RealSR(V3)/Nikon/Test/2/Nikon_023",
+      "RealSR(V3)/Nikon/Test/2/Nikon_024",
+      "RealSR(V3)/Nikon/Test/2/Nikon_025",
+      "RealSR(V3)/Nikon/Test/2/Nikon_026",
+      "RealSR(V3)/Nikon/Test/2/Nikon_027",
+      "RealSR(V3)/Nikon/Test/2/Nikon_028",
+      "RealSR(V3)/Nikon/Test/2/Nikon_029",
+      "RealSR(V3)/Nikon/Test/2/Nikon_030",
+      "RealSR(V3)/Nikon/Test/2/Nikon_031",
+      "RealSR(V3)/Nikon/Test/2/Nikon_032",
+      "RealSR(V3)/Nikon/Test/2/Nikon_033",
+      "RealSR(V3)/Nikon/Test/2/Nikon_034",
+      "RealSR(V3)/Nikon/Test/2/Nikon_035",
+      "RealSR(V3)/Nikon/Test/2/Nikon_036",
+      "RealSR(V3)/Nikon/Test/2/Nikon_037",
+      "RealSR(V3)/Nikon/Test/2/Nikon_038",
+      "RealSR(V3)/Nikon/Test/2/Nikon_039",
+      "RealSR(V3)/Nikon/Test/2/Nikon_040",
+      "RealSR(V3)/Nikon/Test/2/Nikon_041",
+      "RealSR(V3)/Nikon/Test/2/Nikon_042",
+      "RealSR(V3)/Nikon/Test/2/Nikon_043",
+      "RealSR(V3)/Nikon/Test/2/Nikon_044",
+      "RealSR(V3)/Nikon/Test/2/Nikon_045",
+      "RealSR(V3)/Nikon/Test/2/Nikon_046",
+      "RealSR(V3)/Nikon/Test/2/Nikon_047",
+      "RealSR(V3)/Nikon/Test/2/Nikon_048",
+      "RealSR(V3)/Nikon/Test/2/Nikon_049",
+      "RealSR(V3)/Nikon/Test/2/Nikon_050"
+    ]
+  },
+  "figure_ids": {
+    "val": [
+      "RealSR(V3)/Nikon/Train/2/Nikon_069",
+      "RealSR(V3)/Nikon/Train/2/Nikon_166",
+      "RealSR(V3)/Canon/Train/2/Canon_171",
+      "RealSR(V3)/Canon/Train/2/Canon_077"
+    ],
+    "test": [
+      "RealSR(V3)/Canon/Test/2/Canon_026",
+      "RealSR(V3)/Canon/Test/2/Canon_024",
+      "RealSR(V3)/Canon/Test/2/Canon_020",
+      "RealSR(V3)/Nikon/Test/2/Nikon_043",
+      "RealSR(V3)/Nikon/Test/2/Nikon_042",
+      "RealSR(V3)/Nikon/Test/2/Nikon_014"
+    ]
+  },
+  "reported": "/inspurfs/group/mayuexin/chenlx/CGproj/FDU-CS30034-ComputerVision/pj/evaluation/reported/realsr_v3_x2_swin_hat_20261205",
+  "initialization_note": "Every condition loads the same untrained full HAT-w16 template for its seed, then removes CAB/OCAB. Window8 crops the shared relative-offset bias table. Fresh Adam in every run; no trained checkpoint continuation.",
+  "research_scope": "Replicate author architecture mechanisms on RealSR V3x2 RGB, not the original DIV2K syntheticx4 Y-channel numerical scores.",
+  "sources": [
+    "https://arxiv.org/html/2205.04437v3",
+    "https://github.com/XPixelGroup/HAT",
+    "https://github.com/JingyunLiang/SwinIR"
+  ],
+  "contrasts": [
+    [
+      "swin_w16",
+      "swin_w8"
+    ],
+    [
+      "cab_w16",
+      "swin_w16"
+    ],
+    [
+      "oca_w16",
+      "swin_w16"
+    ],
+    [
+      "hat_w16",
+      "swin_w16"
+    ],
+    [
+      "hat_w16",
+      "cab_w16"
+    ],
+    [
+      "hat_w16",
+      "oca_w16"
+    ]
+  ],
+  "limitations": [
+    "CAB/OCAB change parameter counts and cost; fixed width/depth is not a parameter-matched causal control.",
+    "No ImageNet/DIV2K pretraining. Validation selects checkpoints; test never selects settings.",
+    "SingleGPU per independent run; parallel runs on distinct allocated idle/holder-only GPUs.",
+    "FP32,TF32off,deterministic; RHAG activation recomputation and independent-window inference batching preserve model semantics."
+  ],
+  "timing_estimate": {
+    "cached_step_seconds": {
+      "swin_w8": 0.996579950558953,
+      "swin_w16": 1.3080613655620255,
+      "cab_w16": 1.574629707960412,
+      "oca_w16": 1.695721918484196,
+      "hat_w16": 1.9843277815380134
+    },
+    "model": "60000 steps * cached smoke time * 1.35 + 4h validation/evaluation allowance per cell; revise from real logs",
+    "critical_lane_hours": 66.86277777777778,
+    "estimate_not_guarantee": true
+  },
+  "priority_revision": {
+    "id": "baseline_priority_20261206",
+    "created": "2026-12-06T07:11:01.990129+08:00",
+    "controller_sha256": "3f4c4b0f1840e6fd0fddf9a6dae3a3113275e3fbb916ed2b6bfc93467c32ca6c",
+    "previous_plan": "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/controllers/plan_before_priority_20261206.json",
+    "operations": {
+      "mayuexin01_1": {
+        "worker": {
+          "pid": 4123867,
+          "uid": 2377,
+          "state": "S",
+          "ppid": 1,
+          "pgid": 4123867,
+          "start_ticks": 85891355,
+          "args": [
+            "/inspurfs/group/mayuexin/chenlx/miniconda3/envs/metrics/bin/python",
+            "-B",
+            "-u",
+            "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/controllers/swin_hat_hpc.py",
+            "worker",
+            "--experiment",
+            "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205",
+            "--lane",
+            "mayuexin01_1"
+          ],
+          "cgroup": "0::/system.slice/slurmstepd.scope/sENNM8SPXFK400/step_extern/user/task_0\n"
+        },
+        "training": {
+          "pid": 4123925,
+          "uid": 2377,
+          "state": "S",
+          "ppid": 4123867,
+          "pgid": 4123867,
+          "start_ticks": 85891498,
+          "args": [
+            "/inspurfs/group/mayuexin/chenlx/miniconda3/envs/metrics/bin/python",
+            "-B",
+            "-u",
+            "-m",
+            "sr_lineage.train",
+            "--experiment",
+            "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205",
+            "--task",
+            "swin_w16_seed42"
+          ],
+          "cgroup": "0::/system.slice/slurmstepd.scope/sENNM8SPXFK400/step_extern/user/task_0\n"
+        },
+        "old_task": "swin_w16_seed42",
+        "observed_step": 41700,
+        "pause_step": 42000,
+        "gpu": "GPU-b39381c0-4aba-e637-2582-9efee793d610",
+        "holder_pids": [
+          519881
+        ]
+      },
+      "mayuexin01_2": {
+        "worker": {
+          "pid": 4123868,
+          "uid": 2377,
+          "state": "S",
+          "ppid": 1,
+          "pgid": 4123868,
+          "start_ticks": 85891355,
+          "args": [
+            "/inspurfs/group/mayuexin/chenlx/miniconda3/envs/metrics/bin/python",
+            "-B",
+            "-u",
+            "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/controllers/swin_hat_hpc.py",
+            "worker",
+            "--experiment",
+            "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205",
+            "--lane",
+            "mayuexin01_2"
+          ],
+          "cgroup": "0::/system.slice/slurmstepd.scope/sENNM8SPXFK400/step_extern/user/task_0\n"
+        },
+        "training": {
+          "pid": 4123916,
+          "uid": 2377,
+          "state": "S",
+          "ppid": 4123868,
+          "pgid": 4123868,
+          "start_ticks": 85891491,
+          "args": [
+            "/inspurfs/group/mayuexin/chenlx/miniconda3/envs/metrics/bin/python",
+            "-B",
+            "-u",
+            "-m",
+            "sr_lineage.train",
+            "--experiment",
+            "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205",
+            "--task",
+            "swin_w8_seed2026"
+          ],
+          "cgroup": "0::/system.slice/slurmstepd.scope/sENNM8SPXFK400/step_extern/user/task_0\n"
+        },
+        "old_task": "swin_w8_seed2026",
+        "observed_step": 54400,
+        "pause_step": 56000,
+        "gpu": "GPU-50b4e06c-c20d-4a3f-6166-fa3380040088",
+        "holder_pids": [
+          520098
+        ]
+      },
+      "ai_gpu09_0": {
+        "worker": {
+          "pid": 2640632,
+          "uid": 2385,
+          "state": "S",
+          "ppid": 1,
+          "pgid": 2640632,
+          "start_ticks": 85986066,
+          "args": [
+            "/inspurfs/group/mayuexin/chenlx/miniconda3/envs/metrics/bin/python",
+            "-B",
+            "-u",
+            "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/controllers/swin_hat_hpc.py",
+            "worker",
+            "--experiment",
+            "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205",
+            "--lane",
+            "ai_gpu09_0"
+          ],
+          "cgroup": "0::/system.slice/slurmstepd.scope/sENNM8BEK2TF00/step_extern/user/task_0\n"
+        },
+        "training": {
+          "pid": 2640710,
+          "uid": 2385,
+          "state": "R",
+          "ppid": 2640632,
+          "pgid": 2640632,
+          "start_ticks": 85986184,
+          "args": [
+            "/inspurfs/group/mayuexin/chenlx/miniconda3/envs/metrics/bin/python",
+            "-B",
+            "-u",
+            "-m",
+            "sr_lineage.train",
+            "--experiment",
+            "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205",
+            "--task",
+            "oca_w16_seed7"
+          ],
+          "cgroup": "0::/system.slice/slurmstepd.scope/sENNM8BEK2TF00/step_extern/user/task_0\n"
+        },
+        "old_task": "oca_w16_seed7",
+        "observed_step": 37700,
+        "pause_step": 38000,
+        "gpu": "GPU-9beaa524-9edc-c09b-3c58-43490c395fd3",
+        "holder_pids": [
+          15600
+        ]
+      },
+      "ai_gpu09_2": {
+        "worker": {
+          "pid": 2640634,
+          "uid": 2385,
+          "state": "S",
+          "ppid": 1,
+          "pgid": 2640634,
+          "start_ticks": 85986066,
+          "args": [
+            "/inspurfs/group/mayuexin/chenlx/miniconda3/envs/metrics/bin/python",
+            "-B",
+            "-u",
+            "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205/controllers/swin_hat_hpc.py",
+            "worker",
+            "--experiment",
+            "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205",
+            "--lane",
+            "ai_gpu09_2"
+          ],
+          "cgroup": "0::/system.slice/slurmstepd.scope/sENNM8BEK2TF00/step_extern/user/task_0\n"
+        },
+        "training": {
+          "pid": 2640711,
+          "uid": 2385,
+          "state": "S",
+          "ppid": 2640634,
+          "pgid": 2640634,
+          "start_ticks": 85986188,
+          "args": [
+            "/inspurfs/group/mayuexin/chenlx/miniconda3/envs/metrics/bin/python",
+            "-B",
+            "-u",
+            "-m",
+            "sr_lineage.train",
+            "--experiment",
+            "/inspurfs/group/mayuexin/chenlx/CGproj/outputs/zhongym2024/realsr_v3_x2_swin_hat_20261205",
+            "--task",
+            "oca_w16_seed2026"
+          ],
+          "cgroup": "0::/system.slice/slurmstepd.scope/sENNM8BEK2TF00/step_extern/user/task_0\n"
+        },
+        "old_task": "oca_w16_seed2026",
+        "observed_step": 37700,
+        "pause_step": 38000,
+        "gpu": "GPU-c810db7f-bde0-8d62-9c21-74a9979b4d4e",
+        "holder_pids": [
+          15600
+        ]
+      }
+    },
+    "baseline_stage_tasks": [
+      "swin_w16_seed7",
+      "swin_w16_seed2026"
+    ],
+    "user_authorization": "2026-12-06: ok，我觉得可以按照你的计划调整一下",
+    "reason": "Prioritize missing paired SwinIR-w16 baselines while retaining all15 original conditions and original60k recipe; pause OCA-only at a complete checkpoint and resume on main-account lanes.",
+    "unchanged": [
+      "frozen_source",
+      "all15configurations",
+      "manifest",
+      "common_untrained_parents",
+      "optimizer_and60kLRschedule"
+    ],
+    "baseline20k_checkpoint_retention": true
+  }
+}
